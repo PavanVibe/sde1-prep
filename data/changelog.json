@@ -10,6 +10,13 @@
   "entries": [
     {
       "date": "2026-11-28",
+      "kind": "evidence",
+      "summary": "LC 34, LC 33 and LC 162 retests passed (cold, no hints)",
+      "details": "Self-reported 28 Nov: LC 34 (R-51), LC 33 (R-55) and LC 162 (R-58) re-solved cold on LeetCode with no hints. Accepted and time not submitted. These were the 48 h retests after the 26 Nov approach teaching, so W-009 (binary search) is no longer blocking new binary-search problems. LC 153 cold (R-54, due 10 Dec) and the 7-day and 21-day retests (R-52, R-53, R-56, R-57, R-59, R-60) remain pending. No status moved.",
+      "changes": []
+    },
+    {
+      "date": "2026-11-28",
       "kind": "status",
       "summary": "LC 167 and LC 1679 (new, W1-5) solved alone; LC 16 (new) with a hint; R-61 LC 15 retest passed; Two pointers NOT STARTED -> PRACTICING",
       "details": "Self-reported, time and code not submitted. NEW: LC 167 and LC 1679 solved with no solution and no hints, so W1-5 is at 2 of 3; each returns in an unnamed mixed set on 12 Dec (R-78, R-79). LC 16 solved with a hint: not counted; cold retests R-75 (30 Nov), R-76 (5 Dec), R-77 (19 Dec). RETEST: R-61 LC 15 passed (cold, no solution, no hints); R-62 and R-63 stay. Two pointers meets the PRACTICING threshold (two independent solves plus a cold re-solve after at least 2 days).",
