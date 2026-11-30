@@ -10,6 +10,13 @@
   "entries": [
     {
       "date": "2026-11-30",
+      "kind": "plan",
+      "summary": "Study table: overdue items always listed in today's table",
+      "details": "Your correction, 30 Nov: the overdue 29 Nov mixed set of 4 was left out of today's table because it was planned for Sat 5 Dec. From now on every overdue item appears in today's table marked Overdue, whatever day it is planned for. No due date changed.",
+      "changes": []
+    },
+    {
+      "date": "2026-11-30",
       "kind": "evidence",
       "summary": "LC 402 (new, W1-6 monotonic stack) done with the solution; not counted",
       "details": "Self-reported 30 Nov: LC 402 Remove K Digits solved with the solution seen. Not independent, so W1-6 stays at 0 of 3. Time, code and Accepted not submitted. Cold retests R-80 (2 Dec), R-81 (7 Dec), R-82 (21 Dec). No status moved.",

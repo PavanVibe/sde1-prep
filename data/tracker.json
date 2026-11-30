@@ -2601,7 +2601,7 @@
     },
     {
       "title": "Study answer format",
-      "text": "When you ask what to study, I reply with tables only: (1) today's problems with columns Problem (LC number and title), Topic, Type (Main topic, Leftover or Retest) and Due date (overdue dates shown as-is); (2) the week by day: main topic, leftover topic, retests due. One main topic at a time, at most one leftover topic a day. No other text unless you ask. (Your decision, 30 Nov 2026; replaces the 27 Nov single-table format.)"
+      "text": "When you ask what to study, I reply with tables only: (1) today's problems with columns Problem (LC number and title), Topic, Type (Main topic, Leftover or Retest) and Due date (overdue dates shown as-is); (2) the week by day: main topic, leftover topic, retests due. One main topic at a time, at most one leftover topic a day. No other text unless you ask. (Your decision, 30 Nov 2026; replaces the 27 Nov single-table format.) Every overdue item (new or retest) is ALWAYS listed in today's table, marked Overdue, even if it is planned for a later day in the week table; nothing overdue is left out (your correction, 30 Nov: the 29 Nov mixed set was missing)."
     },
     {
       "title": "New problems are assigned by date",
