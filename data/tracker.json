@@ -1713,6 +1713,16 @@
       "independence": "hinted",
       "hint": "Hint taken (self-reported, 28 Nov; details not submitted)",
       "note": "W1-5 new problem. Solved with a hint, so it is not independent and does not count toward W1-5. Time, code and Accepted result not submitted. Cold retests R-75 (30 Nov), R-76 (5 Dec), R-77 (19 Dec)."
+    },
+    {
+      "lc": 402,
+      "title": "Remove K Digits",
+      "difficulty": "Medium",
+      "pattern": "Monotonic stack (greedy: pop larger digits while k > 0, strip leading zeros)",
+      "date": "2026-11-30",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported, 30 Nov)",
+      "note": "W1-6 leftover new problem (assigned 28 Nov, done 30 Nov). Done with the solution, so it is not independent and does not count toward W1-6. Time, code and Accepted result not submitted. Cold retests R-80 (2 Dec), R-81 (7 Dec), R-82 (21 Dec)."
     }
   ],
   "weaknesses": [
@@ -2484,6 +2494,30 @@
       "due": "2026-12-12",
       "state": "pending",
       "note": "14 days after the independent unseen solve on 28 Nov."
+    },
+    {
+      "id": "R-80",
+      "weakness": null,
+      "task": "Re-solve LC 402 (Remove K Digits) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve on 30 Nov (monotonic stack, W1-6)."
+    },
+    {
+      "id": "R-81",
+      "weakness": null,
+      "task": "Re-solve LC 402 (Remove K Digits) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve on 30 Nov (monotonic stack, W1-6)."
+    },
+    {
+      "id": "R-82",
+      "weakness": null,
+      "task": "Re-solve LC 402 (Remove K Digits) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve on 30 Nov (monotonic stack, W1-6)."
     }
   ],
   "nextActions": [
@@ -2491,7 +2525,7 @@
     "When you ask what to study, the answer is one small table: LC number, New or Retest, and the date it should have been finished. Nothing else.",
     "No explanations are asked: a retest passes on the cold solve alone (your decision, 27 Nov).",
     "Solve on LeetCode by default (from 26 Nov); report Accepted or not, hints, outside help and time. The Workbench is used only when you say 'open compiler' or ask for problems to be added.",
-    "RETESTS (old problems on schedule). Fri 27 Nov: R-42 LC 525 and R-45 LC 974 passed 27 Nov. Sat 28 Nov: R-61 LC 15 passed 28 Nov; R-51 LC 34, R-55 LC 33, R-58 LC 162 passed 28 Nov (cold, no hints). Sun 29 Nov: R-66 LC 881, R-69 LC 503, R-72 LC 75 passed (cold, no solution; hints not stated). Mon 30 Nov: R-75 LC 16 passed (cold, no solution; hints not stated). Wed 2 Dec: R-64 LC 875, R-65 LC 1493 (final passes). Week 2: R-07 linked lists (LC 2, LC 25 + 1 unseen) on Wed 2 Dec.",
+    "RETESTS (old problems on schedule). Fri 27 Nov: R-42 LC 525 and R-45 LC 974 passed 27 Nov. Sat 28 Nov: R-61 LC 15 passed 28 Nov; R-51 LC 34, R-55 LC 33, R-58 LC 162 passed 28 Nov (cold, no hints). Sun 29 Nov: R-66 LC 881, R-69 LC 503, R-72 LC 75 passed (cold, no solution; hints not stated). Mon 30 Nov: R-75 LC 16 passed (cold, no solution; hints not stated). Wed 2 Dec: R-64 LC 875, R-65 LC 1493 (final passes), R-80 LC 402 (48 h). Week 2: R-07 linked lists (LC 2, LC 25 + 1 unseen) on Wed 2 Dec.",
     "NEW PROBLEMS (protected daily slot, 2 per weekday; count toward the goal only if solved alone within 35 min). Assigned: 26 Nov LC 15 (done with solution) and LC 881 (W1-5, done 27 Nov with the solution; not counted); 27 Nov LC 75 (W1-5 two pointers, done 27 Nov with the solution; not counted) and LC 503 (W1-6 monotonic stack, done 27 Nov with a hint; not counted). Sat 28 Nov: LC 167 and LC 1679 (W1-5, done alone, count: 2 of 3), LC 16 (W1-5, done with a hint; not counted); LC 901, LC 402, LC 853 (W1-6 stack and monotonic stack). Sun 29 Nov: unnamed mixed set of 4, chosen Sunday morning (3 depend on the 28 Nov binary search retests passing). Mon 30 Nov: LC 49 and LC 128 (arrays and hashing, from the 29 Oct W0-6 assignment; they also count toward W2-4), then the unfinished 28 Nov LC 901, 402, 853 and the 29 Nov mixed set of 4 (neither logged yet). LC 54 and LC 73 remain for later in Week 2. Goals: W1-5 3 independent unseen, W1-6 3, W1-4 binary search 3 (one on the answer) once the LC 34, 33, 162 retests pass.",
     "Paused until 1 Jan (shown in their own box, due dates unchanged): retests R-04, R-05, R-09, R-10, R-36; non-DSA goals of Weeks 0 to 6; tracks OS, databases, networking, distributed systems, internship, OOD, system design, behavioral; CS orals in Checkpoints 1 and 2."
   ],
@@ -2933,7 +2967,7 @@
           "item": "Stack and monotonic stack: 3 unseen mediums",
           "state": "partial",
           "doneDate": null,
-          "note": "27 Nov: LC 503 solved with a hint; does not count. Still 0 of 3.",
+          "note": "27 Nov: LC 503 solved with a hint; does not count. Still 0 of 3. 30 Nov: LC 402 done with the solution; does not count. Still 0 of 3. LC 901 and LC 853 still owed.",
           "quota": "3 unseen independent",
           "refs": [
             {
