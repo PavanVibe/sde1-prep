@@ -11,6 +11,13 @@
     {
       "date": "2026-11-30",
       "kind": "plan",
+      "summary": "Overdue 29 Nov mixed set moved into Tue 1 Dec; binary search leftover to Sat 5 Dec",
+      "details": "You asked to adjust: the overdue mixed set of 4 (due 29 Nov, still overdue until done) is planned for Tue 1 Dec to clear it sooner; the binary search leftover (W1-4, 3 new, one on the answer) moves to Sat 5 Dec. Planned days only; no due date changed.",
+      "changes": []
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "plan",
       "summary": "Study table: overdue items always listed in today's table",
       "details": "Your correction, 30 Nov: the overdue 29 Nov mixed set of 4 was left out of today's table because it was planned for Sat 5 Dec. From now on every overdue item appears in today's table marked Overdue, whatever day it is planned for. No due date changed.",
       "changes": []
