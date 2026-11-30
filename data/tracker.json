@@ -2403,7 +2403,7 @@
       "task": "Re-solve LC 503 (Next Greater Element II) cold on LeetCode, no hints, 35-minute cap; say how the circular wrap is handled and why the stack is monotonic decreasing",
       "due": "2026-11-29",
       "state": "passed",
-      "note": "29 Nov: LC 503 re-solved cold on LeetCode, no solution seen (self-reported). Hints not stated; time and Accepted not submitted. 7-day R-70 (4 Dec) and 21-day R-71 (18 Dec) stay."
+      "note": "29 Nov: LC 503 re-solved cold on LeetCode, no solution seen (self-reported). No hints (confirmed 30 Nov); time and Accepted not submitted. 7-day R-70 (4 Dec) and 21-day R-71 (18 Dec) stay."
     },
     {
       "id": "R-70",
@@ -2427,7 +2427,7 @@
       "task": "Re-solve LC 75 (Sort Colors) cold on LeetCode, no hints, 35-minute cap, one pass",
       "due": "2026-11-29",
       "state": "passed",
-      "note": "29 Nov: LC 75 re-solved cold on LeetCode, no solution seen (self-reported). Hints not stated; time and Accepted not submitted. 7-day R-73 (4 Dec) and 21-day R-74 (18 Dec) stay."
+      "note": "29 Nov: LC 75 re-solved cold on LeetCode, no solution seen (self-reported). No hints (confirmed 30 Nov); time and Accepted not submitted. 7-day R-73 (4 Dec) and 21-day R-74 (18 Dec) stay."
     },
     {
       "id": "R-73",
@@ -2451,7 +2451,7 @@
       "task": "Re-solve LC 16 (3Sum Closest) cold on LeetCode, no hints, 35-minute cap",
       "due": "2026-11-30",
       "state": "passed",
-      "note": "30 Nov: LC 16 re-solved cold on LeetCode, no solution seen (self-reported). Hints not stated; time and Accepted not submitted. 7-day R-76 (5 Dec) and 21-day R-77 (19 Dec) stay."
+      "note": "30 Nov: LC 16 re-solved cold on LeetCode, no solution seen (self-reported). No hints (confirmed 30 Nov); time and Accepted not submitted. 7-day R-76 (5 Dec) and 21-day R-77 (19 Dec) stay."
     },
     {
       "id": "R-76",

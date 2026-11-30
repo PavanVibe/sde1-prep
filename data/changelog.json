@@ -11,6 +11,13 @@
     {
       "date": "2026-11-30",
       "kind": "evidence",
+      "summary": "Hints confirmed as none for LC 503, LC 75 and LC 16 retests",
+      "details": "Self-reported 30 Nov: no hints used on R-69 (LC 503), R-72 (LC 75) and R-75 (LC 16). Cold, no solution seen, as logged on 30 Nov. Time and Accepted not submitted. No status moved.",
+      "changes": []
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "evidence",
       "summary": "LC 503, LC 75 and LC 16 retests passed (cold, no solution seen)",
       "details": "Self-reported: R-69 LC 503 and R-72 LC 75 on 29 Nov, R-75 LC 16 on 30 Nov, each re-solved cold on LeetCode with no solution seen. Hints not stated, so confirm; time and Accepted not submitted. Their 7-day and 21-day retests (R-70, R-71, R-73, R-74, R-76, R-77) stay pending. No status moved.",
       "changes": []
