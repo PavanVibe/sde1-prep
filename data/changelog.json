@@ -10,6 +10,13 @@
   "entries": [
     {
       "date": "2026-11-30",
+      "kind": "evidence",
+      "summary": "LC 49, 128, 901, 853 (new) done with the solution; not counted",
+      "details": "Self-reported 30 Nov: LC 49 and LC 128 (arrays and hashing, W0-6/W2-4) and LC 901 and LC 853 (monotonic stack, W1-6) solved with the solution seen. Not independent: W2-4 stays 0 of 6, W1-6 stays 0 of 3. Time, code and Accepted not submitted. Cold retests: LC 49 R-83/84/85, LC 128 R-86/87/88, LC 901 R-89/90/91, LC 853 R-92/93/94 (2 Dec, 7 Dec, 21 Dec). No status moved.",
+      "changes": []
+    },
+    {
+      "date": "2026-11-30",
       "kind": "plan",
       "summary": "Overdue 29 Nov mixed set moved into Tue 1 Dec; binary search leftover to Sat 5 Dec",
       "details": "You asked to adjust: the overdue mixed set of 4 (due 29 Nov, still overdue until done) is planned for Tue 1 Dec to clear it sooner; the binary search leftover (W1-4, 3 new, one on the answer) moves to Sat 5 Dec. Planned days only; no due date changed.",

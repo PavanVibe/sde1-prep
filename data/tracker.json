@@ -1723,6 +1723,46 @@
       "independence": "solution",
       "hint": "Solution seen (self-reported, 30 Nov)",
       "note": "W1-6 leftover new problem (assigned 28 Nov, done 30 Nov). Done with the solution, so it is not independent and does not count toward W1-6. Time, code and Accepted result not submitted. Cold retests R-80 (2 Dec), R-81 (7 Dec), R-82 (21 Dec)."
+    },
+    {
+      "lc": 49,
+      "title": "Group Anagrams",
+      "difficulty": "Medium",
+      "pattern": "Hashing (sorted string or count key -> list)",
+      "date": "2026-11-30",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported, 30 Nov)",
+      "note": "W0-6 / W2-4 arrays and hashing new problem, done 30 Nov with the solution, so it is not independent and does not count. Time, code and Accepted result not submitted. Cold retests R-83 (2 Dec), R-84 (7 Dec), R-85 (21 Dec)."
+    },
+    {
+      "lc": 128,
+      "title": "Longest Consecutive Sequence",
+      "difficulty": "Medium",
+      "pattern": "Hashing (set, start only where n-1 is absent)",
+      "date": "2026-11-30",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported, 30 Nov)",
+      "note": "W0-6 / W2-4 arrays and hashing new problem, done 30 Nov with the solution, so it is not independent and does not count. Time, code and Accepted result not submitted. Cold retests R-86 (2 Dec), R-87 (7 Dec), R-88 (21 Dec)."
+    },
+    {
+      "lc": 901,
+      "title": "Online Stock Span",
+      "difficulty": "Medium",
+      "pattern": "Monotonic stack (decreasing stack of price, span pairs)",
+      "date": "2026-11-30",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported, 30 Nov)",
+      "note": "W1-6 monotonic stack new problem, done 30 Nov with the solution, so it is not independent and does not count. Time, code and Accepted result not submitted. Cold retests R-89 (2 Dec), R-90 (7 Dec), R-91 (21 Dec)."
+    },
+    {
+      "lc": 853,
+      "title": "Car Fleet",
+      "difficulty": "Medium",
+      "pattern": "Stack / sorting (sort by position, compare arrival times)",
+      "date": "2026-11-30",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported, 30 Nov)",
+      "note": "W1-6 stack and monotonic stack new problem, done 30 Nov with the solution, so it is not independent and does not count. Time, code and Accepted result not submitted. Cold retests R-92 (2 Dec), R-93 (7 Dec), R-94 (21 Dec)."
     }
   ],
   "weaknesses": [
@@ -2518,6 +2558,102 @@
       "due": "2026-12-21",
       "state": "pending",
       "note": "21-day retest after the solution-seen solve on 30 Nov (monotonic stack, W1-6)."
+    },
+    {
+      "id": "R-83",
+      "weakness": null,
+      "task": "Re-solve LC 49 (Group Anagrams) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve on 30 Nov (W0-6 / W2-4 arrays and hashing)."
+    },
+    {
+      "id": "R-84",
+      "weakness": null,
+      "task": "Re-solve LC 49 (Group Anagrams) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve on 30 Nov (W0-6 / W2-4 arrays and hashing)."
+    },
+    {
+      "id": "R-85",
+      "weakness": null,
+      "task": "Re-solve LC 49 (Group Anagrams) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve on 30 Nov (W0-6 / W2-4 arrays and hashing)."
+    },
+    {
+      "id": "R-86",
+      "weakness": null,
+      "task": "Re-solve LC 128 (Longest Consecutive Sequence) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve on 30 Nov (W0-6 / W2-4 arrays and hashing)."
+    },
+    {
+      "id": "R-87",
+      "weakness": null,
+      "task": "Re-solve LC 128 (Longest Consecutive Sequence) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve on 30 Nov (W0-6 / W2-4 arrays and hashing)."
+    },
+    {
+      "id": "R-88",
+      "weakness": null,
+      "task": "Re-solve LC 128 (Longest Consecutive Sequence) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve on 30 Nov (W0-6 / W2-4 arrays and hashing)."
+    },
+    {
+      "id": "R-89",
+      "weakness": null,
+      "task": "Re-solve LC 901 (Online Stock Span) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve on 30 Nov (W1-6 monotonic stack)."
+    },
+    {
+      "id": "R-90",
+      "weakness": null,
+      "task": "Re-solve LC 901 (Online Stock Span) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve on 30 Nov (W1-6 monotonic stack)."
+    },
+    {
+      "id": "R-91",
+      "weakness": null,
+      "task": "Re-solve LC 901 (Online Stock Span) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve on 30 Nov (W1-6 monotonic stack)."
+    },
+    {
+      "id": "R-92",
+      "weakness": null,
+      "task": "Re-solve LC 853 (Car Fleet) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve on 30 Nov (W1-6 stack and monotonic stack)."
+    },
+    {
+      "id": "R-93",
+      "weakness": null,
+      "task": "Re-solve LC 853 (Car Fleet) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve on 30 Nov (W1-6 stack and monotonic stack)."
+    },
+    {
+      "id": "R-94",
+      "weakness": null,
+      "task": "Re-solve LC 853 (Car Fleet) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve on 30 Nov (W1-6 stack and monotonic stack)."
     }
   ],
   "nextActions": [
@@ -2525,7 +2661,7 @@
     "When you ask what to study, the answer is one small table: LC number, New or Retest, and the date it should have been finished. Nothing else.",
     "No explanations are asked: a retest passes on the cold solve alone (your decision, 27 Nov).",
     "Solve on LeetCode by default (from 26 Nov); report Accepted or not, hints, outside help and time. The Workbench is used only when you say 'open compiler' or ask for problems to be added.",
-    "RETESTS (old problems on schedule). Fri 27 Nov: R-42 LC 525 and R-45 LC 974 passed 27 Nov. Sat 28 Nov: R-61 LC 15 passed 28 Nov; R-51 LC 34, R-55 LC 33, R-58 LC 162 passed 28 Nov (cold, no hints). Sun 29 Nov: R-66 LC 881, R-69 LC 503, R-72 LC 75 passed (cold, no solution; hints not stated). Mon 30 Nov: R-75 LC 16 passed (cold, no solution; hints not stated). Wed 2 Dec: R-64 LC 875, R-65 LC 1493 (final passes), R-80 LC 402 (48 h). Week 2: R-07 linked lists (LC 2, LC 25 + 1 unseen) on Wed 2 Dec.",
+    "RETESTS (old problems on schedule). Fri 27 Nov: R-42 LC 525 and R-45 LC 974 passed 27 Nov. Sat 28 Nov: R-61 LC 15 passed 28 Nov; R-51 LC 34, R-55 LC 33, R-58 LC 162 passed 28 Nov (cold, no hints). Sun 29 Nov: R-66 LC 881, R-69 LC 503, R-72 LC 75 passed (cold, no solution; hints not stated). Mon 30 Nov: R-75 LC 16 passed (cold, no solution; hints not stated). Wed 2 Dec: R-64 LC 875, R-65 LC 1493 (final passes), R-80 LC 402 (48 h), and 48 h retests of LC 49, 128, 901, 853 (R-83, R-86, R-89, R-92). Week 2: R-07 linked lists (LC 2, LC 25 + 1 unseen) on Wed 2 Dec.",
     "NEW PROBLEMS (protected daily slot, 2 per weekday; count toward the goal only if solved alone within 35 min). Assigned: 26 Nov LC 15 (done with solution) and LC 881 (W1-5, done 27 Nov with the solution; not counted); 27 Nov LC 75 (W1-5 two pointers, done 27 Nov with the solution; not counted) and LC 503 (W1-6 monotonic stack, done 27 Nov with a hint; not counted). Sat 28 Nov: LC 167 and LC 1679 (W1-5, done alone, count: 2 of 3), LC 16 (W1-5, done with a hint; not counted); LC 901, LC 402, LC 853 (W1-6 stack and monotonic stack). Sun 29 Nov: unnamed mixed set of 4, chosen Sunday morning (3 depend on the 28 Nov binary search retests passing). Mon 30 Nov: LC 49 and LC 128 (arrays and hashing, from the 29 Oct W0-6 assignment; they also count toward W2-4), then the unfinished 28 Nov LC 901, 402, 853 and the 29 Nov mixed set of 4 (neither logged yet). LC 54 and LC 73 remain for later in Week 2. Goals: W1-5 3 independent unseen, W1-6 3, W1-4 binary search 3 (one on the answer) once the LC 34, 33, 162 retests pass. Week 2 day plan (30 Nov): Mon arrays and hashing + monotonic stack (LC 901, 853); Tue 1 Dec arrays and hashing + the overdue 29 Nov mixed set of 4; Wed linked lists + 1 two-pointer; Thu linked lists + prefix sums (LC 930, 1248); Fri intervals and greedy; Sat intervals and greedy + binary search (3 new, one on the answer); Sun Checkpoint 1.",
     "Paused until 1 Jan (shown in their own box, due dates unchanged): retests R-04, R-05, R-09, R-10, R-36; non-DSA goals of Weeks 0 to 6; tracks OS, databases, networking, distributed systems, internship, OOD, system design, behavioral; CS orals in Checkpoints 1 and 2."
   ],
@@ -2795,7 +2931,7 @@
           "item": "Arrays, hashing, prefix sum",
           "state": "partial",
           "doneDate": null,
-          "note": "Prefix sum: LC 974 and LC 560 judged on 28 Oct. Arrays and hashing: nothing logged. Assigned 29 Oct: arrays and hashing p25 to p28, prefix sum p12 and p13.",
+          "note": "Prefix sum: LC 974 and LC 560 judged on 28 Oct. Arrays and hashing: nothing logged. Assigned 29 Oct: arrays and hashing p25 to p28, prefix sum p12 and p13. 30 Nov: LC 49 and LC 128 done with the solution; not counted.",
           "refs": [
             {
               "track": "dsa",
@@ -2967,7 +3103,7 @@
           "item": "Stack and monotonic stack: 3 unseen mediums",
           "state": "partial",
           "doneDate": null,
-          "note": "27 Nov: LC 503 solved with a hint; does not count. Still 0 of 3. 30 Nov: LC 402 done with the solution; does not count. Still 0 of 3. LC 901 and LC 853 still owed.",
+          "note": "27 Nov: LC 503 solved with a hint; does not count. Still 0 of 3. 30 Nov: LC 402 done with the solution; does not count. Still 0 of 3. LC 901 and LC 853 still owed. 30 Nov: LC 901 and LC 853 done with the solution; do not count. Still 0 of 3; all assigned problems used, so 3 more unseen are needed.",
           "quota": "3 unseen independent",
           "refs": [
             {
@@ -3102,7 +3238,7 @@
           "item": "Arrays and hashing: 6 unseen",
           "state": "pending",
           "doneDate": null,
-          "note": "",
+          "note": "30 Nov: LC 49 and LC 128 done with the solution; not counted. 0 of 6.",
           "quota": "6 unseen mediums independent within 35 min",
           "refs": [
             {
