@@ -2567,7 +2567,7 @@
     },
     {
       "title": "Study answer format",
-      "text": "When you ask what to study, I reply with one small table only: LC number, New or Retest, and the date it should have been finished (due date; overdue dates shown as-is). No other text unless you ask."
+      "text": "When you ask what to study, I reply with tables only: (1) today's problems with columns Problem (LC number and title), Topic, Type (Main topic, Leftover or Retest) and Due date (overdue dates shown as-is); (2) the week by day: main topic, leftover topic, retests due. One main topic at a time, at most one leftover topic a day. No other text unless you ask. (Your decision, 30 Nov 2026; replaces the 27 Nov single-table format.)"
     },
     {
       "title": "New problems are assigned by date",
