@@ -10,12 +10,22 @@
   "entries": [
     {
       "date": "2026-12-03",
-      "kind": "evidence",
-      "summary": "NEW: LC 1248 done with the solution; redos on 5, 10 and 24 Dec",
+      "kind": "status",
+      "summary": "NEW: LC 930 solved alone (counts); LC 1248 with the solution. Prefix sums NOT STARTED -> PRACTICING",
       "details": [
-        "LC 1248 Count Number of Nice Subarrays (prefix sums, W0-6): solution seen (self-reported). It does not count toward the goal. Redos R-95 5 Dec, R-96 10 Dec, R-97 24 Dec."
+        "Both done on 2 Dec before 00:30 (self-reported).",
+        "LC 930 Binary Subarrays With Sum (W0-6, unseen): solved alone, no hints; time not submitted. Counts toward the goal. Mixed-set return R-98 on 16 Dec.",
+        "LC 1248 Count Number of Nice Subarrays (W0-6): solution seen; does not count. Redos R-95 4 Dec, R-96 9 Dec, R-97 23 Dec (first logged 3 Dec as done on 3 Dec; corrected to 2 Dec the same night, before any date was relied on).",
+        "Prefix sums PRACTICING: two independent solves (LC 560 on 28 Oct, LC 930 on 2 Dec) and cold re-solves passed after at least 2 days (LC 974, LC 525 on 27 Nov)."
       ],
-      "changes": []
+      "changes": [
+        {
+          "track": "dsa",
+          "topic": "Prefix sums",
+          "from": "NOT STARTED",
+          "to": "PRACTICING"
+        }
+      ]
     },
     {
       "date": "2026-12-03",

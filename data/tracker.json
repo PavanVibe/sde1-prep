@@ -55,7 +55,7 @@
       "id": "dsa",
       "name": "DSA in C++",
       "startsWeek": 0,
-      "lastEvidence": "2026-12-03",
+      "lastEvidence": "2026-12-02",
       "note": "Only work from Week 0 (20 Oct) counts. Sliding window, two pointers and binary search are PRACTICING. Linked lists reset to NOT STARTED on 2 Dec (its evidence was from August).",
       "topics": [
         {
@@ -100,10 +100,10 @@
         },
         {
           "name": "Prefix sums",
-          "status": "NOT STARTED",
-          "evidence": "—",
-          "lastTested": null,
-          "next": "Independent problems and follow-ups (Week 0)",
+          "status": "PRACTICING",
+          "evidence": "Independent solves: LC 560 (28 Oct), LC 930 unseen (2 Dec). Cold re-solves after at least 2 days passed: LC 974 and LC 525 (27 Nov, after failed attempts on 31 Oct). LC 1248 done with the solution (2 Dec). PRACTICING threshold met 2 Dec.",
+          "lastTested": "2026-12-02",
+          "next": "Three unseen mediums solved alone within 35 min, one with the pattern unnamed (UNDERSTOOD).",
           "gateTarget": "INTERVIEW READY"
         },
         {
@@ -1565,10 +1565,20 @@
       "title": "Count Number of Nice Subarrays",
       "difficulty": "Medium",
       "pattern": "Prefix sums (count of odd numbers) + hashing",
-      "date": "2026-12-03",
+      "date": "2026-12-02",
       "independence": "solution",
       "hint": "Solution seen (self-reported)",
-      "note": "NEW (W0-6). 3 Dec: done with the solution (self-reported). Not independent, does not count toward the goal. Redos R-95 (5 Dec), R-96 (10 Dec), R-97 (24 Dec)."
+      "note": "NEW (W0-6). 2 Dec (before 00:30): done with the solution (self-reported). Not independent, does not count toward the goal. Redos R-95 (4 Dec), R-96 (9 Dec), R-97 (23 Dec)."
+    },
+    {
+      "lc": 930,
+      "title": "Binary Subarrays With Sum",
+      "difficulty": "Medium",
+      "pattern": "Prefix sums + hashing",
+      "date": "2026-12-02",
+      "independence": "independent",
+      "hint": "None (self-reported)",
+      "note": "NEW (W0-6), unseen. 2 Dec (before 00:30): solved alone, no hints (self-reported); time not submitted. Counts toward the goal. Mixed-set return R-98 (16 Dec)."
     }
   ],
   "weaknesses": [
@@ -2440,25 +2450,33 @@
       "id": "R-95",
       "weakness": null,
       "task": "Re-solve LC 1248 cold on LeetCode, no hints, 35-minute cap",
-      "due": "2026-12-05",
+      "due": "2026-12-04",
       "state": "pending",
-      "note": "48-hour retest after the solution was seen on 3 Dec."
+      "note": "48-hour retest after the solution was seen on 2 Dec (before 00:30)."
     },
     {
       "id": "R-96",
       "weakness": null,
       "task": "Re-solve LC 1248 cold on LeetCode, no hints, 35-minute cap",
-      "due": "2026-12-10",
+      "due": "2026-12-09",
       "state": "pending",
-      "note": "7-day retest after the solution was seen on 3 Dec."
+      "note": "7-day retest after the solution was seen on 2 Dec (before 00:30)."
     },
     {
       "id": "R-97",
       "weakness": null,
       "task": "Re-solve LC 1248 cold on LeetCode, no hints, 35-minute cap",
-      "due": "2026-12-24",
+      "due": "2026-12-23",
       "state": "pending",
-      "note": "21-day retest after the solution was seen on 3 Dec."
+      "note": "21-day retest after the solution was seen on 2 Dec (before 00:30)."
+    },
+    {
+      "id": "R-98",
+      "weakness": null,
+      "task": "Mixed-set return: re-solve LC 930 cold, pattern unnamed, no hints, 35-minute cap",
+      "due": "2026-12-16",
+      "state": "pending",
+      "note": "About 14 days after the independent unseen solve on 2 Dec."
     }
   ],
   "nextActions": [
@@ -2721,7 +2739,7 @@
           "item": "Arrays, hashing, prefix sum",
           "state": "partial",
           "doneDate": null,
-          "note": "Prefix sum: LC 974 and LC 560 judged on 28 Oct. Arrays and hashing: nothing logged. Assigned 29 Oct: arrays and hashing p25 to p28, prefix sum p12 and p13. 30 Nov: LC 49 and LC 128 done with the solution; not counted. 3 Dec: LC 1248 done with the solution (not counted; redos scheduled).",
+          "note": "Prefix sum: LC 974 and LC 560 judged on 28 Oct. Arrays and hashing: nothing logged. Assigned 29 Oct: arrays and hashing p25 to p28, prefix sum p12 and p13. 30 Nov: LC 49 and LC 128 done with the solution; not counted. 2 Dec: LC 930 solved alone (counts); LC 1248 done with the solution (not counted; redos scheduled).",
           "refs": [
             {
               "track": "dsa",
@@ -4863,7 +4881,7 @@
           "type": "NEW",
           "ref": "W0-6",
           "since": "2026-10-25",
-          "result": null
+          "result": "alone"
         },
         {
           "lc": 1248,
