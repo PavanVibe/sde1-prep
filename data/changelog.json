@@ -9,6 +9,16 @@
   },
   "entries": [
     {
+      "date": "2026-12-03",
+      "kind": "evidence",
+      "summary": "REDO: LC 1493 and LC 875 solved alone (8:21 and 12 min); both closed",
+      "details": [
+        "2 Dec evening (before 00:30, self-reported): LC 1493 (R-65) solved alone, no hints, 8:21. LC 875 (R-64) solved alone, no hints, 12 min. Each was the second independent cold pass, so both problems are closed.",
+        "These were REDOs, so they do not count toward NEW goals and no status moved (UNDERSTOOD needs three unseen mediums). Still open from 2 Dec: LC 930 and LC 1248 (NEW), LC 49 and LC 128 (REDO); they go back to the top of the line."
+      ],
+      "changes": []
+    },
+    {
       "date": "2026-12-02",
       "kind": "plan",
       "summary": "Simpler system: one daily checklist (2 NEW + 4 REDO on weekdays); work before Week 0 no longer counts",

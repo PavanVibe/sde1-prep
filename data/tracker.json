@@ -5,7 +5,7 @@
     "target": "Amazon SDE-1",
     "sprintStart": "2026-10-20",
     "gateDate": "2027-02-15",
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-03",
     "schemaVersion": 1,
     "evidenceRule": "A status moves only on dated, unaided evidence: explaining it, applying it, handling edge cases, unseen problems and follow-ups without AI. Reading, watching or getting an AI explanation is not evidence. A timed solve done with AI is void.",
     "sources": "Seeded on 2026-10-20 from PROGRESS & READINESS (through 2026-08-18), MISTAKES & WEAKNESSES, AMAZON INTERVIEW STORIES, STUDY LOG (from 2026-10-15) and MASTER ROADMAP v2.2. Where they conflict, the STUDY LOG wins. From 2 Dec 2026 only work from Week 0 (20 Oct) counts; earlier work is in preWeek0Archive."
@@ -55,7 +55,7 @@
       "id": "dsa",
       "name": "DSA in C++",
       "startsWeek": 0,
-      "lastEvidence": "2026-11-28",
+      "lastEvidence": "2026-12-02",
       "note": "Only work from Week 0 (20 Oct) counts. Sliding window, two pointers and binary search are PRACTICING. Linked lists reset to NOT STARTED on 2 Dec (its evidence was from August).",
       "topics": [
         {
@@ -93,8 +93,8 @@
         {
           "name": "Sliding window",
           "status": "PRACTICING",
-          "evidence": "From 20 Oct: unseen solved alone: LC 1695 (25 Oct), LC 1493, LC 2024 (25 Nov), LC 1343. Cold re-solves passed: LC 643 (28 Oct), LC 209 (25 Nov), LC 713. Hint needed: LC 643 optimal (Week 0), LC 1052, LC 1658. R-08 on 25-26 Oct: 1 of 3 independent. PRACTICING threshold met on work from Week 0 on.",
-          "lastTested": "2026-10-26",
+          "evidence": "From 20 Oct: unseen solved alone: LC 1695 (25 Oct), LC 1493, LC 2024 (25 Nov), LC 1343. Cold re-solves passed: LC 643 (28 Oct), LC 209 (25 Nov), LC 713. Hint needed: LC 643 optimal (Week 0), LC 1052, LC 1658. R-08 on 25-26 Oct: 1 of 3 independent. PRACTICING threshold met on work from Week 0 on. 2 Dec: LC 1493 second cold pass, alone, 8:21 (closed).",
+          "lastTested": "2026-12-02",
           "next": "Derive fixed- and variable-size window invariants on unseen problems; retest LC 643, LC 209 and a mixed set",
           "gateTarget": "INTERVIEW READY"
         },
@@ -117,8 +117,8 @@
         {
           "name": "Binary search",
           "status": "PRACTICING",
-          "evidence": "From 20 Oct: LC 875 (binary search on the answer) taught 30 Oct, then solved cold alone 25 Nov. LC 153 cold, alone (26 Nov). LC 34, 33, 162 solution seen 26 Nov, then cold re-solves passed 28 Nov. 26 Nov placement quiz 3/5 (W-009). PRACTICING threshold met on work from Week 0 on.",
-          "lastTested": "2026-11-26",
+          "evidence": "From 20 Oct: LC 875 (binary search on the answer) taught 30 Oct, then solved cold alone 25 Nov. LC 153 cold, alone (26 Nov). LC 34, 33, 162 solution seen 26 Nov, then cold re-solves passed 28 Nov. 26 Nov placement quiz 3/5 (W-009). PRACTICING threshold met on work from Week 0 on. 2 Dec: LC 875 second cold pass, alone, 12 min (closed).",
+          "lastTested": "2026-12-02",
           "next": "Mixed and unseen retest, including rotated-array and peak variants (Week 1)",
           "gateTarget": "INTERVIEW READY"
         },
@@ -1311,10 +1311,10 @@
       "title": "Koko Eating Bananas",
       "difficulty": "Medium",
       "pattern": "Binary search on the answer",
-      "date": "2026-11-25",
+      "date": "2026-12-02",
       "independence": "independent",
       "hint": "None (self-reported)",
-      "note": "Not solved within the cap. Teach, then retest on 27 Oct (R-28) and 1 Nov (R-29). | R-28 cold retest: could not start, asked to be taught. Taught the predicate canFinish(k), ceiling division and the first-true search; solution code shown. Rewrote from memory in the Workbench (p19): attempt 1 Compile Error (missing ;, name mismatch cancheck/canfinish, mid = left = ..., int hours); attempt 2 Wrong Answer 51/52 (int hours overflowed on 'h huge'); attempt 3 Accepted 52/52 after the judge pointed to overflow. Timer not started on any attempt. Still uses int for (c + k - 1). Not independent. 25 Nov (R-40, cold retest after the solution was seen on 30 Oct): self-reported independent, no hints; time and code not submitted. 21-day retest R-41 still open."
+      "note": "Not solved within the cap. Teach, then retest on 27 Oct (R-28) and 1 Nov (R-29). | R-28 cold retest: could not start, asked to be taught. Taught the predicate canFinish(k), ceiling division and the first-true search; solution code shown. Rewrote from memory in the Workbench (p19): attempt 1 Compile Error (missing ;, name mismatch cancheck/canfinish, mid = left = ..., int hours); attempt 2 Wrong Answer 51/52 (int hours overflowed on 'h huge'); attempt 3 Accepted 52/52 after the judge pointed to overflow. Timer not started on any attempt. Still uses int for (c + k - 1). Not independent. 25 Nov (R-40, cold retest after the solution was seen on 30 Oct): self-reported independent, no hints; time and code not submitted. 21-day retest R-41 still open. | 2 Dec (R-64, cold redo): solved alone, no hints, 12 min (self-reported). Second independent cold pass: closed."
     },
     {
       "lc": 525,
@@ -1425,10 +1425,10 @@
       "title": "Longest Subarray of 1's After Deleting One Element",
       "difficulty": "Medium",
       "pattern": "Sliding window (at most one zero)",
-      "date": "2026-11-25",
+      "date": "2026-12-02",
       "independence": "independent",
       "hint": "None (self-reported)",
-      "note": "R-34 unseen problem, pattern unnamed. Accepted 311/311 on the first submit, 31:49. Window with at most one zero, answer right - left. You confirmed you saw the solution, so it is not independent. 25 Nov (R-37, cold retest): self-reported independent; time and code not submitted."
+      "note": "R-34 unseen problem, pattern unnamed. Accepted 311/311 on the first submit, 31:49. Window with at most one zero, answer right - left. You confirmed you saw the solution, so it is not independent. 25 Nov (R-37, cold retest): self-reported independent; time and code not submitted. | 2 Dec (R-65, cold redo): solved alone, no hints, 8:21 (self-reported). Second independent cold pass: closed."
     },
     {
       "lc": 2024,
@@ -1590,7 +1590,7 @@
       "retest": "29 Oct: unseen LC 1493 needed outside help; R-37 and R-39 due 31 Oct",
       "retestDue": "2026-10-31",
       "result": "Failed 2026-10-29",
-      "note": "Pre-Week-0 evidence (Aug) removed 2 Dec; only work from 20 Oct counts."
+      "note": "Pre-Week-0 evidence (Aug) removed 2 Dec; only work from 20 Oct counts. 2 Dec: LC 1493 cold redo passed alone in 8:21 (R-65)."
     },
     {
       "id": "W-005",
@@ -2183,16 +2183,16 @@
       "weakness": null,
       "task": "Re-solve LC 875 cold on LeetCode, no hints, 35-minute cap (second independent cold pass closes it)",
       "due": "2026-12-02",
-      "state": "pending",
-      "note": "Replaces R-29 and R-41 (your yes, 27 Nov)."
+      "state": "passed",
+      "note": "Replaces R-29 and R-41 (your yes, 27 Nov). 2 Dec (evening, before 00:30): LC 875 re-solved cold on LeetCode, solved alone, no hints (self-reported), 12 min. Second independent cold pass: problem closed."
     },
     {
       "id": "R-65",
       "weakness": "W-003",
       "task": "Re-solve LC 1493 cold on LeetCode, no hints, 35-minute cap (second independent cold pass closes it)",
       "due": "2026-12-02",
-      "state": "pending",
-      "note": "Replaces R-38 (your yes, 27 Nov)."
+      "state": "passed",
+      "note": "Replaces R-38 (your yes, 27 Nov). 2 Dec (evening, before 00:30): LC 1493 re-solved cold on LeetCode, solved alone, no hints (self-reported), 8:21. Second independent cold pass: problem closed."
     },
     {
       "id": "R-66",
@@ -4865,7 +4865,7 @@
           "type": "REDO",
           "ref": "R-64",
           "since": "2026-12-02",
-          "result": null
+          "result": "alone"
         },
         {
           "lc": 1493,
@@ -4874,7 +4874,7 @@
           "type": "REDO",
           "ref": "R-65",
           "since": "2026-12-02",
-          "result": null
+          "result": "alone"
         }
       ]
     },
