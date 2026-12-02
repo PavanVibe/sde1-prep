@@ -55,7 +55,7 @@
       "id": "dsa",
       "name": "DSA in C++",
       "startsWeek": 0,
-      "lastEvidence": "2026-12-02",
+      "lastEvidence": "2026-12-03",
       "note": "Only work from Week 0 (20 Oct) counts. Sliding window, two pointers and binary search are PRACTICING. Linked lists reset to NOT STARTED on 2 Dec (its evidence was from August).",
       "topics": [
         {
@@ -1559,6 +1559,16 @@
       "independence": "solution",
       "hint": "Solution seen (self-reported, 30 Nov)",
       "note": "W1-6 stack and monotonic stack new problem, done 30 Nov with the solution, so it is not independent and does not count. Time, code and Accepted result not submitted. Cold retests R-92 (2 Dec), R-93 (7 Dec), R-94 (21 Dec)."
+    },
+    {
+      "lc": 1248,
+      "title": "Count Number of Nice Subarrays",
+      "difficulty": "Medium",
+      "pattern": "Prefix sums (count of odd numbers) + hashing",
+      "date": "2026-12-03",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "NEW (W0-6). 3 Dec: done with the solution (self-reported). Not independent, does not count toward the goal. Redos R-95 (5 Dec), R-96 (10 Dec), R-97 (24 Dec)."
     }
   ],
   "weaknesses": [
@@ -2425,6 +2435,30 @@
       "due": "2026-12-21",
       "state": "pending",
       "note": "21-day retest after the solution-seen solve on 30 Nov (W1-6 stack and monotonic stack)."
+    },
+    {
+      "id": "R-95",
+      "weakness": null,
+      "task": "Re-solve LC 1248 cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-05",
+      "state": "pending",
+      "note": "48-hour retest after the solution was seen on 3 Dec."
+    },
+    {
+      "id": "R-96",
+      "weakness": null,
+      "task": "Re-solve LC 1248 cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-10",
+      "state": "pending",
+      "note": "7-day retest after the solution was seen on 3 Dec."
+    },
+    {
+      "id": "R-97",
+      "weakness": null,
+      "task": "Re-solve LC 1248 cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-24",
+      "state": "pending",
+      "note": "21-day retest after the solution was seen on 3 Dec."
     }
   ],
   "nextActions": [
@@ -2687,7 +2721,7 @@
           "item": "Arrays, hashing, prefix sum",
           "state": "partial",
           "doneDate": null,
-          "note": "Prefix sum: LC 974 and LC 560 judged on 28 Oct. Arrays and hashing: nothing logged. Assigned 29 Oct: arrays and hashing p25 to p28, prefix sum p12 and p13. 30 Nov: LC 49 and LC 128 done with the solution; not counted.",
+          "note": "Prefix sum: LC 974 and LC 560 judged on 28 Oct. Arrays and hashing: nothing logged. Assigned 29 Oct: arrays and hashing p25 to p28, prefix sum p12 and p13. 30 Nov: LC 49 and LC 128 done with the solution; not counted. 3 Dec: LC 1248 done with the solution (not counted; redos scheduled).",
           "refs": [
             {
               "track": "dsa",
@@ -4838,7 +4872,7 @@
           "type": "NEW",
           "ref": "W0-6",
           "since": "2026-10-25",
-          "result": null
+          "result": "solution"
         },
         {
           "lc": 49,

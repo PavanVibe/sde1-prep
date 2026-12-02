@@ -11,6 +11,15 @@
     {
       "date": "2026-12-03",
       "kind": "evidence",
+      "summary": "NEW: LC 1248 done with the solution; redos on 5, 10 and 24 Dec",
+      "details": [
+        "LC 1248 Count Number of Nice Subarrays (prefix sums, W0-6): solution seen (self-reported). It does not count toward the goal. Redos R-95 5 Dec, R-96 10 Dec, R-97 24 Dec."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "evidence",
       "summary": "REDO: LC 1493 and LC 875 solved alone (8:21 and 12 min); both closed",
       "details": [
         "2 Dec evening (before 00:30, self-reported): LC 1493 (R-65) solved alone, no hints, 8:21. LC 875 (R-64) solved alone, no hints, 12 min. Each was the second independent cold pass, so both problems are closed.",
