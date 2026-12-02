@@ -336,3 +336,15 @@ details.note-card > summary:focus-visible { outline: 2px solid var(--ink); outli
 details.note-card .note-title { font-weight: 700; font-size: 1.02rem; }
 details.note-card summary .from { margin: 0; }
 details.note-card .note-inner { padding: 0 0 1rem 1.6rem; }
+
+/* daily checklist (2 Dec 2026) */
+.pill.new { border-color: var(--ok); color: var(--ok); }
+.pill.redo { border-color: var(--s3); color: var(--s3); }
+table.checklist td { vertical-align: top; }
+table.checklist tr.done td { opacity: 0.6; }
+table.checklist tr.done td:nth-child(2) b { text-decoration: line-through; }
+ol.line { margin: 0.3rem 0 0.4rem; padding-left: 1.4rem; }
+ol.line li { margin: 0.2rem 0; }
+h3 .pill { vertical-align: 0.1em; margin-right: 0.2rem; }
+details.more { margin-top: 2.4rem; border-top: 2px solid var(--rule); padding-top: 0.6rem; }
+details.more > summary { cursor: pointer; font-weight: 700; }

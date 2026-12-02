@@ -9,6 +9,74 @@
   },
   "entries": [
     {
+      "date": "2026-12-02",
+      "kind": "plan",
+      "summary": "Simpler system: one daily checklist (2 NEW + 4 REDO on weekdays); work before Week 0 no longer counts",
+      "details": [
+        "Your decision, 2 Dec: the old daily rules were too confusing. New system, 4 rules: (1) one checklist a day sized to your time: weekday 2 NEW + 4 REDO, Saturday 6 + 6, Sunday 4 + 4; (2) two labels only, NEW and REDO; (3) anything not finished goes back to the top of the waiting line, oldest first, nothing deleted, no date moved; (4) redos are scheduled automatically (48 h / 7 d / 21 d after help; one mixed-set return about 14 days after a solve alone).",
+        "Dropped: the pattern-block rule, the leftover-topic slot, the week table and R-numbers in what you see. The Today page now shows the checklist and the waiting line.",
+        "The waiting line holds 31 NEW problems owed from Weeks 0-2 (prefix sums LC 930, 1248; arrays LC 54, 73; monotonic stack 3; the 29 Nov mixed set of 4; two pointers 1; binary search 3; arrays and hashing 4; linked lists 6; intervals and greedy 6), oldest first. Today, Wed 2 Dec: LC 930, LC 1248 (NEW), LC 49, 128, 875, 1493 (REDO).",
+        "Your decision, 2 Dec: work before Week 0 (before 20 Oct) does not count. The 19 August DSA log rows and weaknesses W-006 and W-007 (15 Oct diagnostic) moved to preWeek0Archive. W-002, W-003 and W-005 keep only their Week 0+ evidence. Linked lists and 8 OS topics reset to NOT STARTED (their evidence was all from before Week 0). Sliding window, two pointers and binary search stay PRACTICING on Week 0+ evidence.",
+        "R-07 (LC 2, 25, first solved in August) dropped; W2-5 is now 6 unseen linked-list problems. No due date moved."
+      ],
+      "changes": [
+        {
+          "track": "dsa",
+          "topic": "Linked lists",
+          "from": "PRACTICING",
+          "to": "NOT STARTED"
+        },
+        {
+          "track": "os",
+          "topic": "Processes vs threads",
+          "from": "LEARNING",
+          "to": "NOT STARTED"
+        },
+        {
+          "track": "os",
+          "topic": "Basic IPC",
+          "from": "LEARNING",
+          "to": "NOT STARTED"
+        },
+        {
+          "track": "os",
+          "topic": "Context switching",
+          "from": "LEARNING",
+          "to": "NOT STARTED"
+        },
+        {
+          "track": "os",
+          "topic": "Synchronization",
+          "from": "LEARNING",
+          "to": "NOT STARTED"
+        },
+        {
+          "track": "os",
+          "topic": "Mutexes and locks",
+          "from": "LEARNING",
+          "to": "NOT STARTED"
+        },
+        {
+          "track": "os",
+          "topic": "Deadlocks",
+          "from": "LEARNING",
+          "to": "NOT STARTED"
+        },
+        {
+          "track": "os",
+          "topic": "Scheduling",
+          "from": "LEARNING",
+          "to": "NOT STARTED"
+        },
+        {
+          "track": "os",
+          "topic": "System calls",
+          "from": "LEARNING",
+          "to": "NOT STARTED"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "kind": "evidence",
       "summary": "LC 49, 128, 901, 853 (new) done with the solution; not counted",

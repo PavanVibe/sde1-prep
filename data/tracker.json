@@ -5,10 +5,10 @@
     "target": "Amazon SDE-1",
     "sprintStart": "2026-10-20",
     "gateDate": "2027-02-15",
-    "lastUpdated": "2026-11-30",
+    "lastUpdated": "2026-12-02",
     "schemaVersion": 1,
     "evidenceRule": "A status moves only on dated, unaided evidence: explaining it, applying it, handling edge cases, unseen problems and follow-ups without AI. Reading, watching or getting an AI explanation is not evidence. A timed solve done with AI is void.",
-    "sources": "Seeded on 2026-10-20 from PROGRESS & READINESS (through 2026-08-18), MISTAKES & WEAKNESSES, AMAZON INTERVIEW STORIES, STUDY LOG (from 2026-10-15) and MASTER ROADMAP v2.2. Where they conflict, the STUDY LOG wins."
+    "sources": "Seeded on 2026-10-20 from PROGRESS & READINESS (through 2026-08-18), MISTAKES & WEAKNESSES, AMAZON INTERVIEW STORIES, STUDY LOG (from 2026-10-15) and MASTER ROADMAP v2.2. Where they conflict, the STUDY LOG wins. From 2 Dec 2026 only work from Week 0 (20 Oct) counts; earlier work is in preWeek0Archive."
   },
   "statusScale": [
     "NOT STARTED",
@@ -56,7 +56,7 @@
       "name": "DSA in C++",
       "startsWeek": 0,
       "lastEvidence": "2026-11-28",
-      "note": "Sliding window, binary search and linked lists are PRACTICING on mixed evidence. Nothing else has evidence yet. Checkpoints fall on Day 5, 47, 61, 82 and 103; the gate is Day 118. Hard problems, tries, shortest paths and MST are outside this sprint.",
+      "note": "Only work from Week 0 (20 Oct) counts. Sliding window, two pointers and binary search are PRACTICING. Linked lists reset to NOT STARTED on 2 Dec (its evidence was from August).",
       "topics": [
         {
           "name": "Arrays",
@@ -93,7 +93,7 @@
         {
           "name": "Sliding window",
           "status": "PRACTICING",
-          "evidence": "Independent: LC 3, 438, 904, 1004, 1695. Hint needed: LC 643 (optimal), 567, 1052, 1658. Solution help: LC 424. Not solved: LC 209. R-08 on 25-26 Oct: 1 of 3 independent.",
+          "evidence": "From 20 Oct: unseen solved alone: LC 1695 (25 Oct), LC 1493, LC 2024 (25 Nov), LC 1343. Cold re-solves passed: LC 643 (28 Oct), LC 209 (25 Nov), LC 713. Hint needed: LC 643 optimal (Week 0), LC 1052, LC 1658. R-08 on 25-26 Oct: 1 of 3 independent. PRACTICING threshold met on work from Week 0 on.",
           "lastTested": "2026-10-26",
           "next": "Derive fixed- and variable-size window invariants on unseen problems; retest LC 643, LC 209 and a mixed set",
           "gateTarget": "INTERVIEW READY"
@@ -101,8 +101,8 @@
         {
           "name": "Prefix sums",
           "status": "NOT STARTED",
-          "evidence": "Historical independent LC 560 only; not yet a structured track",
-          "lastTested": "2026-08-18",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Independent problems and follow-ups (Week 0)",
           "gateTarget": "INTERVIEW READY"
         },
@@ -117,16 +117,16 @@
         {
           "name": "Binary search",
           "status": "PRACTICING",
-          "evidence": "Independent: LC 278. Assistance not recorded: LC 704, 35. Not solved: LC 34. Solution used: LC 153, 33, 162. 30 Oct: LC 875 (binary search on the answer) taught, solution seen; Accepted on attempt 3, not independent. 26 Nov: placement quiz 3/5 (termination and rotated sorted half missed; W-009); taught the same day. Not evidence of mastery. 26 Nov: LC 153 cold, self-reported independent. 26 Nov: LC 33 solution seen. 26 Nov: LC 162 solution seen; R-06 not passed (1 of 4 cold).",
+          "evidence": "From 20 Oct: LC 875 (binary search on the answer) taught 30 Oct, then solved cold alone 25 Nov. LC 153 cold, alone (26 Nov). LC 34, 33, 162 solution seen 26 Nov, then cold re-solves passed 28 Nov. 26 Nov placement quiz 3/5 (W-009). PRACTICING threshold met on work from Week 0 on.",
           "lastTested": "2026-11-26",
           "next": "Mixed and unseen retest, including rotated-array and peak variants (Week 1)",
           "gateTarget": "INTERVIEW READY"
         },
         {
           "name": "Linked lists",
-          "status": "PRACTICING",
-          "evidence": "Independent: LC 19, 21, 141. Assistance not recorded: LC 160, 206, 876, 24. Hint or solution used: LC 142, 2, 25.",
-          "lastTested": "2026-08-18",
+          "status": "NOT STARTED",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Independent implementation across more variants, edge cases and follow-ups (Week 2 retest)",
           "gateTarget": "INTERVIEW READY"
         },
@@ -296,30 +296,30 @@
       "id": "os",
       "name": "Operating systems",
       "startsWeek": 2,
-      "lastEvidence": "2026-10-15",
+      "lastEvidence": null,
       "note": "Overall LEARNING. Studied on 2026-08-18 and covered well then, but the 2026-10-15 diagnostic showed a retention gap: a last-seat booking race was answered as a deadlock (W-005). Study paused before virtual memory and paging. The Week 2 retest is the next real test.",
       "topics": [
         {
           "name": "Processes vs threads",
-          "status": "LEARNING",
-          "evidence": "Learned and evaluated on 2026-08-18",
-          "lastTested": "2026-08-18",
+          "status": "NOT STARTED",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Repeated explanation and follow-up testing",
           "gateTarget": "STRONG"
         },
         {
           "name": "Basic IPC",
-          "status": "LEARNING",
-          "evidence": "Shared memory and basic IPC learned and evaluated",
-          "lastTested": "2026-08-18",
+          "status": "NOT STARTED",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Apply and explain IPC trade-offs",
           "gateTarget": "STRONG"
         },
         {
           "name": "Context switching",
-          "status": "LEARNING",
-          "evidence": "Mechanism and overhead learned and evaluated",
-          "lastTested": "2026-08-18",
+          "status": "NOT STARTED",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Explain the mechanism and handle follow-ups",
           "gateTarget": "STRONG"
         },
@@ -341,41 +341,41 @@
         },
         {
           "name": "Synchronization",
-          "status": "LEARNING",
-          "evidence": "Race conditions and critical sections learned on 2026-08-18. Diagnostic 2026-10-15: could not recognize a race in a booking scenario (W-005).",
-          "lastTested": "2026-10-15",
+          "status": "NOT STARTED",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Concurrency scenarios and follow-ups",
           "gateTarget": "STRONG"
         },
         {
           "name": "Mutexes and locks",
-          "status": "LEARNING",
-          "evidence": "Mutexes and semaphores learned and evaluated",
-          "lastTested": "2026-08-18",
+          "status": "NOT STARTED",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Reason about races and choose a synchronization method",
           "gateTarget": "STRONG"
         },
         {
           "name": "Deadlocks",
-          "status": "LEARNING",
-          "evidence": "Deadlocks and consistent lock ordering learned and evaluated",
-          "lastTested": "2026-08-18",
+          "status": "NOT STARTED",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Detection and prevention reasoning with follow-ups",
           "gateTarget": "STRONG"
         },
         {
           "name": "Scheduling",
-          "status": "LEARNING",
-          "evidence": "FCFS, SJF, Round Robin, waiting and response time, starvation",
-          "lastTested": "2026-08-18",
+          "status": "NOT STARTED",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Compare scheduling strategies in scenarios",
           "gateTarget": "STRONG"
         },
         {
           "name": "System calls",
-          "status": "LEARNING",
-          "evidence": "User vs kernel mode and conceptual system calls",
-          "lastTested": "2026-08-18",
+          "status": "NOT STARTED",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Explain the user and kernel boundary with follow-ups",
           "gateTarget": "STRONG"
         }
@@ -386,7 +386,7 @@
       "id": "db",
       "name": "Databases",
       "startsWeek": 1,
-      "lastEvidence": "2026-10-15",
+      "lastEvidence": null,
       "note": "No study logged. The 2026-10-15 baseline showed gaps, so every topic stays NOT STARTED. Week 1 covers SQL, joins, indexes, transactions and isolation.",
       "topics": [
         {
@@ -408,16 +408,16 @@
         {
           "name": "Indexes",
           "status": "NOT STARTED",
-          "evidence": "Diagnostic 2026-10-15: knew B-tree and separate storage; write cost and when an index does not help were blank",
-          "lastTested": "2026-10-15",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Explain trade-offs (Week 1)",
           "gateTarget": "STRONG"
         },
         {
           "name": "Transactions",
           "status": "NOT STARTED",
-          "evidence": "Diagnostic 2026-10-15: last-seat race answered as a deadlock (W-005)",
-          "lastTested": "2026-10-15",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Failure scenarios (Week 1)",
           "gateTarget": "STRONG"
         },
@@ -448,8 +448,8 @@
         {
           "name": "NoSQL",
           "status": "NOT STARTED",
-          "evidence": "Diagnostic 2026-10-15: SQL vs Mongo answered on data shape only, no trade-offs",
-          "lastTested": "2026-10-15",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Model comparison (Week 1)",
           "gateTarget": "STRONG"
         },
@@ -476,14 +476,14 @@
       "id": "net",
       "name": "Networking",
       "startsWeek": 2,
-      "lastEvidence": "2026-10-15",
+      "lastEvidence": null,
       "note": "No study logged. The request-lifecycle question in the 2026-10-15 baseline described browser events only (W-004). HTTP, REST and JWT come first in Week 0; the rest of networking is Week 2.",
       "topics": [
         {
           "name": "HTTP",
           "status": "NOT STARTED",
-          "evidence": "Diagnostic 2026-10-15: status codes and methods weak (401 vs 403, PUT and PATCH blank)",
-          "lastTested": "2026-10-15",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Request lifecycle (Lesson 1, Week 0)",
           "gateTarget": "STRONG"
         },
@@ -514,16 +514,16 @@
         {
           "name": "DNS",
           "status": "NOT STARTED",
-          "evidence": "Diagnostic 2026-10-15: omitted from the request lifecycle answer (W-004)",
-          "lastTested": "2026-10-15",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Resolution flow (Week 2)",
           "gateTarget": "STRONG"
         },
         {
           "name": "REST",
           "status": "NOT STARTED",
-          "evidence": "Diagnostic 2026-10-15: API design question blank",
-          "lastTested": "2026-10-15",
+          "evidence": "—",
+          "lastTested": null,
           "next": "API design (Week 0)",
           "gateTarget": "STRONG"
         },
@@ -550,30 +550,30 @@
       "id": "dist",
       "name": "Distributed systems",
       "startsWeek": 3,
-      "lastEvidence": "2026-10-15",
+      "lastEvidence": null,
       "note": "No study logged. The crash question in the 2026-10-15 baseline covered durable job state but missed acknowledgement, redelivery and idempotency (W-006). Week 3 is the scheduled block; sharding and consistency stay light.",
       "topics": [
         {
           "name": "Queues",
           "status": "NOT STARTED",
-          "evidence": "Diagnostic 2026-10-15: knew job state must be durable (partial)",
-          "lastTested": "2026-10-15",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Design and failure cases (Week 3)",
           "gateTarget": "STRONG"
         },
         {
           "name": "Retries",
           "status": "NOT STARTED",
-          "evidence": "Diagnostic 2026-10-15: blank",
-          "lastTested": "2026-10-15",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Backoff and idempotency reasoning (Week 3)",
           "gateTarget": "STRONG"
         },
         {
           "name": "Idempotency",
           "status": "NOT STARTED",
-          "evidence": "Diagnostic 2026-10-15: missed in the crash scenario (W-006)",
-          "lastTested": "2026-10-15",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Duplicate request scenario (Week 3)",
           "gateTarget": "STRONG"
         },
@@ -596,8 +596,8 @@
         {
           "name": "Caching",
           "status": "NOT STARTED",
-          "evidence": "Diagnostic 2026-10-15: blank",
-          "lastTested": "2026-10-15",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Invalidation and trade-offs (Week 3)",
           "gateTarget": "STRONG"
         },
@@ -640,7 +640,7 @@
       "id": "alch",
       "name": "Internship engineering (Alchemic)",
       "startsWeek": 0,
-      "lastEvidence": "2026-10-15",
+      "lastEvidence": null,
       "note": "Overall LEARNING from source-backed study notes, which is not interview mastery. On 2026-10-15 you could not yet describe what the background job worker does or how it handles failure (W-007). Module names are generic on purpose: this site is public, so no proprietary file names or internals appear here.",
       "topics": [
         {
@@ -684,8 +684,8 @@
         {
           "name": "Background job worker",
           "status": "NOT STARTED",
-          "evidence": "Diagnostic 2026-10-15: could not explain what it does or how it handles failure (W-007)",
-          "lastTested": "2026-10-15",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Explain lifecycle and concurrency (Weeks 2 and 3)",
           "gateTarget": "STRONG"
         },
@@ -873,7 +873,7 @@
       "id": "sd",
       "name": "System design",
       "startsWeek": 4,
-      "lastEvidence": "2026-10-15",
+      "lastEvidence": null,
       "note": "Framework and two designs in Week 4 at SDE-1 depth, then one mock in Week 5. The only evidence so far is a blank API-design answer in the 2026-10-15 baseline.",
       "topics": [
         {
@@ -887,8 +887,8 @@
         {
           "name": "API design",
           "status": "NOT STARTED",
-          "evidence": "Diagnostic 2026-10-15: blank",
-          "lastTested": "2026-10-15",
+          "evidence": "—",
+          "lastTested": null,
           "next": "Design exercises",
           "gateTarget": "STRONG"
         },
@@ -1236,16 +1236,6 @@
       "note": "Cold retest R-11, self-reported independent on 24 Oct; code and time not submitted. 20 Oct attempt used a hint. W-001 stays open until the 27 Oct retest (R-12). 28 Oct (R-12, 7-day retest): Submit smvr33b57ycsg judged Accepted 11/11 (all hidden groups, including the large-input time check), 0 hints, no outside help, 3:51 on the clock. Code: fixed window of k, sum += nums[i] - nums[i-k], max tracked, divided by k at the end. The written explanation of the O(n) update was not given yet, so W-001 stays open until it is. Small cleanup: the nums.empty() check is dead code under the constraints."
     },
     {
-      "lc": 3,
-      "title": "Longest Substring Without Repeating Characters",
-      "difficulty": "Medium",
-      "pattern": "Sliding window + hashing",
-      "date": "2026-08-12",
-      "independence": "independent",
-      "hint": "None",
-      "note": "Optimal O(n), no hint."
-    },
-    {
       "lc": 209,
       "title": "Minimum Size Subarray Sum",
       "difficulty": "Medium",
@@ -1254,57 +1244,6 @@
       "independence": "independent",
       "hint": "None (self-reported)",
       "note": "Cold retest R-02, self-reported independent on 24 Oct; code, time and shrink-condition explanation not submitted. 12 Aug: unsolved. W-002 stays open until a 7-day retest (R-18). 25 Nov (R-18): self-reported independent; time, code and shrink-condition explanation not submitted."
-    },
-    {
-      "lc": 567,
-      "title": "Permutation in String",
-      "difficulty": "Medium",
-      "pattern": "Sliding window",
-      "date": "2026-08-13",
-      "independence": "hinted",
-      "hint": "Hint needed",
-      "note": "Invariant derivation not yet consistent."
-    },
-    {
-      "lc": 438,
-      "title": "Find All Anagrams in a String",
-      "difficulty": "Medium",
-      "pattern": "Sliding window",
-      "date": "2026-08-13",
-      "independence": "independent",
-      "hint": "None",
-      "note": "Positive transfer; does not close W-003 on its own."
-    },
-    {
-      "lc": 424,
-      "title": "Longest Repeating Character Replacement",
-      "difficulty": "Medium",
-      "pattern": "Sliding window",
-      "date": "2026-08-13",
-      "independence": "solution",
-      "hint": "Solution help",
-      "note": "Unseen variant not independent."
-    },
-    {
-      "lc": 1004,
-      "title": "Max Consecutive Ones III",
-      "difficulty": "Medium",
-      "pattern": "Sliding window",
-      "date": "2026-08-15",
-      "independence": "independent",
-      "hint": "None",
-      "note": "Mixed evidence still does not establish consistent mastery."
-    },
-    {
-      "lc": 904,
-      "title": "Fruit Into Baskets",
-      "difficulty": "Medium",
-      "pattern": "Sliding window",
-      "date": "2026-08-18",
-      "dateNote": "from sync",
-      "independence": "independent",
-      "hint": "None",
-      "note": ""
     },
     {
       "lc": 560,
@@ -1316,17 +1255,6 @@
       "independence": "independent",
       "hint": "0 hints; no outside help logged (judged)",
       "note": "Prefix sums stays NOT STARTED as a structured track. 28 Oct: Submit smvr5npbex84g Accepted 10/10 on attempt 1, 0:30 on the clock. The code matches the pattern 3 template in your notes, read earlier the same night."
-    },
-    {
-      "lc": 142,
-      "title": "Linked List Cycle II",
-      "difficulty": "Medium",
-      "pattern": "Linked lists",
-      "date": "2026-08-18",
-      "dateNote": "from sync",
-      "independence": "hinted",
-      "hint": "Hint needed",
-      "note": "Your study note: once slow meets fast, set a pointer to the head and move it and slow one step at a time; where they meet is the cycle start. This is a recipe, not an explanation: why it works is untested. Not an independent-solve claim."
     },
     {
       "lc": 53,
@@ -1419,127 +1347,6 @@
       "note": "Cold retest R-15. You wrote if (product < k) count++; the correct update is count += right - left + 1, because every subarray ending at right and starting anywhere from left to right is valid. 21 Oct: solution used. Adds evidence to W-002. Cold again on 26 Oct (R-21) and 28 Oct (R-16). 27 Oct (R-21): Submit smvpo4mnse5ht judged by the real g++ judge: Runtime Error on sample 2 (k = 0), SIGFPE. The shrink loop divides by nums[left] even when the window is empty, so with k <= 1 it reads past the array. Sample 1 passed. 5:38 on the clock. Not a pass; cold retest R-16 on 28 Oct. Attempt 2 (smvpog5tqdvjd), after the verdict was explained: added if (k <= 1) return 0; Accepted 2018/2018. A corrected resubmit, not a cold pass. Marked independent at your request on 27 Oct: you said the k = 0 constraint was missed through not reading the statement, not a gap in the method. The fix was made after the failing case was explained. 28 Oct (R-16, cold): Submit smvr2wifwrx5i judged Accepted 19/19, 0 hints, no outside help. The k <= 1 guard was written up front this time. The timer was not started, so there is no time. The if (product < k) before count += right - left + 1 is always true after the shrink loop and can go. 26 Nov (R-35, cold, LeetCode): self-reported, no hints; time not submitted. Closed: two independent cold passes (28 Oct, 26 Nov) under the re-solve rule."
     },
     {
-      "lc": 19,
-      "title": "Remove Nth Node From End of List",
-      "difficulty": "Medium",
-      "pattern": "Linked lists",
-      "date": "2026-08-18",
-      "dateNote": "from sync",
-      "independence": "independent",
-      "hint": "None",
-      "note": "Two methods exist; marked for later review."
-    },
-    {
-      "lc": 21,
-      "title": "Merge Two Sorted Lists",
-      "difficulty": "Easy",
-      "pattern": "Linked lists",
-      "date": "2026-08-18",
-      "dateNote": "from sync",
-      "independence": "independent",
-      "hint": "None",
-      "note": ""
-    },
-    {
-      "lc": 160,
-      "title": "Intersection of Two Linked Lists",
-      "difficulty": "Easy",
-      "pattern": "Linked lists",
-      "date": "2026-08-18",
-      "dateNote": "from sync",
-      "independence": "unspecified",
-      "hint": "Not recorded",
-      "note": "Completed; marked for later review."
-    },
-    {
-      "lc": 141,
-      "title": "Linked List Cycle",
-      "difficulty": "Easy",
-      "pattern": "Linked lists",
-      "date": "2026-08-18",
-      "dateNote": "from sync",
-      "independence": "independent",
-      "hint": "None",
-      "note": ""
-    },
-    {
-      "lc": 206,
-      "title": "Reverse Linked List",
-      "difficulty": "Easy",
-      "pattern": "Linked lists",
-      "date": "2026-08-18",
-      "dateNote": "from sync",
-      "independence": "unspecified",
-      "hint": "Not recorded",
-      "note": "Completed."
-    },
-    {
-      "lc": 876,
-      "title": "Middle of the Linked List",
-      "difficulty": "Easy",
-      "pattern": "Linked lists",
-      "date": "2026-08-18",
-      "dateNote": "from sync",
-      "independence": "unspecified",
-      "hint": "Not recorded",
-      "note": "Completed."
-    },
-    {
-      "lc": 2,
-      "title": "Add Two Numbers",
-      "difficulty": "Medium",
-      "pattern": "Linked lists",
-      "date": "2026-08-18",
-      "dateNote": "from sync",
-      "independence": "solution",
-      "hint": "Solution used",
-      "note": "Pointer and carry handling needs a retest."
-    },
-    {
-      "lc": 24,
-      "title": "Swap Nodes in Pairs",
-      "difficulty": "Medium",
-      "pattern": "Linked lists",
-      "date": "2026-08-18",
-      "dateNote": "from sync",
-      "independence": "unspecified",
-      "hint": "Not recorded",
-      "note": "Completed."
-    },
-    {
-      "lc": 25,
-      "title": "Reverse Nodes in k-Group",
-      "difficulty": "Hard",
-      "pattern": "Linked lists",
-      "date": "2026-08-18",
-      "dateNote": "from sync",
-      "independence": "solution",
-      "hint": "Solution used",
-      "note": "Complex pointer manipulation needs a retest."
-    },
-    {
-      "lc": 704,
-      "title": "Binary Search",
-      "difficulty": "Easy",
-      "pattern": "Binary search",
-      "date": "2026-08-18",
-      "dateNote": "from sync",
-      "independence": "unspecified",
-      "hint": "Not recorded",
-      "note": "Completed."
-    },
-    {
-      "lc": 35,
-      "title": "Search Insert Position",
-      "difficulty": "Easy",
-      "pattern": "Binary search",
-      "date": "2026-08-18",
-      "dateNote": "from sync",
-      "independence": "unspecified",
-      "hint": "Not recorded",
-      "note": "Completed."
-    },
-    {
       "lc": 34,
       "title": "Find First and Last Position of Element in Sorted Array",
       "difficulty": "Medium",
@@ -1549,17 +1356,6 @@
       "independence": "solution",
       "hint": "Full solution shown (26 Nov)",
       "note": "Unseen-variant gap remains. 26 Nov: approach taught, then the full code shown at your request. Not independent. Cold retests R-51 (28 Nov), R-52 (3 Dec), R-53 (17 Dec)."
-    },
-    {
-      "lc": 278,
-      "title": "First Bad Version",
-      "difficulty": "Easy",
-      "pattern": "Binary search",
-      "date": "2026-08-18",
-      "dateNote": "from sync",
-      "independence": "independent",
-      "hint": "None",
-      "note": ""
     },
     {
       "lc": 153,
@@ -1770,71 +1566,46 @@
       "id": "W-002",
       "topic": "Sliding window: variable-size recognition and application",
       "source": "DSA",
-      "identified": "2026-08-12",
+      "identified": "2026-10-24",
       "state": "open",
-      "mistake": "LC 209 could not be solved; LC 567 needed a hint. LC 438 and LC 1004 were solved independently.",
+      "mistake": "24 Oct: LC 209 cold re-solve failed (R-02). Later passed cold on 25 Nov (R-18).",
       "correct": "State the window invariant and the exact shrinking condition before coding.",
       "cause": "Not established. Variable and frequency windows are developing but inconsistent.",
       "exercise": "Unseen variable-size and frequency-window problems without hints, starting with LC 209.",
       "retest": "Failed on 2026-10-24; retest 2026-10-25",
       "retestDue": "2026-10-25",
-      "result": "Failed 2026-10-24"
+      "result": "Failed 2026-10-24",
+      "note": "Pre-Week-0 evidence (Aug) removed 2 Dec; only work from 20 Oct counts."
     },
     {
       "id": "W-003",
       "topic": "Sliding window: generalization and invariant derivation",
       "source": "DSA",
-      "identified": "2026-08-13",
+      "identified": "2026-10-20",
       "state": "open",
-      "mistake": "LC 643 optimal, LC 209, LC 567 and LC 424 all needed help or failed, while LC 3, 438 and 1004 were independent. 25-26 Oct set: LC 1695 independent; LC 1052 first submit failed (two cases swapped) and needed a hint; LC 1658 needed a hint to see the complement (total minus x).",
+      "mistake": "Week 0: LC 643 optimal needed a hint. 25-26 Oct set: LC 1695 independent; LC 1052 first submit failed (two cases swapped) and needed a hint; LC 1658 needed a hint to see the complement (total minus x).",
       "correct": "Recognize the pattern, then derive the invariant, window movement and complexity for the specific problem.",
       "cause": "Not established. The evidence does not support blaming memorization, rushing or any single cause.",
       "exercise": "An unseen mixed sliding-window problem with the pattern unnamed. Require recognition, invariant, movement, complexity, independent C++ and edge cases.",
       "retest": "29 Oct: unseen LC 1493 needed outside help; R-37 and R-39 due 31 Oct",
       "retestDue": "2026-10-31",
-      "result": "Failed 2026-10-29"
+      "result": "Failed 2026-10-29",
+      "note": "Pre-Week-0 evidence (Aug) removed 2 Dec; only work from 20 Oct counts."
     },
     {
       "id": "W-005",
       "topic": "Concurrency: race-condition recognition",
       "source": "CS",
-      "identified": "2026-10-15",
+      "identified": "2026-10-24",
       "state": "open",
-      "mistake": "Repeated on 2026-10-24 in an MCQ: picked deadlock again for the last-seat race. Answered a last-seat booking scenario as a deadlock and left the shared-counter question blank, although races were studied on 2026-08-18.",
+      "mistake": "24 Oct MCQ: picked deadlock for the last-seat race (a lost-update race).",
       "correct": "Concurrent read-modify-write without atomicity causes a lost update or double booking. Fix it with atomic operations, locks or transactions.",
       "cause": "Retention and transfer gap. Nothing further is established.",
       "exercise": "Closed-book scenarios in Week 1: booking, shared counter, compare-and-set.",
       "retest": "Pending",
       "retestDue": "2026-11-01",
-      "result": null
-    },
-    {
-      "id": "W-006",
-      "topic": "Distributed systems: delivery semantics",
-      "source": "CS",
-      "identified": "2026-10-15",
-      "state": "open",
-      "mistake": "The crash answer covered durable state but not acknowledgement, redelivery, duplicates or idempotency.",
-      "correct": "At-least-once delivery produces duplicates, so handlers must be idempotent.",
-      "cause": "Knowledge gap.",
-      "exercise": "Week 3: walk a worker crash after processing but before acknowledgement, and design the retry and idempotency path.",
-      "retest": "Pending",
-      "retestDue": "2026-11-15",
-      "result": null
-    },
-    {
-      "id": "W-007",
-      "topic": "Internship ownership: cannot trace the job worker",
-      "source": "Alchemic",
-      "identified": "2026-10-15",
-      "state": "open",
-      "mistake": "Could not describe what the background job worker does or how it handles failure.",
-      "correct": "Be able to trace trigger, claim, process, finish or fail, and retry from the source, unaided.",
-      "cause": "Not yet studied from source by you.",
-      "exercise": "Route trace in Week 0 and the job worker lifecycle in Week 3; mark uncertain lines as unsure.",
-      "retest": "Pending",
-      "retestDue": "2026-11-15",
-      "result": null
+      "result": null,
+      "note": "Pre-Week-0 evidence (15 Oct diagnostic, Aug study) removed 2 Dec; only work from 20 Oct counts."
     },
     {
       "id": "W-008",
@@ -2100,11 +1871,11 @@
     },
     {
       "id": "R-04",
-      "weakness": "W-007",
+      "weakness": null,
       "task": "Trace one authenticated API route; mark uncertain lines as unsure",
       "due": "2026-10-28",
       "state": "pending",
-      "note": "26 Oct: could not trace unaided, so it became a lesson (login, the per-request token check, logout, the Redis revoke list and single-session key). Not a pass. Retest 28 Oct: closed-book trace of one authenticated request on a blank page.",
+      "note": "26 Oct: could not trace unaided, so it became a lesson (login, the per-request token check, logout, the Redis revoke list and single-session key). Not a pass. Retest 28 Oct: closed-book trace of one authenticated request on a blank page. 2 Dec: its weakness (W-007) came from a pre-Week-0 diagnostic and was archived; this paused task stays for January.",
       "paused": true
     },
     {
@@ -2145,25 +1916,25 @@
       "weakness": null,
       "task": "Linked-list retest: LC 2, 25 and a new unseen problem",
       "due": "2026-12-02",
-      "state": "pending",
-      "note": "Week 2. 26 Nov: moved from 8 Nov to Wed 2 Dec at your request, so it falls in Week 2 when linked lists are the planned topic."
+      "state": "superseded",
+      "note": "Week 2. 26 Nov: moved from 8 Nov to Wed 2 Dec at your request, so it falls in Week 2 when linked lists are the planned topic. 2 Dec: dropped. LC 2 and LC 25 were first solved in August, before Week 0, which no longer counts (your decision 2 Dec). Linked lists start fresh with 6 unseen problems (W2-5)."
     },
     {
       "id": "R-09",
-      "weakness": "W-006",
+      "weakness": null,
       "task": "Worker-crash scenario: acknowledgement, redelivery, idempotency",
       "due": "2026-11-15",
       "state": "pending",
-      "note": "Week 3.",
+      "note": "Week 3. 2 Dec: its weakness (W-006) came from a pre-Week-0 diagnostic and was archived; this paused task stays for January.",
       "paused": true
     },
     {
       "id": "R-10",
-      "weakness": "W-007",
+      "weakness": null,
       "task": "Explain the job worker lifecycle from trigger to retry, unaided",
       "due": "2026-11-15",
       "state": "pending",
-      "note": "Week 3.",
+      "note": "Week 3. 2 Dec: its weakness (W-007) came from a pre-Week-0 diagnostic and was archived; this paused task stays for January.",
       "paused": true
     },
     {
@@ -2657,16 +2428,25 @@
     }
   ],
   "nextActions": [
-    "DSA-ONLY PHASE until 1 Jan 2027 (your decision, 26 Nov): all study time goes to DSA. All non-DSA work (CS, internship, OOD, system design, behavioral) is paused and resumes Mon 4 Jan (Week 7). Checkpoints 1 (6 Dec) and 2 (20 Dec) are DSA-only.",
-    "When you ask what to study, the answer is one small table: LC number, New or Retest, and the date it should have been finished. Nothing else.",
-    "No explanations are asked: a retest passes on the cold solve alone (your decision, 27 Nov).",
-    "Solve on LeetCode by default (from 26 Nov); report Accepted or not, hints, outside help and time. The Workbench is used only when you say 'open compiler' or ask for problems to be added.",
-    "RETESTS (old problems on schedule). Fri 27 Nov: R-42 LC 525 and R-45 LC 974 passed 27 Nov. Sat 28 Nov: R-61 LC 15 passed 28 Nov; R-51 LC 34, R-55 LC 33, R-58 LC 162 passed 28 Nov (cold, no hints). Sun 29 Nov: R-66 LC 881, R-69 LC 503, R-72 LC 75 passed (cold, no solution; hints not stated). Mon 30 Nov: R-75 LC 16 passed (cold, no solution; hints not stated). Wed 2 Dec: R-64 LC 875, R-65 LC 1493 (final passes), R-80 LC 402 (48 h), and 48 h retests of LC 49, 128, 901, 853 (R-83, R-86, R-89, R-92). Week 2: R-07 linked lists (LC 2, LC 25 + 1 unseen) on Wed 2 Dec.",
-    "NEW PROBLEMS (protected daily slot, 2 per weekday; count toward the goal only if solved alone within 35 min). Assigned: 26 Nov LC 15 (done with solution) and LC 881 (W1-5, done 27 Nov with the solution; not counted); 27 Nov LC 75 (W1-5 two pointers, done 27 Nov with the solution; not counted) and LC 503 (W1-6 monotonic stack, done 27 Nov with a hint; not counted). Sat 28 Nov: LC 167 and LC 1679 (W1-5, done alone, count: 2 of 3), LC 16 (W1-5, done with a hint; not counted); LC 901, LC 402, LC 853 (W1-6 stack and monotonic stack). Sun 29 Nov: unnamed mixed set of 4, chosen Sunday morning (3 depend on the 28 Nov binary search retests passing). Mon 30 Nov: LC 49 and LC 128 (arrays and hashing, from the 29 Oct W0-6 assignment; they also count toward W2-4), then the unfinished 28 Nov LC 901, 402, 853 and the 29 Nov mixed set of 4 (neither logged yet). LC 54 and LC 73 remain for later in Week 2. Goals: W1-5 3 independent unseen, W1-6 3, W1-4 binary search 3 (one on the answer) once the LC 34, 33, 162 retests pass. Week 2 day plan (30 Nov): Mon arrays and hashing + monotonic stack (LC 901, 853); Tue 1 Dec arrays and hashing + the overdue 29 Nov mixed set of 4; Wed linked lists + 1 two-pointer; Thu linked lists + prefix sums (LC 930, 1248); Fri intervals and greedy; Sat intervals and greedy + binary search (3 new, one on the answer); Sun Checkpoint 1.",
-    "Paused until 1 Jan (shown in their own box, due dates unchanged): retests R-04, R-05, R-09, R-10, R-36; non-DSA goals of Weeks 0 to 6; tracks OS, databases, networking, distributed systems, internship, OOD, system design, behavioral; CS orals in Checkpoints 1 and 2."
+    "Do today's checklist top to bottom (Today page). After each problem say: solved alone, needed a hint, or saw the solution.",
+    "Anything not finished goes back to the top of the waiting line automatically.",
+    "Checkpoint 1 is Sun 6 Dec: 3 unseen mediums in 90 minutes, topics hidden.",
+    "DSA only until 1 Jan 2027; non-DSA work resumes Mon 4 Jan (Week 7)."
   ],
   "scopeNote": "118-day sprint (90 days, plus buffer weeks 2 to 29 Nov added on 1 Nov and 21 Nov) from 29 Oct (extended at your request). About 43 hours a week. Tier 1 (17 DSA patterns, the 8 most-asked LPs) to Interview ready and OOD to Strong, with fixed quotas; Tier 2 (CS fundamentals, system design, internship) to Strong. Tries, shortest paths, topological sort, union find, 2D DP and bit manipulation are back in.",
   "standards": [
+    {
+      "title": "The daily checklist (4 rules)",
+      "text": "From 2 Dec 2026 (your decision): (1) One checklist a day, sized to fit your time: weekday 2 NEW + 4 REDO, Saturday 6 + 6, Sunday 4 + 4 (Sunday NEW is the mixed set or the checkpoint). (2) Two labels only. NEW: never solved before; only these count toward your goals. REDO: an old problem coming back so it sticks. (3) Anything not finished goes back to the top of the waiting line. Nothing is deleted and no date moves. The oldest item always comes first. (4) Redos are scheduled automatically. Solved alone: done, and it comes back once in a mixed set about 2 weeks later. Needed a hint or saw the solution: it comes back after 2, 7 and 21 days. The R-numbers, the pattern-block rule and the leftover-topic slot are gone from what you see; the tracker keeps the details."
+    },
+    {
+      "title": "Study answer format",
+      "text": "When you ask what to study, I reply with one table, today's checklist (#, Problem, Topic, NEW or REDO), and one line saying how many items are waiting. Nothing else unless you ask."
+    },
+    {
+      "title": "Only work from Week 0 counts",
+      "text": "From 2 Dec 2026 (your decision): work done before Week 0 (before 20 Oct 2026) does not count toward any status, goal or the gate. It sits in preWeek0Archive only so those problems are not handed out again as NEW."
+    },
     {
       "title": "Where problems are solved",
       "text": "From 26 Nov 2026 you solve on LeetCode by default and report the result (Accepted or not), hints, outside help and the time if you have it; these are logged as self-reported. The DSA Workbench stays available: it is used only when you say 'open compiler' or ask for problems to be added to it, and then its judged verdicts are the evidence (your decision, 26 Nov 2026)."
@@ -2674,14 +2454,6 @@
     {
       "title": "No explanations asked",
       "text": "From 27 Nov 2026 explanations are never asked for. A retest passes on the solve alone (cold, no solution, no hints); any \"explain\", \"say\" or \"state\" part of a retest task is not required (your decision, 27 Nov 2026)."
-    },
-    {
-      "title": "Retests and new problems are always listed separately",
-      "text": "Every plan, task list and log names each problem as either a RETEST (an old problem coming back on schedule, with its retest id and why it came back) or a NEW problem for this week's goal (with the goal id and pattern). Only new problems solved alone within the cap count toward a weekly goal; retests keep what you have learned and close old problems (your rule, 26 Nov 2026)."
-    },
-    {
-      "title": "New problems first, then retests in a time box",
-      "text": "Each day starts with its protected NEW problems (weekdays 2, Saturday 4 to 6, Sunday an unnamed mixed set). Retests then get a time box (about 1 to 1.5 hours on weekdays), oldest overdue first; whatever is unfinished carries to the front of the next day's retest box. Your decision on 26 Nov 2026; replaces the 30 Oct 'backlog first' rule, because the backlog was blocking all new material."
     },
     {
       "title": "Notes go in the tracker",
@@ -2716,10 +2488,6 @@
       "text": "Timed solves, retests and closed-book answers are unaided. A solve done with AI is void and logged as void."
     },
     {
-      "title": "Overdue retests block their own pattern only",
-      "text": "An overdue or failed retest stops NEW problems in the same pattern until it passes (or a written remediation plan replaces it). Other patterns carry on. Your decision on 26 Nov 2026; before that, any overdue retest blocked all new material."
-    },
-    {
       "title": "Checkpoints cannot be skipped",
       "text": "A failed checkpoint freezes new topics in the failed area for the following week. Remediation replaces them."
     },
@@ -2730,18 +2498,6 @@
     {
       "title": "Stories",
       "text": "Real incidents you can verify. No metric unless you measured it."
-    },
-    {
-      "title": "Notes go in the tracker",
-      "text": ""
-    },
-    {
-      "title": "Study answer format",
-      "text": "When you ask what to study, I reply with tables only: (1) today's problems with columns Problem (LC number and title), Topic, Type (Main topic, Leftover or Retest) and Due date (overdue dates shown as-is); (2) the week by day: main topic, leftover topic, retests due. One main topic at a time, at most one leftover topic a day. No other text unless you ask. (Your decision, 30 Nov 2026; replaces the 27 Nov single-table format.) Every overdue item (new or retest) is ALWAYS listed in today's table, marked Overdue, even if it is planned for a later day in the week table; nothing overdue is left out (your correction, 30 Nov: the 29 Nov mixed set was missing)."
-    },
-    {
-      "title": "New problems are assigned by date",
-      "text": "Every day's NEW problems are written into nextActions with their date when assigned, so the 'what to study' table is read from the ledger, not worked out again each time. Weekdays have 2, Saturday 5-6, Sunday a mixed set of 4."
     }
   ],
   "thresholds": [
@@ -3256,11 +3012,11 @@
           "id": "W2-5",
           "lane": "dsa",
           "kind": "new",
-          "item": "Linked lists: 6 unseen + R-07",
+          "item": "Linked lists: 6 unseen",
           "state": "pending",
           "doneDate": null,
-          "note": "",
-          "quota": "6 unseen independent + LC 2, 25 cold",
+          "note": "2 Dec: R-07 (LC 2, 25 cold) dropped because both were first solved before Week 0.",
+          "quota": "6 unseen independent",
           "refs": [
             {
               "track": "dsa",
@@ -4744,5 +4500,619 @@
     "until": "2027-01-01",
     "resumes": "2027-01-04",
     "note": "All non-DSA work is paused until 1 Jan 2027 (your decision, 26 Nov); it resumes in Week 7 (Mon 4 Jan). Due dates are unchanged and nothing is cancelled. Paused: non-DSA retests, the non-DSA goals of Weeks 0 to 6, the non-DSA tracks, and the CS oral parts of Checkpoints 1 and 2."
+  },
+  "preWeek0Archive": {
+    "note": "Work from before Week 0 (before 20 Oct 2026) does not count (your decision, 2 Dec 2026). It is kept here only so those problems are not handed out again as NEW. Nothing here counts toward a status, goal or the gate.",
+    "dsaLog": [
+      {
+        "lc": 3,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "pattern": "Sliding window + hashing",
+        "date": "2026-08-12",
+        "independence": "independent",
+        "hint": "None",
+        "note": "Optimal O(n), no hint."
+      },
+      {
+        "lc": 567,
+        "title": "Permutation in String",
+        "difficulty": "Medium",
+        "pattern": "Sliding window",
+        "date": "2026-08-13",
+        "independence": "hinted",
+        "hint": "Hint needed",
+        "note": "Invariant derivation not yet consistent."
+      },
+      {
+        "lc": 438,
+        "title": "Find All Anagrams in a String",
+        "difficulty": "Medium",
+        "pattern": "Sliding window",
+        "date": "2026-08-13",
+        "independence": "independent",
+        "hint": "None",
+        "note": "Positive transfer; does not close W-003 on its own."
+      },
+      {
+        "lc": 424,
+        "title": "Longest Repeating Character Replacement",
+        "difficulty": "Medium",
+        "pattern": "Sliding window",
+        "date": "2026-08-13",
+        "independence": "solution",
+        "hint": "Solution help",
+        "note": "Unseen variant not independent."
+      },
+      {
+        "lc": 1004,
+        "title": "Max Consecutive Ones III",
+        "difficulty": "Medium",
+        "pattern": "Sliding window",
+        "date": "2026-08-15",
+        "independence": "independent",
+        "hint": "None",
+        "note": "Mixed evidence still does not establish consistent mastery."
+      },
+      {
+        "lc": 904,
+        "title": "Fruit Into Baskets",
+        "difficulty": "Medium",
+        "pattern": "Sliding window",
+        "date": "2026-08-18",
+        "dateNote": "from sync",
+        "independence": "independent",
+        "hint": "None",
+        "note": ""
+      },
+      {
+        "lc": 142,
+        "title": "Linked List Cycle II",
+        "difficulty": "Medium",
+        "pattern": "Linked lists",
+        "date": "2026-08-18",
+        "dateNote": "from sync",
+        "independence": "hinted",
+        "hint": "Hint needed",
+        "note": "Your study note: once slow meets fast, set a pointer to the head and move it and slow one step at a time; where they meet is the cycle start. This is a recipe, not an explanation: why it works is untested. Not an independent-solve claim."
+      },
+      {
+        "lc": 19,
+        "title": "Remove Nth Node From End of List",
+        "difficulty": "Medium",
+        "pattern": "Linked lists",
+        "date": "2026-08-18",
+        "dateNote": "from sync",
+        "independence": "independent",
+        "hint": "None",
+        "note": "Two methods exist; marked for later review."
+      },
+      {
+        "lc": 21,
+        "title": "Merge Two Sorted Lists",
+        "difficulty": "Easy",
+        "pattern": "Linked lists",
+        "date": "2026-08-18",
+        "dateNote": "from sync",
+        "independence": "independent",
+        "hint": "None",
+        "note": ""
+      },
+      {
+        "lc": 160,
+        "title": "Intersection of Two Linked Lists",
+        "difficulty": "Easy",
+        "pattern": "Linked lists",
+        "date": "2026-08-18",
+        "dateNote": "from sync",
+        "independence": "unspecified",
+        "hint": "Not recorded",
+        "note": "Completed; marked for later review."
+      },
+      {
+        "lc": 141,
+        "title": "Linked List Cycle",
+        "difficulty": "Easy",
+        "pattern": "Linked lists",
+        "date": "2026-08-18",
+        "dateNote": "from sync",
+        "independence": "independent",
+        "hint": "None",
+        "note": ""
+      },
+      {
+        "lc": 206,
+        "title": "Reverse Linked List",
+        "difficulty": "Easy",
+        "pattern": "Linked lists",
+        "date": "2026-08-18",
+        "dateNote": "from sync",
+        "independence": "unspecified",
+        "hint": "Not recorded",
+        "note": "Completed."
+      },
+      {
+        "lc": 876,
+        "title": "Middle of the Linked List",
+        "difficulty": "Easy",
+        "pattern": "Linked lists",
+        "date": "2026-08-18",
+        "dateNote": "from sync",
+        "independence": "unspecified",
+        "hint": "Not recorded",
+        "note": "Completed."
+      },
+      {
+        "lc": 2,
+        "title": "Add Two Numbers",
+        "difficulty": "Medium",
+        "pattern": "Linked lists",
+        "date": "2026-08-18",
+        "dateNote": "from sync",
+        "independence": "solution",
+        "hint": "Solution used",
+        "note": "Pointer and carry handling needs a retest."
+      },
+      {
+        "lc": 24,
+        "title": "Swap Nodes in Pairs",
+        "difficulty": "Medium",
+        "pattern": "Linked lists",
+        "date": "2026-08-18",
+        "dateNote": "from sync",
+        "independence": "unspecified",
+        "hint": "Not recorded",
+        "note": "Completed."
+      },
+      {
+        "lc": 25,
+        "title": "Reverse Nodes in k-Group",
+        "difficulty": "Hard",
+        "pattern": "Linked lists",
+        "date": "2026-08-18",
+        "dateNote": "from sync",
+        "independence": "solution",
+        "hint": "Solution used",
+        "note": "Complex pointer manipulation needs a retest."
+      },
+      {
+        "lc": 704,
+        "title": "Binary Search",
+        "difficulty": "Easy",
+        "pattern": "Binary search",
+        "date": "2026-08-18",
+        "dateNote": "from sync",
+        "independence": "unspecified",
+        "hint": "Not recorded",
+        "note": "Completed."
+      },
+      {
+        "lc": 35,
+        "title": "Search Insert Position",
+        "difficulty": "Easy",
+        "pattern": "Binary search",
+        "date": "2026-08-18",
+        "dateNote": "from sync",
+        "independence": "unspecified",
+        "hint": "Not recorded",
+        "note": "Completed."
+      },
+      {
+        "lc": 278,
+        "title": "First Bad Version",
+        "difficulty": "Easy",
+        "pattern": "Binary search",
+        "date": "2026-08-18",
+        "dateNote": "from sync",
+        "independence": "independent",
+        "hint": "None",
+        "note": ""
+      }
+    ],
+    "weaknesses": [
+      {
+        "id": "W-006",
+        "topic": "Distributed systems: delivery semantics",
+        "source": "CS",
+        "identified": "2026-10-15",
+        "state": "open",
+        "mistake": "The crash answer covered durable state but not acknowledgement, redelivery, duplicates or idempotency.",
+        "correct": "At-least-once delivery produces duplicates, so handlers must be idempotent.",
+        "cause": "Knowledge gap.",
+        "exercise": "Week 3: walk a worker crash after processing but before acknowledgement, and design the retry and idempotency path.",
+        "retest": "Pending",
+        "retestDue": "2026-11-15",
+        "result": null
+      },
+      {
+        "id": "W-007",
+        "topic": "Internship ownership: cannot trace the job worker",
+        "source": "Alchemic",
+        "identified": "2026-10-15",
+        "state": "open",
+        "mistake": "Could not describe what the background job worker does or how it handles failure.",
+        "correct": "Be able to trace trigger, claim, process, finish or fail, and retry from the source, unaided.",
+        "cause": "Not yet studied from source by you.",
+        "exercise": "Route trace in Week 0 and the job worker lifecycle in Week 3; mark uncertain lines as unsure.",
+        "retest": "Pending",
+        "retestDue": "2026-11-15",
+        "result": null
+      }
+    ],
+    "statusesReset": [
+      {
+        "track": "dsa",
+        "topic": "Linked lists",
+        "from": "PRACTICING",
+        "to": "NOT STARTED"
+      },
+      {
+        "track": "os",
+        "topic": "Processes vs threads",
+        "from": "LEARNING",
+        "to": "NOT STARTED"
+      },
+      {
+        "track": "os",
+        "topic": "Basic IPC",
+        "from": "LEARNING",
+        "to": "NOT STARTED"
+      },
+      {
+        "track": "os",
+        "topic": "Context switching",
+        "from": "LEARNING",
+        "to": "NOT STARTED"
+      },
+      {
+        "track": "os",
+        "topic": "Synchronization",
+        "from": "LEARNING",
+        "to": "NOT STARTED"
+      },
+      {
+        "track": "os",
+        "topic": "Mutexes and locks",
+        "from": "LEARNING",
+        "to": "NOT STARTED"
+      },
+      {
+        "track": "os",
+        "topic": "Deadlocks",
+        "from": "LEARNING",
+        "to": "NOT STARTED"
+      },
+      {
+        "track": "os",
+        "topic": "Scheduling",
+        "from": "LEARNING",
+        "to": "NOT STARTED"
+      },
+      {
+        "track": "os",
+        "topic": "System calls",
+        "from": "LEARNING",
+        "to": "NOT STARTED"
+      }
+    ]
+  },
+  "daily": {
+    "started": "2026-12-02",
+    "rules": [
+      "One checklist a day, sized to fit your time: weekday 2 NEW + 4 REDO, Saturday 6 + 6, Sunday 4 + 4 (Sunday NEW is the mixed set or the checkpoint).",
+      "Two labels only. NEW: never solved before; only these count toward your goals. REDO: an old problem coming back so it sticks.",
+      "Anything not finished goes back to the top of the waiting line. Nothing is deleted and no date moves. The oldest item always comes first.",
+      "Redos are scheduled automatically. Solved alone: done, and it comes back once in a mixed set about 2 weeks later. Needed a hint or saw the solution: it comes back after 2, 7 and 21 days."
+    ],
+    "limits": {
+      "weekday": {
+        "new": 2,
+        "redo": 4
+      },
+      "saturday": {
+        "new": 6,
+        "redo": 6
+      },
+      "sunday": {
+        "new": 4,
+        "redo": 4
+      }
+    },
+    "report": "After each problem, say: solved alone, needed a hint, or saw the solution.",
+    "today": {
+      "date": "2026-12-02",
+      "items": [
+        {
+          "lc": 930,
+          "title": "Binary Subarrays With Sum",
+          "topic": "Prefix sums",
+          "type": "NEW",
+          "ref": "W0-6",
+          "since": "2026-10-25",
+          "result": null
+        },
+        {
+          "lc": 1248,
+          "title": "Count Number of Nice Subarrays",
+          "topic": "Prefix sums",
+          "type": "NEW",
+          "ref": "W0-6",
+          "since": "2026-10-25",
+          "result": null
+        },
+        {
+          "lc": 49,
+          "title": "Group Anagrams",
+          "topic": "Hashing",
+          "type": "REDO",
+          "ref": "R-83",
+          "since": "2026-12-02",
+          "result": null
+        },
+        {
+          "lc": 128,
+          "title": "Longest Consecutive Sequence",
+          "topic": "Hashing",
+          "type": "REDO",
+          "ref": "R-86",
+          "since": "2026-12-02",
+          "result": null
+        },
+        {
+          "lc": 875,
+          "title": "Koko Eating Bananas",
+          "topic": "Binary search",
+          "type": "REDO",
+          "ref": "R-64",
+          "since": "2026-12-02",
+          "result": null
+        },
+        {
+          "lc": 1493,
+          "title": "Longest Subarray of 1's After Deleting One Element",
+          "topic": "Sliding window",
+          "type": "REDO",
+          "ref": "R-65",
+          "since": "2026-12-02",
+          "result": null
+        }
+      ]
+    },
+    "newLine": [
+      {
+        "lc": 54,
+        "title": "Spiral Matrix",
+        "topic": "Arrays",
+        "type": "NEW",
+        "ref": "W0-6 / W2-4",
+        "since": "2026-10-25"
+      },
+      {
+        "lc": 73,
+        "title": "Set Matrix Zeroes",
+        "topic": "Arrays",
+        "type": "NEW",
+        "ref": "W0-6 / W2-4",
+        "since": "2026-10-25"
+      },
+      {
+        "lc": 1019,
+        "title": "Next Greater Node In Linked List",
+        "topic": "Monotonic stack",
+        "type": "NEW",
+        "ref": "W1-6",
+        "since": "2026-11-28"
+      },
+      {
+        "lc": 907,
+        "title": "Sum of Subarray Minimums",
+        "topic": "Monotonic stack",
+        "type": "NEW",
+        "ref": "W1-6",
+        "since": "2026-11-28"
+      },
+      {
+        "lc": 456,
+        "title": "132 Pattern",
+        "topic": "Monotonic stack",
+        "type": "NEW",
+        "ref": "W1-6",
+        "since": "2026-11-28"
+      },
+      {
+        "lc": 1838,
+        "title": "Frequency of the Most Frequent Element",
+        "topic": "Hidden (mixed set)",
+        "type": "NEW",
+        "ref": "Mixed set 29 Nov",
+        "since": "2026-11-29"
+      },
+      {
+        "lc": 1011,
+        "title": "Capacity To Ship Packages Within D Days",
+        "topic": "Hidden (mixed set)",
+        "type": "NEW",
+        "ref": "Mixed set 29 Nov",
+        "since": "2026-11-29"
+      },
+      {
+        "lc": 523,
+        "title": "Continuous Subarray Sum",
+        "topic": "Hidden (mixed set)",
+        "type": "NEW",
+        "ref": "Mixed set 29 Nov",
+        "since": "2026-11-29"
+      },
+      {
+        "lc": 81,
+        "title": "Search in Rotated Sorted Array II",
+        "topic": "Hidden (mixed set)",
+        "type": "NEW",
+        "ref": "Mixed set 29 Nov",
+        "since": "2026-11-29"
+      },
+      {
+        "lc": 80,
+        "title": "Remove Duplicates from Sorted Array II",
+        "topic": "Two pointers",
+        "type": "NEW",
+        "ref": "W1-5",
+        "since": "2026-11-29"
+      },
+      {
+        "lc": 74,
+        "title": "Search a 2D Matrix",
+        "topic": "Binary search",
+        "type": "NEW",
+        "ref": "W1-4",
+        "since": "2026-11-29"
+      },
+      {
+        "lc": 540,
+        "title": "Single Element in a Sorted Array",
+        "topic": "Binary search",
+        "type": "NEW",
+        "ref": "W1-4",
+        "since": "2026-11-29"
+      },
+      {
+        "lc": 1482,
+        "title": "Minimum Number of Days to Make m Bouquets",
+        "topic": "Binary search (on the answer)",
+        "type": "NEW",
+        "ref": "W1-4",
+        "since": "2026-11-29"
+      },
+      {
+        "lc": 347,
+        "title": "Top K Frequent Elements",
+        "topic": "Arrays and hashing",
+        "type": "NEW",
+        "ref": "W2-4",
+        "since": "2026-12-01"
+      },
+      {
+        "lc": 36,
+        "title": "Valid Sudoku",
+        "topic": "Arrays and hashing",
+        "type": "NEW",
+        "ref": "W2-4",
+        "since": "2026-12-01"
+      },
+      {
+        "lc": 380,
+        "title": "Insert Delete GetRandom O(1)",
+        "topic": "Arrays and hashing",
+        "type": "NEW",
+        "ref": "W2-4",
+        "since": "2026-12-01"
+      },
+      {
+        "lc": 48,
+        "title": "Rotate Image",
+        "topic": "Arrays",
+        "type": "NEW",
+        "ref": "W2-4",
+        "since": "2026-12-01"
+      },
+      {
+        "lc": 143,
+        "title": "Reorder List",
+        "topic": "Linked lists",
+        "type": "NEW",
+        "ref": "W2-5",
+        "since": "2026-12-03"
+      },
+      {
+        "lc": 138,
+        "title": "Copy List with Random Pointer",
+        "topic": "Linked lists",
+        "type": "NEW",
+        "ref": "W2-5",
+        "since": "2026-12-03"
+      },
+      {
+        "lc": 148,
+        "title": "Sort List",
+        "topic": "Linked lists",
+        "type": "NEW",
+        "ref": "W2-5",
+        "since": "2026-12-03"
+      },
+      {
+        "lc": 61,
+        "title": "Rotate List",
+        "topic": "Linked lists",
+        "type": "NEW",
+        "ref": "W2-5",
+        "since": "2026-12-03"
+      },
+      {
+        "lc": 92,
+        "title": "Reverse Linked List II",
+        "topic": "Linked lists",
+        "type": "NEW",
+        "ref": "W2-5",
+        "since": "2026-12-03"
+      },
+      {
+        "lc": 82,
+        "title": "Remove Duplicates from Sorted List II",
+        "topic": "Linked lists",
+        "type": "NEW",
+        "ref": "W2-5",
+        "since": "2026-12-03"
+      },
+      {
+        "lc": 56,
+        "title": "Merge Intervals",
+        "topic": "Intervals",
+        "type": "NEW",
+        "ref": "W2-6",
+        "since": "2026-12-05"
+      },
+      {
+        "lc": 57,
+        "title": "Insert Interval",
+        "topic": "Intervals",
+        "type": "NEW",
+        "ref": "W2-6",
+        "since": "2026-12-05"
+      },
+      {
+        "lc": 435,
+        "title": "Non-overlapping Intervals",
+        "topic": "Intervals and greedy",
+        "type": "NEW",
+        "ref": "W2-6",
+        "since": "2026-12-05"
+      },
+      {
+        "lc": 452,
+        "title": "Minimum Number of Arrows to Burst Balloons",
+        "topic": "Intervals and greedy",
+        "type": "NEW",
+        "ref": "W2-6",
+        "since": "2026-12-05"
+      },
+      {
+        "lc": 55,
+        "title": "Jump Game",
+        "topic": "Greedy",
+        "type": "NEW",
+        "ref": "W2-6",
+        "since": "2026-12-05"
+      },
+      {
+        "lc": 134,
+        "title": "Gas Station",
+        "topic": "Greedy",
+        "type": "NEW",
+        "ref": "W2-6",
+        "since": "2026-12-05"
+      }
+    ],
+    "redoLineRule": "REDO line = pending, not paused retests due on or before today, oldest due date first (ties by retest number). The site works it out from retests.",
+    "note": "Checkpoint 1 (Sun 6 Dec, 3 unseen mediums in 90 min, topics hidden) replaces that Sunday's NEW slot. Its problems are chosen that morning."
   }
 }

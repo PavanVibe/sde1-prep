@@ -362,7 +362,66 @@
     return html + '</ul></div>';
   }
 
+  /* ---------- daily checklist (from 2 Dec 2026) ---------- */
+  function dowKind(d) { var w = new Date(ms(d)).getUTCDay(); return w === 6 ? 'saturday' : (w === 0 ? 'sunday' : 'weekday'); }
+  function redoItem(r) {
+    var m = /LC (\d+)/.exec(r.task), lc = m ? +m[1] : null;
+    var row = lc ? T.dsaLog.filter(function (d) { return d.lc === lc; })[0] : null;
+    return { lc: lc, title: row ? row.title : r.task, topic: row ? row.pattern.split(' (')[0] : '', type: 'REDO', ref: r.id, since: r.due };
+  }
+  function redoLine(exclude) {
+    return T.retests.filter(function (r) { return r.state === 'pending' && !r.paused && r.due <= TODAY && exclude.indexOf(r.id) < 0; })
+      .sort(function (a, b) { return a.due !== b.due ? (a.due < b.due ? -1 : 1) : (+a.id.slice(2) - +b.id.slice(2)); })
+      .map(redoItem);
+  }
+  function typePill(t) { return '<span class="pill ' + (t === 'NEW' ? 'new' : 'redo') + '">' + (t === 'NEW' ? 'NEW' : 'REDO') + '</span>'; }
+  var DONE = { alone: 'Solved alone', hint: 'Needed a hint', solution: 'Saw the solution' };
+  function checkRow(x, i) {
+    var late = x.since < TODAY ? ' <span class="late-tag small">waiting since ' + esc(fmtShort(x.since)) + '</span>' : '';
+    return '<tr' + (x.result ? ' class="done"' : '') + '><td class="num">' + (i + 1) + '</td><td><b>LC ' + esc(x.lc) + '</b> ' + esc(x.title) + late + '</td><td>' + esc(x.topic) + '</td><td>' + typePill(x.type) + '</td><td>' + (x.result ? '<span class="okc">' + esc(DONE[x.result] || x.result) + '</span>' : '<span class="muted">To do</span>') + '</td></tr>';
+  }
+  function lineList(items, max) {
+    if (!items.length) return '<p class="empty">Nothing waiting.</p>';
+    var row = function (x) { return '<li><b>LC ' + esc(x.lc) + '</b> ' + esc(x.title) + ' <span class="muted small">' + esc(x.topic) + (x.since < TODAY ? ', waiting since ' + esc(fmtShort(x.since)) : (x.since === TODAY ? ', due today' : ', from ' + esc(fmtShort(x.since)))) + '</span></li>'; };
+    var html = '<ol class="line">' + items.slice(0, max).map(row).join('') + '</ol>';
+    if (items.length > max) html += '<details><summary>Show all ' + items.length + '</summary><ol class="line" start="' + (max + 1) + '">' + items.slice(max).map(row).join('') + '</ol></details>';
+    return html;
+  }
+
   VIEW.today = function () {
+    var D = T.daily;
+    var p = TODAY.split('-'), dn = new Date(ms(TODAY)).getUTCDay();
+    var html = '<h1>Today, ' + ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][dn] + ' ' + (+p[2]) + ' ' + MON[+p[1] - 1] + '</h1>';
+    if (!D) return { title: 'Today', html: html + weekDetails() };
+    var lim = D.limits[dowKind(TODAY)], items, confirmed = D.today && D.today.date === TODAY;
+    var used = confirmed ? D.today.items.map(function (x) { return x.ref; }) : [];
+    var redos = redoLine(used);
+    var news = D.newLine.slice();
+    if (!confirmed && D.today) {
+      // rule 3: unfinished NEW items from an earlier day go back to the top of the line
+      var back = D.today.items.filter(function (x) { return x.type === 'NEW' && !x.result; });
+      news = back.concat(news).sort(function (a, b) { return a.since < b.since ? -1 : (a.since > b.since ? 1 : 0); });
+    }
+    if (confirmed) items = D.today.items;
+    else items = news.splice(0, lim.new).concat(redos.splice(0, lim.redo));
+    var left = items.filter(function (x) { return !x.result; }).length;
+    html += '<p class="lede">' + (confirmed ? plural(items.length, 'problem', 'problems') + ' today' + (left < items.length ? ', ' + left + ' left' : '') + '. Go top to bottom.' : 'Suggested list for today (not confirmed yet). Ask Claude "what should I do today" to lock it in.') + ' ' + esc(D.report) + '</p>';
+    html += table(['#', 'Problem', 'Topic', 'Type', 'Result'], items.map(checkRow), 'checklist');
+    if (D.note) html += '<p class="muted small">' + esc(D.note) + '</p>';
+
+    html += '<h2>Waiting line</h2><p class="muted small">These come up on the next days by themselves, oldest first. You do not need to track them.</p>';
+    html += '<div class="split"><div><h3>' + typePill('NEW') + ' ' + news.length + ' new problems</h3>' + lineList(news, 6) + '</div>';
+    html += '<div><h3>' + typePill('REDO') + ' ' + redos.length + ' redos due</h3>' + lineList(redos, 6);
+    var soon = T.retests.filter(function (r) { return r.state === 'pending' && !r.paused && r.due > TODAY && r.due <= addDays(TODAY, 7); }).length;
+    if (soon) html += '<p class="muted small">' + plural(soon, 'more redo joins', 'more redos join') + ' the line in the next 7 days.</p>';
+    html += '</div></div>';
+
+    html += '<h2>How it works</h2><ol class="steps">' + D.rules.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ol>';
+    html += '<details class="more"><summary>Week details, goals and paused items</summary>' + weekDetails() + '</details>';
+    return { title: 'Today', html: html };
+  };
+
+  function weekDetails() {
     var start = T.meta.sprintStart, total = diffDays(start, T.meta.gateDate);
     var day = diffDays(start, TODAY), left = diffDays(TODAY, T.meta.gateDate);
     var wk = currentWeek();
@@ -372,8 +431,7 @@
     else { big = String(day); line = 'of <strong>' + total + '</strong> sprint days'; }
     var gateLine = left > 0 ? plural(left, 'day', 'days') + ' to the gate review on ' + fmtLong(T.meta.gateDate) : (left === 0 ? 'Gate review is today' : '');
 
-    var html = '<h1 class="hero" aria-label="Day ' + esc(big) + ' of ' + total + '"><span class="daynum" aria-hidden="true">' + esc(big) + '</span>' +
-      '<span class="dayof" aria-hidden="true">' + line + '<br>' + esc(gateLine) + '</span></h1>';
+    var html = '<p class="muted">Day ' + esc(big) + ' ' + line + '. ' + esc(gateLine) + '.</p>';
     html += strip();
 
     var le = lastEvidenceDate();
@@ -414,9 +472,8 @@
     html += '</div></div>';
 
     html += '<h2>Next actions</h2><ol class="steps">' + T.nextActions.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('') + '</ol>';
-    html += '<p class="muted small">Per the plan: if the planned topic has no passed evidence, do not advance. Clear the blocker first.</p>';
-    return { title: 'Today', html: html };
-  };
+    return html;
+  }
 
   VIEW.readiness = function () {
     var html = '<h1>Readiness</h1><p class="lede">There is no readiness percentage. The only question is what you can demonstrate right now, under interview conditions, without AI. ' + esc(T.meta.evidenceRule) + '</p>';
@@ -576,7 +633,7 @@
       }).join('');
       return '<article class="entry"><div><span class="date">' + esc(fmt(e.date)) + '</span><span class="kind"><span class="pill plain">' + esc(L.kinds[e.kind] || e.kind) + '</span></span></div><div><h3>' + esc(e.summary) + '</h3>' +
         (changes ? '<div class="changes">' + changes + '</div>' : '') +
-        ((e.details && e.details.length) ? '<ul>' + e.details.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul>' : '') + '</div></article>';
+        ((e.details && e.details.length) ? '<ul>' + [].concat(e.details).map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul>' : '') + '</div></article>';
     });
     return out.join('') || '<p class="empty">No entries of this kind.</p>';
   }
