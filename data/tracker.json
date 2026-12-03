@@ -61,7 +61,7 @@
         {
           "name": "Arrays",
           "status": "NOT STARTED",
-          "evidence": "Independent solves: LC 238 (26 Nov), LC 73 unseen (3 Dec, extra space not optimal). No cold re-solve yet, so the PRACTICING threshold is not met.",
+          "evidence": "Independent solves: LC 238 (26 Nov), LC 73 unseen (3 Dec, extra space not optimal), LC 189 unseen (3 Dec). No cold re-solve yet, so the PRACTICING threshold is not met.",
           "lastTested": "2026-12-03",
           "next": "Independent problems and follow-ups (Week 0)",
           "gateTarget": "INTERVIEW READY"
@@ -1589,6 +1589,16 @@
       "independence": "independent",
       "hint": "None (self-reported)",
       "note": "NEW (W0-6 / W2-4), unseen. 3 Dec: solved alone, no hints (self-reported); code shared, time and Accepted not stated. Correct: stores every zero position, then zeroes each row and column. Extra space O(m*n) worst case, time O(z*(m+n)). The O(1)-space follow-up was offered as an optional stretch, not attempted. Counts toward the goal. Mixed-set return R-100 (17 Dec)."
+    },
+    {
+      "lc": 189,
+      "title": "Rotate Array",
+      "difficulty": "Medium",
+      "pattern": "Arrays (rotation)",
+      "date": "2026-12-03",
+      "independence": "independent",
+      "hint": "None (self-reported)",
+      "note": "NEW (W0-6 / W2-4), unseen; replaced LC 54 at your request. 3 Dec: solved alone, no hints (self-reported); time and code not submitted. Counts toward the goal. Mixed-set return R-101 (17 Dec)."
     }
   ],
   "weaknesses": [
@@ -2503,6 +2513,14 @@
       "due": "2026-12-17",
       "state": "pending",
       "note": "About 14 days after the independent unseen solve on 3 Dec."
+    },
+    {
+      "id": "R-101",
+      "weakness": null,
+      "task": "Mixed-set return: re-solve LC 189 cold, pattern unnamed, no hints, 35-minute cap",
+      "due": "2026-12-17",
+      "state": "pending",
+      "note": "About 14 days after the independent unseen solve on 3 Dec."
     }
   ],
   "nextActions": [
@@ -2765,7 +2783,7 @@
           "item": "Arrays, hashing, prefix sum",
           "state": "partial",
           "doneDate": null,
-          "note": "Prefix sum: LC 974 and LC 560 judged on 28 Oct. Arrays and hashing: nothing logged. Assigned 29 Oct: arrays and hashing p25 to p28, prefix sum p12 and p13. 30 Nov: LC 49 and LC 128 done with the solution; not counted. 2 Dec: LC 930 solved alone (counts); LC 1248 done with the solution (not counted; redos scheduled). 3 Dec: LC 73 solved alone (counts).",
+          "note": "Prefix sum: LC 974 and LC 560 judged on 28 Oct. Arrays and hashing: nothing logged. Assigned 29 Oct: arrays and hashing p25 to p28, prefix sum p12 and p13. 30 Nov: LC 49 and LC 128 done with the solution; not counted. 2 Dec: LC 930 solved alone (counts); LC 1248 done with the solution (not counted; redos scheduled). 3 Dec: LC 73 solved alone (counts). 3 Dec: LC 189 solved alone (counts).",
           "refs": [
             {
               "track": "dsa",
@@ -3072,7 +3090,7 @@
           "item": "Arrays and hashing: 6 unseen",
           "state": "pending",
           "doneDate": null,
-          "note": "30 Nov: LC 49 and LC 128 done with the solution; not counted. 0 of 6. 3 Dec: LC 73 solved alone (counts).",
+          "note": "30 Nov: LC 49 and LC 128 done with the solution; not counted. 0 of 6. 3 Dec: LC 73 solved alone (counts). 3 Dec: LC 189 solved alone (counts).",
           "quota": "6 unseen mediums independent within 35 min",
           "refs": [
             {
@@ -4907,7 +4925,7 @@
           "type": "NEW",
           "ref": "W0-6 / W2-4",
           "since": "2026-10-25",
-          "result": null,
+          "result": "alone",
           "note": "Replaced LC 54 Spiral Matrix on 3 Dec at your request."
         },
         {

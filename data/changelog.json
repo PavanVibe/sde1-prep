@@ -10,6 +10,16 @@
   "entries": [
     {
       "date": "2026-12-03",
+      "kind": "evidence",
+      "summary": "NEW: LC 189 Rotate Array solved alone (counts)",
+      "details": [
+        "3 Dec: LC 189 (W0-6 / W2-4, unseen) solved alone, no hints (self-reported); time not submitted. Mixed-set return R-101 on 17 Dec.",
+        "Arrays stays NOT STARTED: three independent solves, no cold re-solve yet."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-03",
       "kind": "plan",
       "summary": "LC 54 dropped at your request; LC 189 Rotate Array takes its place today",
       "details": [
