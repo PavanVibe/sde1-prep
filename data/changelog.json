@@ -10,6 +10,16 @@
   "entries": [
     {
       "date": "2026-12-03",
+      "kind": "evidence",
+      "summary": "NEW: LC 73 Set Matrix Zeroes solved alone (counts)",
+      "details": [
+        "3 Dec: LC 73 (W0-6 / W2-4, unseen) solved alone, no hints (self-reported); code shared and correct. Extra space O(m*n) worst case; the O(1)-space follow-up is an optional stretch. Mixed-set return R-100 on 17 Dec.",
+        "Arrays stays NOT STARTED: two independent solves (LC 238, LC 73) but no cold re-solve yet."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-03",
       "kind": "plan",
       "summary": "LC 525 and LC 974 redos on 16 Dec kept (your request)",
       "details": [
