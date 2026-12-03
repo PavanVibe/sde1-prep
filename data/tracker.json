@@ -1274,7 +1274,7 @@
       "date": "2026-11-27",
       "independence": "independent",
       "hint": "None (self-reported, 27 Nov)",
-      "note": "Brute force O(n^2) on your own. Optimal O(n) (prefix-sum remainders) seen and not understood. Not counted as solved. Re-solve cold on 26 Oct (R-19) and 31 Oct (R-20). 28 Oct (R-19): Submit smvr6g5q8qsqw Accepted 12/12 on attempt 1, 1:43 on the clock. Normalized remainder ((prefix % k) + k) % k, freq[0] = 1. Solved right after the remainder section was added to your notes, and the code follows that section. 25 Nov (R-20, 7-day retest): needed the core hint (equal remainders => divisible difference); not independent. Retests R-45 (27 Nov), R-46 (2 Dec), R-47 (16 Dec). 27 Nov (R-45, 48h retest, LeetCode): self-reported solved cold with no solution and no hints; time and code not submitted. Retest explanation (why equal remainders give a divisible sum, why normalise) not required (no explanations asked, your decision 27 Nov). R-46 (2 Dec) and R-47 (16 Dec) stay. | 3 Dec (R-46, cold redo): solved alone, no hints (self-reported). Second independent cold pass: closed; R-47 no longer needed."
+      "note": "Brute force O(n^2) on your own. Optimal O(n) (prefix-sum remainders) seen and not understood. Not counted as solved. Re-solve cold on 26 Oct (R-19) and 31 Oct (R-20). 28 Oct (R-19): Submit smvr6g5q8qsqw Accepted 12/12 on attempt 1, 1:43 on the clock. Normalized remainder ((prefix % k) + k) % k, freq[0] = 1. Solved right after the remainder section was added to your notes, and the code follows that section. 25 Nov (R-20, 7-day retest): needed the core hint (equal remainders => divisible difference); not independent. Retests R-45 (27 Nov), R-46 (2 Dec), R-47 (16 Dec). 27 Nov (R-45, 48h retest, LeetCode): self-reported solved cold with no solution and no hints; time and code not submitted. Retest explanation (why equal remainders give a divisible sum, why normalise) not required (no explanations asked, your decision 27 Nov). R-46 (2 Dec) and R-47 (16 Dec) stay. | 3 Dec (R-46, cold redo): solved alone, no hints (self-reported). Second independent cold pass: closed. R-47 (16 Dec) kept at your request."
     },
     {
       "lc": 11,
@@ -1324,7 +1324,7 @@
       "date": "2026-11-27",
       "independence": "independent",
       "hint": "None (self-reported, 27 Nov)",
-      "note": "Not solved within the cap. Teach, then retest on 27 Oct (R-30) and 1 Nov (R-31). 25 Nov (R-30): solved after seeing the solution; not independent. Retests R-42 (27 Nov), R-43 (2 Dec), R-44 (16 Dec). 27 Nov (R-42, also covers overdue R-31, LeetCode): self-reported solved cold with no solution and no hints; time and code not submitted. Retest explanation (0 -> -1 mapping, why the first index is stored) not required (no explanations asked, your decision 27 Nov). R-43 (2 Dec) and R-44 (16 Dec) stay. | 3 Dec (R-43, cold redo): solved alone, no hints (self-reported). Second independent cold pass: closed; R-44 no longer needed."
+      "note": "Not solved within the cap. Teach, then retest on 27 Oct (R-30) and 1 Nov (R-31). 25 Nov (R-30): solved after seeing the solution; not independent. Retests R-42 (27 Nov), R-43 (2 Dec), R-44 (16 Dec). 27 Nov (R-42, also covers overdue R-31, LeetCode): self-reported solved cold with no solution and no hints; time and code not submitted. Retest explanation (0 -> -1 mapping, why the first index is stored) not required (no explanations asked, your decision 27 Nov). R-43 (2 Dec) and R-44 (16 Dec) stay. | 3 Dec (R-43, cold redo): solved alone, no hints (self-reported). Second independent cold pass: closed. R-44 (16 Dec) kept at your request."
     },
     {
       "lc": 1343,
@@ -2043,8 +2043,8 @@
       "weakness": null,
       "task": "LC 525 cold (21-day spaced retest)",
       "due": "2026-12-16",
-      "state": "superseded",
-      "note": "21 days after 25 Nov. 3 Dec: closed early. Two independent cold passes (27 Nov and 3 Dec) close the problem."
+      "state": "pending",
+      "note": "21 days after 25 Nov. 3 Dec: kept at your request as an extra check after the problem closed."
     },
     {
       "id": "R-45",
@@ -2067,8 +2067,8 @@
       "weakness": null,
       "task": "LC 974 cold (21-day spaced retest)",
       "due": "2026-12-16",
-      "state": "superseded",
-      "note": "21 days after 25 Nov. 3 Dec: closed early. Two independent cold passes (27 Nov and 3 Dec) close the problem."
+      "state": "pending",
+      "note": "21 days after 25 Nov. 3 Dec: kept at your request as an extra check after the problem closed."
     },
     {
       "id": "R-48",

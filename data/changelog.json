@@ -10,6 +10,15 @@
   "entries": [
     {
       "date": "2026-12-03",
+      "kind": "plan",
+      "summary": "LC 525 and LC 974 redos on 16 Dec kept (your request)",
+      "details": [
+        "R-44 (LC 525) and R-47 (LC 974) stay on 16 Dec as extra checks, although both problems are closed. No date moved."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-03",
       "kind": "evidence",
       "summary": "REDO: LC 525, 974, 402 solved alone; LC 525 and 974 closed",
       "details": [
