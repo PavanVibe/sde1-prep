@@ -10,6 +10,18 @@
   "entries": [
     {
       "date": "2026-12-03",
+      "kind": "evidence",
+      "summary": "REDO: LC 525, 974, 402 solved alone; LC 525 and 974 closed",
+      "details": [
+        "3 Dec, self-reported, no hints, times not submitted.",
+        "LC 525 (R-43) and LC 974 (R-46): second independent cold passes, so both problems are closed; their 16 Dec redos (R-44, R-47) are no longer needed.",
+        "LC 402 (R-80): first independent cold pass after the solution on 30 Nov; redos on 7 Dec (R-81) and 21 Dec (R-82) stay.",
+        "REDOs do not count toward NEW goals; no status moved."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-03",
       "kind": "plan",
       "summary": "Checklist for Thu 3 Dec: LC 54 (NEW), LC 73 (NEW), LC 525 (REDO), LC 974 (REDO), LC 402 (REDO), LC 49 (REDO)",
       "details": [

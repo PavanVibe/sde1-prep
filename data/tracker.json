@@ -55,7 +55,7 @@
       "id": "dsa",
       "name": "DSA in C++",
       "startsWeek": 0,
-      "lastEvidence": "2026-12-02",
+      "lastEvidence": "2026-12-03",
       "note": "Only work from Week 0 (20 Oct) counts. Sliding window, two pointers and binary search are PRACTICING. Linked lists reset to NOT STARTED on 2 Dec (its evidence was from August).",
       "topics": [
         {
@@ -101,8 +101,8 @@
         {
           "name": "Prefix sums",
           "status": "PRACTICING",
-          "evidence": "Independent solves: LC 560 (28 Oct), LC 930 unseen (2 Dec). Cold re-solves after at least 2 days passed: LC 974 and LC 525 (27 Nov, after failed attempts on 31 Oct). LC 1248 done with the solution (2 Dec). PRACTICING threshold met 2 Dec.",
-          "lastTested": "2026-12-02",
+          "evidence": "Independent solves: LC 560 (28 Oct), LC 930 unseen (2 Dec). Cold re-solves after at least 2 days passed: LC 974 and LC 525 (27 Nov, after failed attempts on 31 Oct). LC 1248 done with the solution (2 Dec). PRACTICING threshold met 2 Dec. 3 Dec: LC 525 and LC 974 second cold passes, alone (both closed).",
+          "lastTested": "2026-12-03",
           "next": "Three unseen mediums solved alone within 35 min, one with the pattern unnamed (UNDERSTOOD).",
           "gateTarget": "INTERVIEW READY"
         },
@@ -1274,7 +1274,7 @@
       "date": "2026-11-27",
       "independence": "independent",
       "hint": "None (self-reported, 27 Nov)",
-      "note": "Brute force O(n^2) on your own. Optimal O(n) (prefix-sum remainders) seen and not understood. Not counted as solved. Re-solve cold on 26 Oct (R-19) and 31 Oct (R-20). 28 Oct (R-19): Submit smvr6g5q8qsqw Accepted 12/12 on attempt 1, 1:43 on the clock. Normalized remainder ((prefix % k) + k) % k, freq[0] = 1. Solved right after the remainder section was added to your notes, and the code follows that section. 25 Nov (R-20, 7-day retest): needed the core hint (equal remainders => divisible difference); not independent. Retests R-45 (27 Nov), R-46 (2 Dec), R-47 (16 Dec). 27 Nov (R-45, 48h retest, LeetCode): self-reported solved cold with no solution and no hints; time and code not submitted. Retest explanation (why equal remainders give a divisible sum, why normalise) not required (no explanations asked, your decision 27 Nov). R-46 (2 Dec) and R-47 (16 Dec) stay."
+      "note": "Brute force O(n^2) on your own. Optimal O(n) (prefix-sum remainders) seen and not understood. Not counted as solved. Re-solve cold on 26 Oct (R-19) and 31 Oct (R-20). 28 Oct (R-19): Submit smvr6g5q8qsqw Accepted 12/12 on attempt 1, 1:43 on the clock. Normalized remainder ((prefix % k) + k) % k, freq[0] = 1. Solved right after the remainder section was added to your notes, and the code follows that section. 25 Nov (R-20, 7-day retest): needed the core hint (equal remainders => divisible difference); not independent. Retests R-45 (27 Nov), R-46 (2 Dec), R-47 (16 Dec). 27 Nov (R-45, 48h retest, LeetCode): self-reported solved cold with no solution and no hints; time and code not submitted. Retest explanation (why equal remainders give a divisible sum, why normalise) not required (no explanations asked, your decision 27 Nov). R-46 (2 Dec) and R-47 (16 Dec) stay. | 3 Dec (R-46, cold redo): solved alone, no hints (self-reported). Second independent cold pass: closed; R-47 no longer needed."
     },
     {
       "lc": 11,
@@ -1324,7 +1324,7 @@
       "date": "2026-11-27",
       "independence": "independent",
       "hint": "None (self-reported, 27 Nov)",
-      "note": "Not solved within the cap. Teach, then retest on 27 Oct (R-30) and 1 Nov (R-31). 25 Nov (R-30): solved after seeing the solution; not independent. Retests R-42 (27 Nov), R-43 (2 Dec), R-44 (16 Dec). 27 Nov (R-42, also covers overdue R-31, LeetCode): self-reported solved cold with no solution and no hints; time and code not submitted. Retest explanation (0 -> -1 mapping, why the first index is stored) not required (no explanations asked, your decision 27 Nov). R-43 (2 Dec) and R-44 (16 Dec) stay."
+      "note": "Not solved within the cap. Teach, then retest on 27 Oct (R-30) and 1 Nov (R-31). 25 Nov (R-30): solved after seeing the solution; not independent. Retests R-42 (27 Nov), R-43 (2 Dec), R-44 (16 Dec). 27 Nov (R-42, also covers overdue R-31, LeetCode): self-reported solved cold with no solution and no hints; time and code not submitted. Retest explanation (0 -> -1 mapping, why the first index is stored) not required (no explanations asked, your decision 27 Nov). R-43 (2 Dec) and R-44 (16 Dec) stay. | 3 Dec (R-43, cold redo): solved alone, no hints (self-reported). Second independent cold pass: closed; R-44 no longer needed."
     },
     {
       "lc": 1343,
@@ -1518,7 +1518,7 @@
       "date": "2026-11-30",
       "independence": "solution",
       "hint": "Solution seen (self-reported, 30 Nov)",
-      "note": "W1-6 leftover new problem (assigned 28 Nov, done 30 Nov). Done with the solution, so it is not independent and does not count toward W1-6. Time, code and Accepted result not submitted. Cold retests R-80 (2 Dec), R-81 (7 Dec), R-82 (21 Dec)."
+      "note": "W1-6 leftover new problem (assigned 28 Nov, done 30 Nov). Done with the solution, so it is not independent and does not count toward W1-6. Time, code and Accepted result not submitted. Cold retests R-80 (2 Dec), R-81 (7 Dec), R-82 (21 Dec). | 3 Dec (R-80, cold redo): solved alone, no hints (self-reported). First independent cold pass; R-81 (7 Dec) and R-82 (21 Dec) stay."
     },
     {
       "lc": 49,
@@ -2035,16 +2035,16 @@
       "weakness": null,
       "task": "LC 525 cold (7-day spaced retest)",
       "due": "2026-12-02",
-      "state": "pending",
-      "note": "7 days after 25 Nov."
+      "state": "passed",
+      "note": "7 days after 25 Nov. 3 Dec: re-solved cold on LeetCode, solved alone, no hints (self-reported); time not submitted. Second independent cold pass: problem closed."
     },
     {
       "id": "R-44",
       "weakness": null,
       "task": "LC 525 cold (21-day spaced retest)",
       "due": "2026-12-16",
-      "state": "pending",
-      "note": "21 days after 25 Nov."
+      "state": "superseded",
+      "note": "21 days after 25 Nov. 3 Dec: closed early. Two independent cold passes (27 Nov and 3 Dec) close the problem."
     },
     {
       "id": "R-45",
@@ -2059,16 +2059,16 @@
       "weakness": null,
       "task": "LC 974 cold (7-day spaced retest)",
       "due": "2026-12-02",
-      "state": "pending",
-      "note": "7 days after 25 Nov."
+      "state": "passed",
+      "note": "7 days after 25 Nov. 3 Dec: re-solved cold on LeetCode, solved alone, no hints (self-reported); time not submitted. Second independent cold pass: problem closed."
     },
     {
       "id": "R-47",
       "weakness": null,
       "task": "LC 974 cold (21-day spaced retest)",
       "due": "2026-12-16",
-      "state": "pending",
-      "note": "21 days after 25 Nov."
+      "state": "superseded",
+      "note": "21 days after 25 Nov. 3 Dec: closed early. Two independent cold passes (27 Nov and 3 Dec) close the problem."
     },
     {
       "id": "R-48",
@@ -2331,8 +2331,8 @@
       "weakness": null,
       "task": "Re-solve LC 402 (Remove K Digits) cold on LeetCode, no hints, 35-minute cap",
       "due": "2026-12-02",
-      "state": "pending",
-      "note": "48-hour retest after the solution-seen solve on 30 Nov (monotonic stack, W1-6)."
+      "state": "passed",
+      "note": "48-hour retest after the solution-seen solve on 30 Nov (monotonic stack, W1-6). 3 Dec: re-solved cold on LeetCode, solved alone, no hints (self-reported); time not submitted. First independent cold pass; R-81 (7 Dec) and R-82 (21 Dec) stay."
     },
     {
       "id": "R-81",
@@ -4907,7 +4907,7 @@
           "type": "REDO",
           "ref": "R-43",
           "since": "2026-12-02",
-          "result": null
+          "result": "alone"
         },
         {
           "lc": 974,
@@ -4916,7 +4916,7 @@
           "type": "REDO",
           "ref": "R-46",
           "since": "2026-12-02",
-          "result": null
+          "result": "alone"
         },
         {
           "lc": 402,
@@ -4925,7 +4925,7 @@
           "type": "REDO",
           "ref": "R-80",
           "since": "2026-12-02",
-          "result": null
+          "result": "alone"
         },
         {
           "lc": 49,
