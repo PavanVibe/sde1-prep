@@ -1538,7 +1538,7 @@
       "date": "2026-11-30",
       "independence": "solution",
       "hint": "Solution seen (self-reported, 30 Nov)",
-      "note": "W0-6 / W2-4 arrays and hashing new problem, done 30 Nov with the solution, so it is not independent and does not count. Time, code and Accepted result not submitted. Cold retests R-86 (2 Dec), R-87 (7 Dec), R-88 (21 Dec)."
+      "note": "W0-6 / W2-4 arrays and hashing new problem, done 30 Nov with the solution, so it is not independent and does not count. Time, code and Accepted result not submitted. Cold retests R-86 (2 Dec), R-87 (7 Dec), R-88 (21 Dec). | 3 Dec (R-86 redo): done with the solution again (self-reported). Not passed. Next: R-99 (5 Dec), R-87 (7 Dec), R-88 (21 Dec)."
     },
     {
       "lc": 901,
@@ -2379,8 +2379,8 @@
       "weakness": null,
       "task": "Re-solve LC 128 (Longest Consecutive Sequence) cold on LeetCode, no hints, 35-minute cap",
       "due": "2026-12-02",
-      "state": "pending",
-      "note": "48-hour retest after the solution-seen solve on 30 Nov (W0-6 / W2-4 arrays and hashing)."
+      "state": "failed",
+      "note": "48-hour retest after the solution-seen solve on 30 Nov (W0-6 / W2-4 arrays and hashing). 3 Dec: done with the solution again (self-reported), so not passed. New 48-hour redo R-99 on 5 Dec; R-87 (7 Dec) and R-88 (21 Dec) stay."
     },
     {
       "id": "R-87",
@@ -2477,6 +2477,14 @@
       "due": "2026-12-16",
       "state": "pending",
       "note": "About 14 days after the independent unseen solve on 2 Dec."
+    },
+    {
+      "id": "R-99",
+      "weakness": null,
+      "task": "Re-solve LC 128 (Longest Consecutive Sequence) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-05",
+      "state": "pending",
+      "note": "48-hour redo after the solution was seen again on 3 Dec (R-86 failed)."
     }
   ],
   "nextActions": [
@@ -4908,7 +4916,7 @@
           "type": "REDO",
           "ref": "R-86",
           "since": "2026-12-02",
-          "result": null
+          "result": "solution"
         },
         {
           "lc": 875,

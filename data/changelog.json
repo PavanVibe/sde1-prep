@@ -10,6 +10,15 @@
   "entries": [
     {
       "date": "2026-12-03",
+      "kind": "evidence",
+      "summary": "REDO: LC 128 done with the solution again; new redo on 5 Dec",
+      "details": [
+        "3 Dec morning: LC 128 (R-86, 48-hour redo) done with the solution (self-reported), so it did not pass. New 48-hour redo R-99 on 5 Dec. R-87 (7 Dec) and R-88 (21 Dec) stay as scheduled."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-03",
       "kind": "status",
       "summary": "NEW: LC 930 solved alone (counts); LC 1248 with the solution. Prefix sums NOT STARTED -> PRACTICING",
       "details": [
