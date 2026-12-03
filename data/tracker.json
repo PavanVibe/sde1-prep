@@ -4880,25 +4880,52 @@
     },
     "report": "After each problem, say: solved alone, needed a hint, or saw the solution.",
     "today": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "items": [
         {
-          "lc": 930,
-          "title": "Binary Subarrays With Sum",
-          "topic": "Prefix sums",
+          "lc": 54,
+          "title": "Spiral Matrix",
+          "topic": "Arrays",
           "type": "NEW",
-          "ref": "W0-6",
+          "ref": "W0-6 / W2-4",
           "since": "2026-10-25",
-          "result": "alone"
+          "result": null
         },
         {
-          "lc": 1248,
-          "title": "Count Number of Nice Subarrays",
-          "topic": "Prefix sums",
+          "lc": 73,
+          "title": "Set Matrix Zeroes",
+          "topic": "Arrays",
           "type": "NEW",
-          "ref": "W0-6",
+          "ref": "W0-6 / W2-4",
           "since": "2026-10-25",
-          "result": "solution"
+          "result": null
+        },
+        {
+          "lc": 525,
+          "title": "Contiguous Array",
+          "topic": "Prefix sum + hashing",
+          "type": "REDO",
+          "ref": "R-43",
+          "since": "2026-12-02",
+          "result": null
+        },
+        {
+          "lc": 974,
+          "title": "Subarray Sums Divisible by K",
+          "topic": "Prefix sum + remainder hashing",
+          "type": "REDO",
+          "ref": "R-46",
+          "since": "2026-12-02",
+          "result": null
+        },
+        {
+          "lc": 402,
+          "title": "Remove K Digits",
+          "topic": "Monotonic stack",
+          "type": "REDO",
+          "ref": "R-80",
+          "since": "2026-12-02",
+          "result": null
         },
         {
           "lc": 49,
@@ -4908,53 +4935,10 @@
           "ref": "R-83",
           "since": "2026-12-02",
           "result": null
-        },
-        {
-          "lc": 128,
-          "title": "Longest Consecutive Sequence",
-          "topic": "Hashing",
-          "type": "REDO",
-          "ref": "R-86",
-          "since": "2026-12-02",
-          "result": "solution"
-        },
-        {
-          "lc": 875,
-          "title": "Koko Eating Bananas",
-          "topic": "Binary search",
-          "type": "REDO",
-          "ref": "R-64",
-          "since": "2026-12-02",
-          "result": "alone"
-        },
-        {
-          "lc": 1493,
-          "title": "Longest Subarray of 1's After Deleting One Element",
-          "topic": "Sliding window",
-          "type": "REDO",
-          "ref": "R-65",
-          "since": "2026-12-02",
-          "result": "alone"
         }
       ]
     },
     "newLine": [
-      {
-        "lc": 54,
-        "title": "Spiral Matrix",
-        "topic": "Arrays",
-        "type": "NEW",
-        "ref": "W0-6 / W2-4",
-        "since": "2026-10-25"
-      },
-      {
-        "lc": 73,
-        "title": "Set Matrix Zeroes",
-        "topic": "Arrays",
-        "type": "NEW",
-        "ref": "W0-6 / W2-4",
-        "since": "2026-10-25"
-      },
       {
         "lc": 1019,
         "title": "Next Greater Node In Linked List",

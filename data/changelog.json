@@ -10,6 +10,15 @@
   "entries": [
     {
       "date": "2026-12-03",
+      "kind": "plan",
+      "summary": "Checklist for Thu 3 Dec: LC 54 (NEW), LC 73 (NEW), LC 525 (REDO), LC 974 (REDO), LC 402 (REDO), LC 49 (REDO)",
+      "details": [
+        "Built from the waiting line (weekday: 2 NEW + 4 REDO). Still waiting: 27 NEW, 6 REDO due."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-03",
       "kind": "evidence",
       "summary": "REDO: LC 128 done with the solution again; new redo on 5 Dec",
       "details": [
