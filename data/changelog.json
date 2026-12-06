@@ -10,6 +10,16 @@
   "entries": [
     {
       "date": "2026-12-06",
+      "kind": "evidence",
+      "summary": "REDO: LC 34 (R-52) solved alone; two independent cold passes, problem closed",
+      "details": [
+        "6 Dec: LC 34 re-solved cold on LeetCode, no hint, no solution (self-reported); time not submitted. R-51 (28 Nov) and R-52 both passed. R-53 (17 Dec) is unchanged.",
+        "W-009 is not resolved by this alone: it also covers the rotated-array half and termination (LC 33, 162, 81)."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-06",
       "kind": "plan",
       "summary": "Sunday 6 Dec checklist locked: Checkpoint 1 (3 unseen mediums, 90 min) plus 4 redos",
       "details": [

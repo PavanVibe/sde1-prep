@@ -1355,7 +1355,7 @@
       "dateNote": "from sync",
       "independence": "solution",
       "hint": "Full solution shown (26 Nov)",
-      "note": "Unseen-variant gap remains. 26 Nov: approach taught, then the full code shown at your request. Not independent. Cold retests R-51 (28 Nov), R-52 (3 Dec), R-53 (17 Dec)."
+      "note": "Unseen-variant gap remains. 26 Nov: approach taught, then the full code shown at your request. Not independent. Cold retests R-51 (28 Nov), R-52 (3 Dec), R-53 (17 Dec). | 6 Dec (R-52, cold redo): solved alone, no hints (self-reported). Second independent cold pass (R-51, R-52): closed. R-53 (17 Dec) stays on the schedule."
     },
     {
       "lc": 153,
@@ -2127,8 +2127,8 @@
       "weakness": "W-009",
       "task": "Re-solve LC 34 cold on LeetCode, no hints, 35-minute cap; two first-true searches (>= and >), hi = n",
       "due": "2026-12-03",
-      "state": "pending",
-      "note": "7-day retest after the approach was taught on 26 Nov."
+      "state": "passed",
+      "note": "7-day retest after the approach was taught on 26 Nov. 6 Dec: re-solved cold on LeetCode, solved alone, no hints (self-reported); time not submitted. Second independent cold pass (R-51 on 28 Nov was the first): problem closed."
     },
     {
       "id": "R-53",
@@ -4979,7 +4979,7 @@
           "type": "REDO",
           "ref": "R-52",
           "since": "2026-12-03",
-          "result": null
+          "result": "alone"
         }
       ]
     },
