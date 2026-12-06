@@ -9,6 +9,15 @@
   },
   "entries": [
     {
+      "date": "2026-12-06",
+      "kind": "plan",
+      "summary": "Sunday 6 Dec checklist locked: Checkpoint 1 (3 unseen mediums, 90 min) plus 4 redos",
+      "details": [
+        "Checkpoint 1 problems are LC 1838, LC 1011 and LC 523, taken from the hidden mixed set owed since 29 Nov. LC 81 stays in the line. Redos: R-83, R-89, R-92, R-52 (oldest due first). LC 49 (R-83) was left over from 3 Dec. No logged work on 4-5 Dec, so nothing was assumed."
+      ],
+      "changes": []
+    },
+    {
       "date": "2026-12-03",
       "kind": "evidence",
       "summary": "NEW: LC 189 Rotate Array solved alone (counts)",

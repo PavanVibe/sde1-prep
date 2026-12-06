@@ -5,7 +5,7 @@
     "target": "Amazon SDE-1",
     "sprintStart": "2026-10-20",
     "gateDate": "2027-02-15",
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-06",
     "schemaVersion": 1,
     "evidenceRule": "A status moves only on dated, unaided evidence: explaining it, applying it, handling edge cases, unseen problems and follow-ups without AI. Reading, watching or getting an AI explanation is not evidence. A timed solve done with AI is void.",
     "sources": "Seeded on 2026-10-20 from PROGRESS & READINESS (through 2026-08-18), MISTAKES & WEAKNESSES, AMAZON INTERVIEW STORIES, STUDY LOG (from 2026-10-15) and MASTER ROADMAP v2.2. Where they conflict, the STUDY LOG wins. From 2 Dec 2026 only work from Week 0 (20 Oct) counts; earlier work is in preWeek0Archive."
@@ -4916,53 +4916,34 @@
     },
     "report": "After each problem, say: solved alone, needed a hint, or saw the solution.",
     "today": {
-      "date": "2026-12-03",
+      "date": "2026-12-06",
       "items": [
         {
-          "lc": 189,
-          "title": "Rotate Array",
-          "topic": "Arrays",
+          "lc": 1838,
+          "title": "Frequency of the Most Frequent Element",
+          "topic": "Hidden (mixed set)",
           "type": "NEW",
-          "ref": "W0-6 / W2-4",
-          "since": "2026-10-25",
-          "result": "alone",
-          "note": "Replaced LC 54 Spiral Matrix on 3 Dec at your request."
+          "ref": "Checkpoint 1 (6 Dec)",
+          "since": "2026-11-29",
+          "result": null
         },
         {
-          "lc": 73,
-          "title": "Set Matrix Zeroes",
-          "topic": "Arrays",
+          "lc": 1011,
+          "title": "Capacity To Ship Packages Within D Days",
+          "topic": "Hidden (mixed set)",
           "type": "NEW",
-          "ref": "W0-6 / W2-4",
-          "since": "2026-10-25",
-          "result": "alone"
+          "ref": "Checkpoint 1 (6 Dec)",
+          "since": "2026-11-29",
+          "result": null
         },
         {
-          "lc": 525,
-          "title": "Contiguous Array",
-          "topic": "Prefix sum + hashing",
-          "type": "REDO",
-          "ref": "R-43",
-          "since": "2026-12-02",
-          "result": "alone"
-        },
-        {
-          "lc": 974,
-          "title": "Subarray Sums Divisible by K",
-          "topic": "Prefix sum + remainder hashing",
-          "type": "REDO",
-          "ref": "R-46",
-          "since": "2026-12-02",
-          "result": "alone"
-        },
-        {
-          "lc": 402,
-          "title": "Remove K Digits",
-          "topic": "Monotonic stack",
-          "type": "REDO",
-          "ref": "R-80",
-          "since": "2026-12-02",
-          "result": "alone"
+          "lc": 523,
+          "title": "Continuous Subarray Sum",
+          "topic": "Hidden (mixed set)",
+          "type": "NEW",
+          "ref": "Checkpoint 1 (6 Dec)",
+          "since": "2026-11-29",
+          "result": null
         },
         {
           "lc": 49,
@@ -4971,6 +4952,33 @@
           "type": "REDO",
           "ref": "R-83",
           "since": "2026-12-02",
+          "result": null
+        },
+        {
+          "lc": 901,
+          "title": "Online Stock Span",
+          "topic": "Monotonic stack",
+          "type": "REDO",
+          "ref": "R-89",
+          "since": "2026-12-02",
+          "result": null
+        },
+        {
+          "lc": 853,
+          "title": "Car Fleet",
+          "topic": "Monotonic stack / sorting",
+          "type": "REDO",
+          "ref": "R-92",
+          "since": "2026-12-02",
+          "result": null
+        },
+        {
+          "lc": 34,
+          "title": "Find First and Last Position of Element in Sorted Array",
+          "topic": "Binary search",
+          "type": "REDO",
+          "ref": "R-52",
+          "since": "2026-12-03",
           "result": null
         }
       ]
@@ -4999,30 +5007,6 @@
         "type": "NEW",
         "ref": "W1-6",
         "since": "2026-11-28"
-      },
-      {
-        "lc": 1838,
-        "title": "Frequency of the Most Frequent Element",
-        "topic": "Hidden (mixed set)",
-        "type": "NEW",
-        "ref": "Mixed set 29 Nov",
-        "since": "2026-11-29"
-      },
-      {
-        "lc": 1011,
-        "title": "Capacity To Ship Packages Within D Days",
-        "topic": "Hidden (mixed set)",
-        "type": "NEW",
-        "ref": "Mixed set 29 Nov",
-        "since": "2026-11-29"
-      },
-      {
-        "lc": 523,
-        "title": "Continuous Subarray Sum",
-        "topic": "Hidden (mixed set)",
-        "type": "NEW",
-        "ref": "Mixed set 29 Nov",
-        "since": "2026-11-29"
       },
       {
         "lc": 81,
