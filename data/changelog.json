@@ -10,6 +10,16 @@
   "entries": [
     {
       "date": "2026-12-06",
+      "kind": "plan",
+      "summary": "Week 3 (7-13 Dec) kept as a buffer week, at your request",
+      "details": [
+        "No new topics in Week 3. The week goes to the waiting line (24 NEW owed from Weeks 0-2) and overdue redos. Daily limits unchanged.",
+        "Week 3 goals (recursion and trees, BST, maintenance set) are untouched and no date, checkpoint or the gate moved. Open question for you: shift Weeks 3 onward one week later, or fold trees and BST into Week 4."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-06",
       "kind": "evidence",
       "summary": "REDO: LC 34 (R-52) solved alone; two independent cold passes, problem closed",
       "details": [
