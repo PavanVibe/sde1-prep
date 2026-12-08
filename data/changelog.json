@@ -10,6 +10,15 @@
   "entries": [
     {
       "date": "2026-12-08",
+      "kind": "plan",
+      "summary": "Today's 2 NEW swapped to linked lists at your request (LC 143, LC 138)",
+      "details": [
+        "LC 1019 and LC 907 went back to the top of the waiting line (since 28 Nov). Daily limit unchanged; redos unchanged."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-08",
       "kind": "evidence",
       "summary": "REDO: LC 33 done with a hint; new redo on 10 Dec",
       "details": [

@@ -4928,21 +4928,21 @@
       "date": "2026-12-08",
       "items": [
         {
-          "lc": 1019,
-          "title": "Next Greater Node In Linked List",
-          "topic": "Monotonic stack",
+          "lc": 143,
+          "title": "Reorder List",
+          "topic": "Linked lists",
           "type": "NEW",
-          "ref": "W1-6",
-          "since": "2026-11-28",
+          "ref": "W2-5",
+          "since": "2026-12-03",
           "result": null
         },
         {
-          "lc": 907,
-          "title": "Sum of Subarray Minimums",
-          "topic": "Monotonic stack",
+          "lc": 138,
+          "title": "Copy List with Random Pointer",
+          "topic": "Linked lists",
           "type": "NEW",
-          "ref": "W1-6",
-          "since": "2026-11-28",
+          "ref": "W2-5",
+          "since": "2026-12-03",
           "result": null
         },
         {
@@ -4984,6 +4984,22 @@
       ]
     },
     "newLine": [
+      {
+        "lc": 1019,
+        "title": "Next Greater Node In Linked List",
+        "topic": "Monotonic stack",
+        "type": "NEW",
+        "ref": "W1-6",
+        "since": "2026-11-28"
+      },
+      {
+        "lc": 907,
+        "title": "Sum of Subarray Minimums",
+        "topic": "Monotonic stack",
+        "type": "NEW",
+        "ref": "W1-6",
+        "since": "2026-11-28"
+      },
       {
         "lc": 456,
         "title": "132 Pattern",
@@ -5087,22 +5103,6 @@
         "type": "NEW",
         "ref": "W2-4",
         "since": "2026-12-01"
-      },
-      {
-        "lc": 143,
-        "title": "Reorder List",
-        "topic": "Linked lists",
-        "type": "NEW",
-        "ref": "W2-5",
-        "since": "2026-12-03"
-      },
-      {
-        "lc": 138,
-        "title": "Copy List with Random Pointer",
-        "topic": "Linked lists",
-        "type": "NEW",
-        "ref": "W2-5",
-        "since": "2026-12-03"
       },
       {
         "lc": 148,
