@@ -9,6 +9,15 @@
   },
   "entries": [
     {
+      "date": "2026-12-08",
+      "kind": "plan",
+      "summary": "Tuesday 8 Dec checklist locked: 2 NEW (LC 1019, LC 907) plus 4 redos",
+      "details": [
+        "Checkpoint 1 (6 Dec) problems LC 1838, 1011 and 523 had no logged result, so they went back into the waiting line under their 29 Nov date (rule 3); nothing was assumed. Redos: R-83, R-89, R-92 (left over from 6 Dec) and R-56, oldest due first. 25 NEW remain in the line."
+      ],
+      "changes": []
+    },
+    {
       "date": "2026-12-06",
       "kind": "plan",
       "summary": "Week 3 (7-13 Dec) kept as a buffer week, at your request",

@@ -5,7 +5,7 @@
     "target": "Amazon SDE-1",
     "sprintStart": "2026-10-20",
     "gateDate": "2027-02-15",
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-08",
     "schemaVersion": 1,
     "evidenceRule": "A status moves only on dated, unaided evidence: explaining it, applying it, handling edge cases, unseen problems and follow-ups without AI. Reading, watching or getting an AI explanation is not evidence. A timed solve done with AI is void.",
     "sources": "Seeded on 2026-10-20 from PROGRESS & READINESS (through 2026-08-18), MISTAKES & WEAKNESSES, AMAZON INTERVIEW STORIES, STUDY LOG (from 2026-10-15) and MASTER ROADMAP v2.2. Where they conflict, the STUDY LOG wins. From 2 Dec 2026 only work from Week 0 (20 Oct) counts; earlier work is in preWeek0Archive."
@@ -4917,33 +4917,24 @@
     },
     "report": "After each problem, say: solved alone, needed a hint, or saw the solution.",
     "today": {
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "items": [
         {
-          "lc": 1838,
-          "title": "Frequency of the Most Frequent Element",
-          "topic": "Hidden (mixed set)",
+          "lc": 1019,
+          "title": "Next Greater Node In Linked List",
+          "topic": "Monotonic stack",
           "type": "NEW",
-          "ref": "Checkpoint 1 (6 Dec)",
-          "since": "2026-11-29",
+          "ref": "W1-6",
+          "since": "2026-11-28",
           "result": null
         },
         {
-          "lc": 1011,
-          "title": "Capacity To Ship Packages Within D Days",
-          "topic": "Hidden (mixed set)",
+          "lc": 907,
+          "title": "Sum of Subarray Minimums",
+          "topic": "Monotonic stack",
           "type": "NEW",
-          "ref": "Checkpoint 1 (6 Dec)",
-          "since": "2026-11-29",
-          "result": null
-        },
-        {
-          "lc": 523,
-          "title": "Continuous Subarray Sum",
-          "topic": "Hidden (mixed set)",
-          "type": "NEW",
-          "ref": "Checkpoint 1 (6 Dec)",
-          "since": "2026-11-29",
+          "ref": "W1-6",
+          "since": "2026-11-28",
           "result": null
         },
         {
@@ -4974,33 +4965,17 @@
           "result": null
         },
         {
-          "lc": 34,
-          "title": "Find First and Last Position of Element in Sorted Array",
+          "lc": 33,
+          "title": "Search in Rotated Sorted Array",
           "topic": "Binary search",
           "type": "REDO",
-          "ref": "R-52",
+          "ref": "R-56",
           "since": "2026-12-03",
-          "result": "alone"
+          "result": null
         }
       ]
     },
     "newLine": [
-      {
-        "lc": 1019,
-        "title": "Next Greater Node In Linked List",
-        "topic": "Monotonic stack",
-        "type": "NEW",
-        "ref": "W1-6",
-        "since": "2026-11-28"
-      },
-      {
-        "lc": 907,
-        "title": "Sum of Subarray Minimums",
-        "topic": "Monotonic stack",
-        "type": "NEW",
-        "ref": "W1-6",
-        "since": "2026-11-28"
-      },
       {
         "lc": 456,
         "title": "132 Pattern",
@@ -5008,6 +4983,30 @@
         "type": "NEW",
         "ref": "W1-6",
         "since": "2026-11-28"
+      },
+      {
+        "lc": 1838,
+        "title": "Frequency of the Most Frequent Element",
+        "topic": "Hidden (mixed set)",
+        "type": "NEW",
+        "ref": "Mixed set 29 Nov",
+        "since": "2026-11-29"
+      },
+      {
+        "lc": 1011,
+        "title": "Capacity To Ship Packages Within D Days",
+        "topic": "Hidden (mixed set)",
+        "type": "NEW",
+        "ref": "Mixed set 29 Nov",
+        "since": "2026-11-29"
+      },
+      {
+        "lc": 523,
+        "title": "Continuous Subarray Sum",
+        "topic": "Hidden (mixed set)",
+        "type": "NEW",
+        "ref": "Mixed set 29 Nov",
+        "since": "2026-11-29"
       },
       {
         "lc": 81,
