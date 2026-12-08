@@ -4937,12 +4937,30 @@
           "result": null
         },
         {
-          "lc": 138,
-          "title": "Copy List with Random Pointer",
-          "topic": "Linked lists",
+          "lc": 347,
+          "title": "Top K Frequent Elements",
+          "topic": "Arrays and hashing",
           "type": "NEW",
-          "ref": "W2-5",
-          "since": "2026-12-03",
+          "ref": "W2-4",
+          "since": "2026-12-01",
+          "result": null
+        },
+        {
+          "lc": 56,
+          "title": "Merge Intervals",
+          "topic": "Intervals",
+          "type": "NEW",
+          "ref": "W2-6",
+          "since": "2026-12-05",
+          "result": null
+        },
+        {
+          "lc": 55,
+          "title": "Jump Game",
+          "topic": "Greedy",
+          "type": "NEW",
+          "ref": "W2-6",
+          "since": "2026-12-05",
           "result": null
         },
         {
@@ -4960,15 +4978,6 @@
           "topic": "Monotonic stack",
           "type": "REDO",
           "ref": "R-89",
-          "since": "2026-12-02",
-          "result": null
-        },
-        {
-          "lc": 853,
-          "title": "Car Fleet",
-          "topic": "Monotonic stack / sorting",
-          "type": "REDO",
-          "ref": "R-92",
           "since": "2026-12-02",
           "result": null
         },
@@ -5073,14 +5082,6 @@
         "since": "2026-11-29"
       },
       {
-        "lc": 347,
-        "title": "Top K Frequent Elements",
-        "topic": "Arrays and hashing",
-        "type": "NEW",
-        "ref": "W2-4",
-        "since": "2026-12-01"
-      },
-      {
         "lc": 36,
         "title": "Valid Sudoku",
         "topic": "Arrays and hashing",
@@ -5137,12 +5138,12 @@
         "since": "2026-12-03"
       },
       {
-        "lc": 56,
-        "title": "Merge Intervals",
-        "topic": "Intervals",
+        "lc": 138,
+        "title": "Copy List with Random Pointer",
+        "topic": "Linked lists",
         "type": "NEW",
-        "ref": "W2-6",
-        "since": "2026-12-05"
+        "ref": "W2-5",
+        "since": "2026-12-03"
       },
       {
         "lc": 57,
@@ -5164,14 +5165,6 @@
         "lc": 452,
         "title": "Minimum Number of Arrows to Burst Balloons",
         "topic": "Intervals and greedy",
-        "type": "NEW",
-        "ref": "W2-6",
-        "since": "2026-12-05"
-      },
-      {
-        "lc": 55,
-        "title": "Jump Game",
-        "topic": "Greedy",
         "type": "NEW",
         "ref": "W2-6",
         "since": "2026-12-05"

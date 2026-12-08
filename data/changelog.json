@@ -11,6 +11,15 @@
     {
       "date": "2026-12-08",
       "kind": "plan",
+      "summary": "Tonight only: 4 NEW (one per topic) + 2 REDO, at your request",
+      "details": [
+        "You asked for linked lists, greedy, intervals and arrays/hashing today and chose 4 NEW + 2 REDO over the weekday limit of 2 NEW + 4 REDO. NEW: LC 143, LC 347, LC 56, LC 55. REDO: LC 49 (R-83), LC 901 (R-89); LC 33 (R-56) already done with a hint. LC 138 went back to the line; LC 853 (R-92) waits for tomorrow. Daily limits themselves are unchanged."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "plan",
       "summary": "Today's 2 NEW swapped to linked lists at your request (LC 143, LC 138)",
       "details": [
         "LC 1019 and LC 907 went back to the top of the waiting line (since 28 Nov). Daily limit unchanged; redos unchanged."
