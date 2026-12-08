@@ -10,6 +10,15 @@
   "entries": [
     {
       "date": "2026-12-08",
+      "kind": "evidence",
+      "summary": "REDO: LC 33 done with a hint; new redo on 10 Dec",
+      "details": [
+        "8 Dec: LC 33 (R-56, 7-day redo) done with a hint (self-reported), so it did not pass. New 48-hour redo R-102 on 10 Dec. R-57 (17 Dec) stays. W-009 stays open."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-08",
       "kind": "plan",
       "summary": "Tuesday 8 Dec checklist locked: 2 NEW (LC 1019, LC 907) plus 4 redos",
       "details": [
