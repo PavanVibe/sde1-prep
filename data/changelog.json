@@ -10,6 +10,16 @@
   "entries": [
     {
       "date": "2026-12-09",
+      "kind": "evidence",
+      "summary": "NEW: LC 143 Reorder List done with the solution; redos 11, 16, 30 Dec; dummy-node note added",
+      "details": [
+        "LC 143 (W2-5 linked lists) done with the solution (self-reported), so it does not count toward the goal. Cold redos R-103 (11 Dec), R-104 (16 Dec), R-105 (30 Dec).",
+        "Linked-list notes section 14 added: your dummy-node note plus a correction (delete dummy also frees the node ans points to, leaving a dangling pointer; use a stack dummy or save dummy->next before delete)."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-09",
       "kind": "setup",
       "summary": "Added linked list notes (Notes 01) as a study note sheet",
       "details": "User's own notes on C++ linked list fundamentals, added word for word as data/notes/linked-list-fundamentals.md. Reference only, not evidence; linked lists stay NOT STARTED.",

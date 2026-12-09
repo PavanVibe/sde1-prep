@@ -625,3 +625,40 @@ struct ListNode {
     }
 };
 ```
+## **14. Dummy node: `new` vs. copying the pointer vs. `delete` (added 9 Dec, from LC 143)**
+
+**Your note, as written:**
+
+```
+ListNode* dummy= new ListNode() // here we are creating a new node. so more memory usage.
+ListNode* ans=dummy;
+delete dummy;
+
+here we are just storing the address of dummy in ans, no new node been created, so better memory usage
+```
+
+**Correction (read this part carefully):**
+
+- `ListNode* dummy = new ListNode();` creates **one** node on the heap. That is O(1) extra memory, not a real cost. The real problem: if you never `delete` it, it is a **memory leak**.
+- `ListNode* ans = dummy;` is correct: it only copies the **address**. No new node is created. `ans` and `dummy` now point to the **same** node.
+- `delete dummy;` frees **that same node**. So `ans` now points to freed memory (a **dangling pointer**). Using `ans->next` after this is **undefined behaviour**. Copying the pointer does not save memory, and deleting through one copy kills the node for both.
+
+**Two correct ways:**
+
+```
+// (a) heap dummy: save what you need BEFORE delete
+ListNode* dummy = new ListNode(0);
+ListNode* tail = dummy;
+// ... build the list from tail ...
+ListNode* result = dummy->next;   // save first
+delete dummy;                      // now free the dummy
+return result;
+
+// (b) stack dummy: no new, no delete, no leak (preferred)
+ListNode dummy(0);
+ListNode* tail = &dummy;
+// ... build the list from tail ...
+return dummy.next;
+```
+
+**Rule:** every `new` needs exactly one `delete`, and never use a pointer (or any copy of it) after the `delete`.

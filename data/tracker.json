@@ -1227,7 +1227,7 @@
         "title": "C++ Linked List Fundamentals – Notes 01",
         "area": "DSA patterns",
         "file": "data/notes/linked-list-fundamentals.md",
-        "summary": "struct, ListNode, constructors, nullptr, new, ->, vector vs linked list. Your notes, added exactly as written. Reference only, not evidence.",
+        "summary": "struct, ListNode, constructors, nullptr, new, ->, vector vs linked list. Your notes, added exactly as written. Reference only, not evidence. 9 Dec: section 14 added (dummy node, new/delete, dangling pointer), with a correction to your note.",
         "added": "2026-12-09"
       }
     ]
@@ -1607,6 +1607,17 @@
       "independence": "independent",
       "hint": "None (self-reported)",
       "note": "NEW (W0-6 / W2-4), unseen; replaced LC 54 at your request. 3 Dec: solved alone, no hints (self-reported); time and code not submitted. Counts toward the goal. Mixed-set return R-101 (17 Dec)."
+    },
+    {
+      "lc": 143,
+      "title": "Reorder List",
+      "difficulty": "Medium",
+      "pattern": "Linked lists (find middle, reverse second half, merge)",
+      "date": "2026-12-09",
+      "dateNote": "reported 9 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "W2-5 linked lists NEW, done with the solution, so it does not count. Cold retests R-103 (11 Dec), R-104 (16 Dec), R-105 (30 Dec)."
     }
   ],
   "weaknesses": [
@@ -2537,6 +2548,30 @@
       "due": "2026-12-10",
       "state": "pending",
       "note": "48-hour redo after a hinted solve on 8 Dec (R-56 failed)."
+    },
+    {
+      "id": "R-103",
+      "weakness": null,
+      "task": "Re-solve LC 143 (Reorder List) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-11",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 9 Dec (W2-5 linked lists)."
+    },
+    {
+      "id": "R-104",
+      "weakness": null,
+      "task": "Re-solve LC 143 (Reorder List) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-16",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 9 Dec (W2-5 linked lists)."
+    },
+    {
+      "id": "R-105",
+      "weakness": null,
+      "task": "Re-solve LC 143 (Reorder List) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-30",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 9 Dec (W2-5 linked lists)."
     }
   ],
   "nextActions": [
@@ -3127,7 +3162,7 @@
           "item": "Linked lists: 6 unseen",
           "state": "pending",
           "doneDate": null,
-          "note": "2 Dec: R-07 (LC 2, 25 cold) dropped because both were first solved before Week 0.",
+          "note": "2 Dec: R-07 (LC 2, 25 cold) dropped because both were first solved before Week 0. 9 Dec: LC 143 done with the solution (does not count; 0 of 6).",
           "quota": "6 unseen independent",
           "refs": [
             {
@@ -4942,7 +4977,7 @@
           "type": "NEW",
           "ref": "W2-5",
           "since": "2026-12-03",
-          "result": null
+          "result": "solution"
         },
         {
           "lc": 347,
