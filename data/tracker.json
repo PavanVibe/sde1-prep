@@ -5,7 +5,7 @@
     "target": "Amazon SDE-1",
     "sprintStart": "2026-10-20",
     "gateDate": "2027-02-15",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-09",
     "schemaVersion": 1,
     "evidenceRule": "A status moves only on dated, unaided evidence: explaining it, applying it, handling edge cases, unseen problems and follow-ups without AI. Reading, watching or getting an AI explanation is not evidence. A timed solve done with AI is void.",
     "sources": "Seeded on 2026-10-20 from PROGRESS & READINESS (through 2026-08-18), MISTAKES & WEAKNESSES, AMAZON INTERVIEW STORIES, STUDY LOG (from 2026-10-15) and MASTER ROADMAP v2.2. Where they conflict, the STUDY LOG wins. From 2 Dec 2026 only work from Week 0 (20 Oct) counts; earlier work is in preWeek0Archive."
@@ -1221,6 +1221,14 @@
         "file": "data/notes/subarray-patterns.md",
         "summary": "8 subarray patterns with C++ templates, then patterns 3, 4, 6 and 7 step by step. Added 28 Oct; reference material, not evidence.",
         "added": "2026-10-28"
+      },
+      {
+        "id": "linked-list-fundamentals",
+        "title": "C++ Linked List Fundamentals – Notes 01",
+        "area": "DSA patterns",
+        "file": "data/notes/linked-list-fundamentals.md",
+        "summary": "struct, ListNode, constructors, nullptr, new, ->, vector vs linked list. Your notes, added exactly as written. Reference only, not evidence.",
+        "added": "2026-12-09"
       }
     ]
   },

@@ -9,6 +9,13 @@
   },
   "entries": [
     {
+      "date": "2026-12-09",
+      "kind": "setup",
+      "summary": "Added linked list notes (Notes 01) as a study note sheet",
+      "details": "User's own notes on C++ linked list fundamentals, added word for word as data/notes/linked-list-fundamentals.md. Reference only, not evidence; linked lists stay NOT STARTED.",
+      "changes": []
+    },
+    {
       "date": "2026-12-08",
       "kind": "plan",
       "summary": "Tonight only: 4 NEW (one per topic) + 2 REDO, at your request",
