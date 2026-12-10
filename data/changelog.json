@@ -9,6 +9,17 @@
   },
   "entries": [
     {
+      "date": "2026-12-10",
+      "kind": "evidence",
+      "summary": "NEW: LC 55 solved alone (counts); LC 347 and LC 56 done with the solution",
+      "details": [
+        "LC 55 Jump Game (W2-6 greedy) solved alone, no hints (self-reported); counts. Mixed-set return R-112 (24 Dec).",
+        "LC 347 (W2-4) and LC 56 (W2-6) done with the solution (self-reported); not counted. Cold redos R-106/R-109 (12 Dec), R-107/R-110 (17 Dec), R-108/R-111 (31 Dec).",
+        "Goals: W2-4 2 of 6, W2-6 1 of 6. No status moved."
+      ],
+      "changes": []
+    },
+    {
       "date": "2026-12-09",
       "kind": "evidence",
       "summary": "NEW: LC 143 Reorder List done with the solution; redos 11, 16, 30 Dec; dummy-node note added",

@@ -5,7 +5,7 @@
     "target": "Amazon SDE-1",
     "sprintStart": "2026-10-20",
     "gateDate": "2027-02-15",
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "schemaVersion": 1,
     "evidenceRule": "A status moves only on dated, unaided evidence: explaining it, applying it, handling edge cases, unseen problems and follow-ups without AI. Reading, watching or getting an AI explanation is not evidence. A timed solve done with AI is void.",
     "sources": "Seeded on 2026-10-20 from PROGRESS & READINESS (through 2026-08-18), MISTAKES & WEAKNESSES, AMAZON INTERVIEW STORIES, STUDY LOG (from 2026-10-15) and MASTER ROADMAP v2.2. Where they conflict, the STUDY LOG wins. From 2 Dec 2026 only work from Week 0 (20 Oct) counts; earlier work is in preWeek0Archive."
@@ -1618,6 +1618,39 @@
       "independence": "solution",
       "hint": "Solution seen (self-reported)",
       "note": "W2-5 linked lists NEW, done with the solution, so it does not count. Cold retests R-103 (11 Dec), R-104 (16 Dec), R-105 (30 Dec)."
+    },
+    {
+      "lc": 347,
+      "title": "Top K Frequent Elements",
+      "difficulty": "Medium",
+      "pattern": "Hashing + heap / bucket sort",
+      "date": "2026-12-10",
+      "dateNote": "reported 10 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "W2-4 arrays and hashing NEW, done with the solution, so it does not count. Cold retests R-106 (12 Dec), R-107 (17 Dec), R-108 (31 Dec)."
+    },
+    {
+      "lc": 56,
+      "title": "Merge Intervals",
+      "difficulty": "Medium",
+      "pattern": "Intervals (sort by start, merge)",
+      "date": "2026-12-10",
+      "dateNote": "reported 10 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "W2-6 intervals NEW, done with the solution, so it does not count. Cold retests R-109 (12 Dec), R-110 (17 Dec), R-111 (31 Dec)."
+    },
+    {
+      "lc": 55,
+      "title": "Jump Game",
+      "difficulty": "Medium",
+      "pattern": "Greedy (farthest reach)",
+      "date": "2026-12-10",
+      "dateNote": "reported 10 Dec",
+      "independence": "independent",
+      "hint": "None (self-reported)",
+      "note": "W2-6 greedy NEW, unseen. Solved alone, no hints (self-reported); time not stated. Counts toward the goal. Mixed-set return R-112 (24 Dec)."
     }
   ],
   "weaknesses": [
@@ -2572,6 +2605,62 @@
       "due": "2026-12-30",
       "state": "pending",
       "note": "21-day retest after the solution-seen solve reported 9 Dec (W2-5 linked lists)."
+    },
+    {
+      "id": "R-106",
+      "weakness": null,
+      "task": "Re-solve LC 347 (Top K Frequent Elements) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-12",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 10 Dec (W2-4 arrays and hashing)."
+    },
+    {
+      "id": "R-107",
+      "weakness": null,
+      "task": "Re-solve LC 347 (Top K Frequent Elements) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-17",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 10 Dec (W2-4 arrays and hashing)."
+    },
+    {
+      "id": "R-108",
+      "weakness": null,
+      "task": "Re-solve LC 347 (Top K Frequent Elements) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-31",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 10 Dec (W2-4 arrays and hashing)."
+    },
+    {
+      "id": "R-109",
+      "weakness": null,
+      "task": "Re-solve LC 56 (Merge Intervals) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-12",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 10 Dec (W2-6 intervals)."
+    },
+    {
+      "id": "R-110",
+      "weakness": null,
+      "task": "Re-solve LC 56 (Merge Intervals) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-17",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 10 Dec (W2-6 intervals)."
+    },
+    {
+      "id": "R-111",
+      "weakness": null,
+      "task": "Re-solve LC 56 (Merge Intervals) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-31",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 10 Dec (W2-6 intervals)."
+    },
+    {
+      "id": "R-112",
+      "weakness": null,
+      "task": "Mixed-set return: re-solve LC 55 cold, pattern unnamed, no hints, 35-minute cap",
+      "due": "2026-12-24",
+      "state": "pending",
+      "note": "About 14 days after the independent unseen solve reported 10 Dec."
     }
   ],
   "nextActions": [
@@ -3141,7 +3230,7 @@
           "item": "Arrays and hashing: 6 unseen",
           "state": "pending",
           "doneDate": null,
-          "note": "30 Nov: LC 49 and LC 128 done with the solution; not counted. 0 of 6. 3 Dec: LC 73 solved alone (counts). 3 Dec: LC 189 solved alone (counts).",
+          "note": "30 Nov: LC 49 and LC 128 done with the solution; not counted. 0 of 6. 3 Dec: LC 73 solved alone (counts). 3 Dec: LC 189 solved alone (counts). 10 Dec: LC 347 done with the solution (not counted). 2 of 6.",
           "quota": "6 unseen mediums independent within 35 min",
           "refs": [
             {
@@ -3179,7 +3268,7 @@
           "item": "Intervals, sorting and greedy: 6 unseen",
           "state": "pending",
           "doneDate": null,
-          "note": "",
+          "note": "10 Dec: LC 56 done with the solution (not counted); LC 55 solved alone (counts). 1 of 6.",
           "quota": "6 unseen independent",
           "refs": [
             {
@@ -4986,7 +5075,7 @@
           "type": "NEW",
           "ref": "W2-4",
           "since": "2026-12-01",
-          "result": null
+          "result": "solution"
         },
         {
           "lc": 56,
@@ -4995,7 +5084,7 @@
           "type": "NEW",
           "ref": "W2-6",
           "since": "2026-12-05",
-          "result": null
+          "result": "solution"
         },
         {
           "lc": 55,
@@ -5004,7 +5093,7 @@
           "type": "NEW",
           "ref": "W2-6",
           "since": "2026-12-05",
-          "result": null
+          "result": "alone"
         },
         {
           "lc": 49,
