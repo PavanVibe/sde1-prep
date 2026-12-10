@@ -1385,7 +1385,7 @@
       "dateNote": "from sync",
       "independence": "solution",
       "hint": "Solution seen (26 Nov)",
-      "note": "Rotated-array reasoning needs a retest. 26 Nov (R-06, LeetCode): solved with the solution seen. Not independent. Cold retests R-55 (28 Nov), R-56 (3 Dec), R-57 (17 Dec). | 8 Dec (R-56 redo): done with a hint (self-reported). Not passed. Next: R-102 (10 Dec), R-57 (17 Dec)."
+      "note": "Rotated-array reasoning needs a retest. 26 Nov (R-06, LeetCode): solved with the solution seen. Not independent. Cold retests R-55 (28 Nov), R-56 (3 Dec), R-57 (17 Dec). | 8 Dec (R-56 redo): done with a hint (self-reported). Not passed. Next: R-102 (10 Dec), R-57 (17 Dec). | 10 Dec (R-102 redo): done with a hint again (self-reported). Not passed. Next: R-113 (12 Dec), R-57 (17 Dec)."
     },
     {
       "lc": 162,
@@ -2579,8 +2579,8 @@
       "weakness": "W-009",
       "task": "Re-solve LC 33 cold on LeetCode, no hints, 35-minute cap",
       "due": "2026-12-10",
-      "state": "pending",
-      "note": "48-hour redo after a hinted solve on 8 Dec (R-56 failed)."
+      "state": "failed",
+      "note": "48-hour redo after a hinted solve on 8 Dec (R-56 failed). 10 Dec: done with a hint again (self-reported), so not passed. New 48-hour redo R-113 on 12 Dec; R-57 (17 Dec) stays."
     },
     {
       "id": "R-103",
@@ -2661,6 +2661,14 @@
       "due": "2026-12-24",
       "state": "pending",
       "note": "About 14 days after the independent unseen solve reported 10 Dec."
+    },
+    {
+      "id": "R-113",
+      "weakness": "W-009",
+      "task": "Re-solve LC 33 cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-12",
+      "state": "pending",
+      "note": "48-hour redo after a second hinted solve on 10 Dec (R-102 failed)."
     }
   ],
   "nextActions": [

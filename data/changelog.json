@@ -11,6 +11,15 @@
     {
       "date": "2026-12-10",
       "kind": "evidence",
+      "summary": "REDO: LC 33 done with a hint again; new redo on 12 Dec",
+      "details": [
+        "10 Dec: LC 33 (R-102, 48-hour redo) done with a hint (self-reported), the second hinted attempt in a row (8 Dec, 10 Dec). Not passed. New 48-hour redo R-113 on 12 Dec; R-57 (17 Dec) stays. W-009 stays open."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "evidence",
       "summary": "NEW: LC 55 solved alone (counts); LC 347 and LC 56 done with the solution",
       "details": [
         "LC 55 Jump Game (W2-6 greedy) solved alone, no hints (self-reported); counts. Mixed-set return R-112 (24 Dec).",
