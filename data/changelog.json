@@ -10,6 +10,16 @@
   "entries": [
     {
       "date": "2026-12-11",
+      "kind": "plan",
+      "summary": "DSA topics shifted one week later at your request: trees and BST now Week 4 (14-20 Dec)",
+      "details": [
+        "Answer to the 6 Dec open question: DSA goals of Weeks 3-8 move one week later (recursion, trees, BST → Wk 4; heap, BFS/DFS → Wk 5; backtracking, graphs 2 → Wk 6; 1D DP, topo, union find → Wk 7; 2D DP, tries → Wk 8; shortest paths, bit manipulation, strings → Wk 9). Mixed sets and mock 1 → Wk 10; mock 2 and remediation join Wk 11. Week 12 and the 15 Feb gate are unchanged; one week of mixed-set time is given up.",
+        "Goal ids, targets and quotas unchanged. Non-DSA goals (paused) were not moved. Checkpoint dates were not moved. Checkpoint 2 (20 Dec) still lists heaps and graphs, which now come after it: open question for you."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-11",
       "kind": "evidence",
       "summary": "NEW: LC 1019 done with the solution; redos 13 Dec, 18 Dec, 1 Jan",
       "details": [

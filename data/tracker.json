@@ -3374,7 +3374,7 @@
       "end": "2026-12-13",
       "core": "Distributed systems I: queues, at-least-once delivery, idempotency, retries with backoff and jitter",
       "applied": "Job worker lifecycle: trigger, claim, process, finish or fail, retry",
-      "dsa": "Recursion, tree traversals, BST",
+      "dsa": "Buffer week (your decision, 6 Dec): no new topic; clear the waiting line and overdue redos",
       "lp": "S-004 (failure), real incident only",
       "goals": [
         {
@@ -3430,13 +3430,37 @@
           "paused": true
         },
         {
+          "id": "W3-6",
+          "lane": "lp",
+          "kind": "new",
+          "item": "S-004 (failure) full STAR + 5 follow-ups",
+          "state": "pending",
+          "doneDate": null,
+          "note": "",
+          "quota": "Real incident; survives follow-ups",
+          "paused": true
+        }
+      ],
+      "buffer": "Buffer week, 7 to 13 Dec (your request, 6 Dec). No new topics: clear the waiting line (owed Weeks 0-2 NEW problems) and the overdue redos. Week 3 goals are unchanged and no date has moved; whether Weeks 3 onward shift later is not decided yet."
+    },
+    {
+      "week": 4,
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "core": "Distributed systems II: caching, backpressure, observability, fault tolerance, load balancing",
+      "applied": "Job worker failure modes on paper",
+      "dsa": "Recursion, tree traversals, BST",
+      "lp": "S-005 (disagreement)",
+      "checkpoint": "Checkpoint 2, 20 Dec: unseen timed set with trees, heaps and graphs (pattern unnamed), plus a CS oral on databases, OS and distributed systems (CS oral paused until 1 Jan: DSA part only)",
+      "goals": [
+        {
           "id": "W3-3",
           "lane": "dsa",
           "kind": "new",
           "item": "Recursion and tree traversals: 6 unseen",
           "state": "pending",
           "doneDate": null,
-          "note": "",
+          "note": "11 Dec: moved from Week 3 to Week 4 (Week 3 became a buffer week; your decision).",
           "quota": "6 unseen independent",
           "refs": [
             {
@@ -3457,7 +3481,7 @@
           "item": "BST: 5 unseen",
           "state": "pending",
           "doneDate": null,
-          "note": "",
+          "note": "11 Dec: moved from Week 3 to Week 4 (Week 3 became a buffer week; your decision).",
           "quota": "5 unseen independent",
           "refs": [
             {
@@ -3474,7 +3498,7 @@
           "item": "Maintenance: sliding window, prefix sum, two pointers in one unnamed set",
           "state": "pending",
           "doneDate": null,
-          "note": "",
+          "note": "11 Dec: moved from Week 3 to Week 4 (Week 3 became a buffer week; your decision).",
           "quota": "Unnamed set of 3, 105 minutes",
           "refs": [
             {
@@ -3492,30 +3516,6 @@
           ],
           "target": "UNDERSTOOD"
         },
-        {
-          "id": "W3-6",
-          "lane": "lp",
-          "kind": "new",
-          "item": "S-004 (failure) full STAR + 5 follow-ups",
-          "state": "pending",
-          "doneDate": null,
-          "note": "",
-          "quota": "Real incident; survives follow-ups",
-          "paused": true
-        }
-      ],
-      "buffer": "Buffer week, 7 to 13 Dec (your request, 6 Dec). No new topics: clear the waiting line (owed Weeks 0-2 NEW problems) and the overdue redos. Week 3 goals are unchanged and no date has moved; whether Weeks 3 onward shift later is not decided yet."
-    },
-    {
-      "week": 4,
-      "start": "2026-12-14",
-      "end": "2026-12-20",
-      "core": "Distributed systems II: caching, backpressure, observability, fault tolerance, load balancing",
-      "applied": "Job worker failure modes on paper",
-      "dsa": "Heap, graph BFS and DFS on grids and graphs",
-      "lp": "S-005 (disagreement)",
-      "checkpoint": "Checkpoint 2, 20 Dec: unseen timed set with trees, heaps and graphs (pattern unnamed), plus a CS oral on databases, OS and distributed systems (CS oral paused until 1 Jan: DSA part only)",
-      "goals": [
         {
           "id": "W4-1",
           "lane": "core",
@@ -3569,40 +3569,6 @@
           "paused": true
         },
         {
-          "id": "W4-3",
-          "lane": "dsa",
-          "kind": "new",
-          "item": "Heap and priority queue: 6 unseen",
-          "state": "pending",
-          "doneDate": null,
-          "note": "",
-          "quota": "6 unseen independent",
-          "refs": [
-            {
-              "track": "dsa",
-              "topic": "Heap and priority queue"
-            }
-          ],
-          "target": "UNDERSTOOD"
-        },
-        {
-          "id": "W4-4",
-          "lane": "dsa",
-          "kind": "new",
-          "item": "Graph BFS and DFS: 7 unseen",
-          "state": "pending",
-          "doneDate": null,
-          "note": "",
-          "quota": "7 unseen independent",
-          "refs": [
-            {
-              "track": "dsa",
-              "topic": "Graph BFS and DFS"
-            }
-          ],
-          "target": "UNDERSTOOD"
-        },
-        {
           "id": "W4-5",
           "lane": "lp",
           "kind": "new",
@@ -3631,9 +3597,43 @@
       "end": "2026-12-27",
       "core": "OOD foundations: classes, encapsulation, composition, SOLID, interfaces; LRU cache",
       "applied": "Model the job system's classes",
-      "dsa": "Backtracking; graphs round 2 (multi-source BFS, cycle detection)",
+      "dsa": "Heap, graph BFS and DFS on grids and graphs",
       "lp": "S-006 (customer impact)",
       "goals": [
+        {
+          "id": "W4-3",
+          "lane": "dsa",
+          "kind": "new",
+          "item": "Heap and priority queue: 6 unseen",
+          "state": "pending",
+          "doneDate": null,
+          "note": "11 Dec: moved from Week 4 to Week 5 (Week 3 became a buffer week; your decision).",
+          "quota": "6 unseen independent",
+          "refs": [
+            {
+              "track": "dsa",
+              "topic": "Heap and priority queue"
+            }
+          ],
+          "target": "UNDERSTOOD"
+        },
+        {
+          "id": "W4-4",
+          "lane": "dsa",
+          "kind": "new",
+          "item": "Graph BFS and DFS: 7 unseen",
+          "state": "pending",
+          "doneDate": null,
+          "note": "11 Dec: moved from Week 4 to Week 5 (Week 3 became a buffer week; your decision).",
+          "quota": "7 unseen independent",
+          "refs": [
+            {
+              "track": "dsa",
+              "topic": "Graph BFS and DFS"
+            }
+          ],
+          "target": "UNDERSTOOD"
+        },
         {
           "id": "W5-1",
           "lane": "core",
@@ -3669,13 +3669,35 @@
           "paused": true
         },
         {
+          "id": "W5-5",
+          "lane": "lp",
+          "kind": "new",
+          "item": "S-006 (customer impact) full STAR",
+          "state": "pending",
+          "doneDate": null,
+          "note": "",
+          "quota": "Real incident; survives follow-ups",
+          "paused": true
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "core": "OOD interview problems: parking lot plus one more, under requirement changes",
+      "applied": "",
+      "dsa": "Backtracking; graphs round 2 (multi-source BFS, cycle detection)",
+      "lp": "S-007; behavioral mock 1",
+      "goals": [
+        {
           "id": "W5-2",
           "lane": "dsa",
           "kind": "new",
           "item": "Backtracking: 8 unseen",
           "state": "pending",
           "doneDate": null,
-          "note": "",
+          "note": "11 Dec: moved from Week 5 to Week 6 (Week 3 became a buffer week; your decision).",
           "quota": "8 unseen independent",
           "refs": [
             {
@@ -3692,7 +3714,7 @@
           "item": "Graphs round 2: 4 unseen + unnamed set",
           "state": "pending",
           "doneDate": null,
-          "note": "",
+          "note": "11 Dec: moved from Week 5 to Week 6 (Week 3 became a buffer week; your decision).",
           "quota": "Unnamed timed set + 7-day retest",
           "refs": [
             {
@@ -3709,7 +3731,7 @@
           "item": "Maintenance: binary search, stack, linked lists unnamed set",
           "state": "pending",
           "doneDate": null,
-          "note": "",
+          "note": "11 Dec: moved from Week 5 to Week 6 (Week 3 became a buffer week; your decision).",
           "quota": "Unnamed set + 7-day retest",
           "refs": [
             {
@@ -3731,28 +3753,6 @@
           ],
           "target": "STRONG"
         },
-        {
-          "id": "W5-5",
-          "lane": "lp",
-          "kind": "new",
-          "item": "S-006 (customer impact) full STAR",
-          "state": "pending",
-          "doneDate": null,
-          "note": "",
-          "quota": "Real incident; survives follow-ups",
-          "paused": true
-        }
-      ]
-    },
-    {
-      "week": 6,
-      "start": "2026-12-28",
-      "end": "2027-01-03",
-      "core": "OOD interview problems: parking lot plus one more, under requirement changes",
-      "applied": "",
-      "dsa": "1D dynamic programming; topological sort; union find",
-      "lp": "S-007; behavioral mock 1",
-      "goals": [
         {
           "id": "W6-1",
           "lane": "core",
@@ -3782,44 +3782,6 @@
           ],
           "target": "UNDERSTOOD",
           "paused": true
-        },
-        {
-          "id": "W6-2",
-          "lane": "dsa",
-          "kind": "new",
-          "item": "1D DP: 8 unseen",
-          "state": "pending",
-          "doneDate": null,
-          "note": "",
-          "quota": "8 unseen independent",
-          "refs": [
-            {
-              "track": "dsa",
-              "topic": "Dynamic programming"
-            }
-          ],
-          "target": "UNDERSTOOD"
-        },
-        {
-          "id": "W6-3",
-          "lane": "dsa",
-          "kind": "new",
-          "item": "Topological sort and union find: 4 unseen each",
-          "state": "pending",
-          "doneDate": null,
-          "note": "",
-          "quota": "8 unseen independent",
-          "refs": [
-            {
-              "track": "dsa",
-              "topic": "Topological sort"
-            },
-            {
-              "track": "dsa",
-              "topic": "Union find (DSU)"
-            }
-          ],
-          "target": "UNDERSTOOD"
         },
         {
           "id": "W6-4",
@@ -3855,10 +3817,48 @@
       "end": "2027-01-10",
       "core": "System design I: requirements, API, data model, URL shortener. Databases II: normalization, NoSQL, sharding basics",
       "applied": "",
-      "dsa": "2D DP; tries",
+      "dsa": "1D dynamic programming; topological sort; union find",
       "lp": "Stories for the remaining most-asked LPs",
       "checkpoint": "Checkpoint 3, 10 Jan: unseen mixed set (DP, backtracking, graphs) + OOD mock",
       "goals": [
+        {
+          "id": "W6-2",
+          "lane": "dsa",
+          "kind": "new",
+          "item": "1D DP: 8 unseen",
+          "state": "pending",
+          "doneDate": null,
+          "note": "11 Dec: moved from Week 6 to Week 7 (Week 3 became a buffer week; your decision).",
+          "quota": "8 unseen independent",
+          "refs": [
+            {
+              "track": "dsa",
+              "topic": "Dynamic programming"
+            }
+          ],
+          "target": "UNDERSTOOD"
+        },
+        {
+          "id": "W6-3",
+          "lane": "dsa",
+          "kind": "new",
+          "item": "Topological sort and union find: 4 unseen each",
+          "state": "pending",
+          "doneDate": null,
+          "note": "11 Dec: moved from Week 6 to Week 7 (Week 3 became a buffer week; your decision).",
+          "quota": "8 unseen independent",
+          "refs": [
+            {
+              "track": "dsa",
+              "topic": "Topological sort"
+            },
+            {
+              "track": "dsa",
+              "topic": "Union find (DSU)"
+            }
+          ],
+          "target": "UNDERSTOOD"
+        },
         {
           "id": "W7-1",
           "lane": "core",
@@ -3914,40 +3914,6 @@
           "target": "UNDERSTOOD"
         },
         {
-          "id": "W7-3",
-          "lane": "dsa",
-          "kind": "new",
-          "item": "2D DP: 6 unseen",
-          "state": "pending",
-          "doneDate": null,
-          "note": "",
-          "quota": "6 unseen independent + unnamed set",
-          "refs": [
-            {
-              "track": "dsa",
-              "topic": "Dynamic programming"
-            }
-          ],
-          "target": "STRONG"
-        },
-        {
-          "id": "W7-4",
-          "lane": "dsa",
-          "kind": "new",
-          "item": "Tries: 4 unseen",
-          "state": "pending",
-          "doneDate": null,
-          "note": "",
-          "quota": "4 unseen independent",
-          "refs": [
-            {
-              "track": "dsa",
-              "topic": "Tries"
-            }
-          ],
-          "target": "UNDERSTOOD"
-        },
-        {
           "id": "W7-5",
           "lane": "lp",
           "kind": "new",
@@ -3998,9 +3964,43 @@
       "end": "2027-01-17",
       "core": "System design II: rate limiter, caching, load balancing, queues; a notification or job-scheduler design",
       "applied": "Real-time voice agent: architecture and streaming latency",
-      "dsa": "Shortest paths (Dijkstra), bit manipulation, strings",
+      "dsa": "2D DP; tries",
       "lp": "Behavioral mock 2",
       "goals": [
+        {
+          "id": "W7-3",
+          "lane": "dsa",
+          "kind": "new",
+          "item": "2D DP: 6 unseen",
+          "state": "pending",
+          "doneDate": null,
+          "note": "11 Dec: moved from Week 7 to Week 8 (Week 3 became a buffer week; your decision).",
+          "quota": "6 unseen independent + unnamed set",
+          "refs": [
+            {
+              "track": "dsa",
+              "topic": "Dynamic programming"
+            }
+          ],
+          "target": "STRONG"
+        },
+        {
+          "id": "W7-4",
+          "lane": "dsa",
+          "kind": "new",
+          "item": "Tries: 4 unseen",
+          "state": "pending",
+          "doneDate": null,
+          "note": "11 Dec: moved from Week 7 to Week 8 (Week 3 became a buffer week; your decision).",
+          "quota": "4 unseen independent",
+          "refs": [
+            {
+              "track": "dsa",
+              "topic": "Tries"
+            }
+          ],
+          "target": "UNDERSTOOD"
+        },
         {
           "id": "W8-1",
           "lane": "core",
@@ -4052,44 +4052,6 @@
           "target": "PRACTICING"
         },
         {
-          "id": "W8-3",
-          "lane": "dsa",
-          "kind": "new",
-          "item": "Shortest paths: 4 unseen",
-          "state": "pending",
-          "doneDate": null,
-          "note": "",
-          "quota": "4 unseen independent",
-          "refs": [
-            {
-              "track": "dsa",
-              "topic": "Shortest paths"
-            }
-          ],
-          "target": "UNDERSTOOD"
-        },
-        {
-          "id": "W8-4",
-          "lane": "dsa",
-          "kind": "new",
-          "item": "Bit manipulation and strings: 3 unseen each",
-          "state": "pending",
-          "doneDate": null,
-          "note": "",
-          "quota": "6 unseen independent",
-          "refs": [
-            {
-              "track": "dsa",
-              "topic": "Bit manipulation"
-            },
-            {
-              "track": "dsa",
-              "topic": "Strings"
-            }
-          ],
-          "target": "UNDERSTOOD"
-        },
-        {
           "id": "W8-5",
           "lane": "lp",
           "kind": "new",
@@ -4114,9 +4076,47 @@
       "end": "2027-01-24",
       "core": "CS completion: OS scheduling, IPC, system calls, context switching; networking latency and WebSockets",
       "applied": "",
-      "dsa": "Daily unnamed mixed timed sets across all patterns; DSA mock 1",
+      "dsa": "Shortest paths (Dijkstra), bit manipulation, strings",
       "lp": "Rehearse all stories",
       "goals": [
+        {
+          "id": "W8-3",
+          "lane": "dsa",
+          "kind": "new",
+          "item": "Shortest paths: 4 unseen",
+          "state": "pending",
+          "doneDate": null,
+          "note": "11 Dec: moved from Week 8 to Week 9 (Week 3 became a buffer week; your decision).",
+          "quota": "4 unseen independent",
+          "refs": [
+            {
+              "track": "dsa",
+              "topic": "Shortest paths"
+            }
+          ],
+          "target": "UNDERSTOOD"
+        },
+        {
+          "id": "W8-4",
+          "lane": "dsa",
+          "kind": "new",
+          "item": "Bit manipulation and strings: 3 unseen each",
+          "state": "pending",
+          "doneDate": null,
+          "note": "11 Dec: moved from Week 8 to Week 9 (Week 3 became a buffer week; your decision).",
+          "quota": "6 unseen independent",
+          "refs": [
+            {
+              "track": "dsa",
+              "topic": "Bit manipulation"
+            },
+            {
+              "track": "dsa",
+              "topic": "Strings"
+            }
+          ],
+          "target": "UNDERSTOOD"
+        },
         {
           "id": "W9-1",
           "lane": "core",
@@ -4166,7 +4166,19 @@
             }
           ],
           "target": "UNDERSTOOD"
-        },
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "start": "2027-01-25",
+      "end": "2027-01-31",
+      "core": "Mocks: CS oral, OOD, system design",
+      "applied": "Internship deep-dive mock",
+      "dsa": "Daily unnamed mixed timed sets across all patterns; DSA mock 1",
+      "lp": "Behavioral mock 3",
+      "checkpoint": "Checkpoint 4, 31 Jan: first full Amazon-style loop simulation",
+      "goals": [
         {
           "id": "W9-3",
           "lane": "dsa",
@@ -4174,7 +4186,7 @@
           "item": "All core patterns Strong: daily mixed timed sets",
           "state": "pending",
           "doneDate": null,
-          "note": "",
+          "note": "11 Dec: moved from Week 9 to Week 10 (Week 3 became a buffer week; your decision).",
           "quota": "Two problems in 70 minutes daily",
           "refs": [
             {
@@ -4255,7 +4267,7 @@
           "item": "DSA mock 1",
           "state": "pending",
           "doneDate": null,
-          "note": "",
+          "note": "11 Dec: moved from Week 9 to Week 10 (Week 3 became a buffer week; your decision).",
           "quota": "Mock passed",
           "refs": [
             {
@@ -4264,19 +4276,7 @@
             }
           ],
           "target": "UNDERSTOOD"
-        }
-      ]
-    },
-    {
-      "week": 10,
-      "start": "2027-01-25",
-      "end": "2027-01-31",
-      "core": "Mocks: CS oral, OOD, system design",
-      "applied": "Internship deep-dive mock",
-      "dsa": "Mixed sets; DSA mock 2; remediation",
-      "lp": "Behavioral mock 3",
-      "checkpoint": "Checkpoint 4, 31 Jan: first full Amazon-style loop simulation",
-      "goals": [
+        },
         {
           "id": "W10-1",
           "lane": "core",
@@ -4301,23 +4301,6 @@
             }
           ],
           "target": "UNDERSTOOD"
-        },
-        {
-          "id": "W10-2",
-          "lane": "dsa",
-          "kind": "new",
-          "item": "DSA mock 2 + remediation of the weakest pattern",
-          "state": "pending",
-          "doneDate": null,
-          "note": "",
-          "quota": "Mock passed",
-          "refs": [
-            {
-              "track": "mock",
-              "topic": "DSA mock"
-            }
-          ],
-          "target": "STRONG"
         },
         {
           "id": "W10-3",
@@ -4354,9 +4337,26 @@
       "end": "2027-02-07",
       "core": "Remediation of every goal below target",
       "applied": "Resume final truth pass",
-      "dsa": "Mixed sets; remaining quota gaps",
+      "dsa": "Mixed sets; DSA mock 2; remediation; remaining quota gaps (one week of mixed-set time given up for the shift)",
       "lp": "Stories at interview level",
       "goals": [
+        {
+          "id": "W10-2",
+          "lane": "dsa",
+          "kind": "new",
+          "item": "DSA mock 2 + remediation of the weakest pattern",
+          "state": "pending",
+          "doneDate": null,
+          "note": "11 Dec: moved from Week 10 to Week 11 (Week 3 became a buffer week; your decision).",
+          "quota": "Mock passed",
+          "refs": [
+            {
+              "track": "mock",
+              "topic": "DSA mock"
+            }
+          ],
+          "target": "STRONG"
+        },
         {
           "id": "W11-1",
           "lane": "dsa",
