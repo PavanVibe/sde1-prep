@@ -10,6 +10,15 @@
   "entries": [
     {
       "date": "2026-12-11",
+      "kind": "plan",
+      "summary": "LC 907 and LC 49 dropped for good at your request; LC 316 replaces LC 907 in the line",
+      "details": [
+        "LC 907 (W1-6 NEW) removed from today and not returned to the line; LC 316 Remove Duplicate Letters (monotonic stack, unseen) takes its place at the front of the line (since 28 Nov). LC 49 redos R-83, R-84, R-85 marked dropped; LC 49 never counted toward a goal. W1-6 and W2-4 quotas are unchanged."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-11",
       "kind": "evidence",
       "summary": "REDO: LC 881 and LC 162 solved alone; two independent cold passes each, both closed",
       "details": [
