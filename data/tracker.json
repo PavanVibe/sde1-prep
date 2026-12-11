@@ -1651,6 +1651,17 @@
       "independence": "independent",
       "hint": "None (self-reported)",
       "note": "W2-6 greedy NEW, unseen. Solved alone, no hints (self-reported); time not stated. Counts toward the goal. Mixed-set return R-112 (24 Dec)."
+    },
+    {
+      "lc": 1019,
+      "title": "Next Greater Node In Linked List",
+      "difficulty": "Medium",
+      "pattern": "Monotonic stack (linked list to array, next greater)",
+      "date": "2026-12-11",
+      "dateNote": "reported 11 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "W1-6 monotonic stack NEW, done with the solution, so it does not count. Cold retests R-116 (13 Dec), R-117 (18 Dec), R-118 (1 Jan)."
     }
   ],
   "weaknesses": [
@@ -2685,6 +2696,30 @@
       "due": "2026-12-13",
       "state": "pending",
       "note": "48-hour redo after the solution was seen on 11 Dec (R-62 failed)."
+    },
+    {
+      "id": "R-116",
+      "weakness": null,
+      "task": "Re-solve LC 1019 (Next Greater Node In Linked List) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-13",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 11 Dec (W1-6 monotonic stack)."
+    },
+    {
+      "id": "R-117",
+      "weakness": null,
+      "task": "Re-solve LC 1019 (Next Greater Node In Linked List) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-18",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 11 Dec (W1-6 monotonic stack)."
+    },
+    {
+      "id": "R-118",
+      "weakness": null,
+      "task": "Re-solve LC 1019 (Next Greater Node In Linked List) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-01",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 11 Dec (W1-6 monotonic stack)."
     }
   ],
   "nextActions": [
@@ -3119,7 +3154,7 @@
           "item": "Stack and monotonic stack: 3 unseen mediums",
           "state": "partial",
           "doneDate": null,
-          "note": "27 Nov: LC 503 solved with a hint; does not count. Still 0 of 3. 30 Nov: LC 402 done with the solution; does not count. Still 0 of 3. LC 901 and LC 853 still owed. 30 Nov: LC 901 and LC 853 done with the solution; do not count. Still 0 of 3; all assigned problems used, so 3 more unseen are needed.",
+          "note": "27 Nov: LC 503 solved with a hint; does not count. Still 0 of 3. 30 Nov: LC 402 done with the solution; does not count. Still 0 of 3. LC 901 and LC 853 still owed. 30 Nov: LC 901 and LC 853 done with the solution; do not count. Still 0 of 3; all assigned problems used, so 3 more unseen are needed. 11 Dec: LC 1019 done with the solution (not counted).",
           "quota": "3 unseen independent",
           "refs": [
             {
@@ -5090,7 +5125,7 @@
           "type": "NEW",
           "ref": "W1-6",
           "since": "2026-11-28",
-          "result": null
+          "result": "solution"
         },
         {
           "lc": 881,

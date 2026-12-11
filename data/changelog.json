@@ -10,6 +10,15 @@
   "entries": [
     {
       "date": "2026-12-11",
+      "kind": "evidence",
+      "summary": "NEW: LC 1019 done with the solution; redos 13 Dec, 18 Dec, 1 Jan",
+      "details": [
+        "LC 1019 (W1-6 monotonic stack) done with the solution (self-reported), so it does not count. Cold redos R-116 (13 Dec), R-117 (18 Dec), R-118 (1 Jan)."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-11",
       "kind": "plan",
       "summary": "LC 907 and LC 49 dropped for good at your request; LC 316 replaces LC 907 in the line",
       "details": [
