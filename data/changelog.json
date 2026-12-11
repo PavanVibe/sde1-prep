@@ -10,6 +10,16 @@
   "entries": [
     {
       "date": "2026-12-11",
+      "kind": "evidence",
+      "summary": "REDO: LC 503 solved alone; two independent cold passes, closed",
+      "details": [
+        "11 Dec: LC 503 (R-70) re-solved cold on LeetCode, no hints (self-reported); time not submitted. With the 29 Nov pass (R-69) the problem is closed. R-71 (18 Dec) is unchanged, as with LC 881 and LC 162.",
+        "LC 316 (NEW) is still open on today's list; you said you will do it later."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-11",
       "kind": "plan",
       "summary": "Today's list topped up to the weekday limit: LC 316 (NEW) and LC 503 redo added",
       "details": [

@@ -1476,7 +1476,7 @@
       "date": "2026-11-27",
       "independence": "hinted",
       "hint": "Hint taken (self-reported, 27 Nov; details not submitted)",
-      "note": "W1-6 new problem. Solved with a hint, so it is not independent and does not count toward W1-6. Time, code and Accepted result not submitted. Cold retests R-69 (29 Nov), R-70 (4 Dec), R-71 (18 Dec)."
+      "note": "W1-6 new problem. Solved with a hint, so it is not independent and does not count toward W1-6. Time, code and Accepted result not submitted. Cold retests R-69 (29 Nov), R-70 (4 Dec), R-71 (18 Dec). | 11 Dec (R-70 redo): solved alone, no hints (self-reported). Second independent cold pass; closed. R-71 (18 Dec) unchanged."
     },
     {
       "lc": 75,
@@ -2334,8 +2334,8 @@
       "weakness": null,
       "task": "Re-solve LC 503 (Next Greater Element II) cold on LeetCode, no hints, 35-minute cap; say how the circular wrap is handled and why the stack is monotonic decreasing",
       "due": "2026-12-04",
-      "state": "pending",
-      "note": "7-day retest after the hinted solve on 27 Nov (monotonic stack, W1-6)."
+      "state": "passed",
+      "note": "7-day retest after the hinted solve on 27 Nov (monotonic stack, W1-6). 11 Dec: re-solved cold on LeetCode, no hints (self-reported); time not submitted. Second independent cold pass, problem closed. R-71 (18 Dec) is unchanged."
     },
     {
       "id": "R-71",
@@ -5170,7 +5170,7 @@
           "type": "REDO",
           "ref": "R-70",
           "since": "2026-12-04",
-          "result": null
+          "result": "alone"
         }
       ]
     },
