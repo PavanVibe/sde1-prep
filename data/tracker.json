@@ -5153,18 +5153,28 @@
           "ref": "R-62",
           "since": "2026-12-03",
           "result": "solution"
+        },
+        {
+          "lc": 316,
+          "title": "Remove Duplicate Letters",
+          "topic": "Monotonic stack",
+          "type": "NEW",
+          "ref": "W1-6",
+          "since": "2026-11-28",
+          "result": null
+        },
+        {
+          "lc": 503,
+          "title": "Next Greater Element II",
+          "topic": "Monotonic stack",
+          "type": "REDO",
+          "ref": "R-70",
+          "since": "2026-12-04",
+          "result": null
         }
       ]
     },
     "newLine": [
-      {
-        "lc": 316,
-        "title": "Remove Duplicate Letters",
-        "topic": "Monotonic stack",
-        "type": "NEW",
-        "ref": "W1-6",
-        "since": "2026-11-28"
-      },
       {
         "lc": 456,
         "title": "132 Pattern",

@@ -11,6 +11,15 @@
     {
       "date": "2026-12-11",
       "kind": "plan",
+      "summary": "Today's list topped up to the weekday limit: LC 316 (NEW) and LC 503 redo added",
+      "details": [
+        "After LC 907, LC 49 and LC 853 were dropped, today had 1 NEW + 3 REDO, all done. Filled to 2 NEW + 4 REDO: LC 316 Remove Duplicate Letters from the front of the NEW line, and R-70 (LC 503), the oldest due redo."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "plan",
       "summary": "DSA topics shifted one week later at your request: trees and BST now Week 4 (14-20 Dec)",
       "details": [
         "Answer to the 6 Dec open question: DSA goals of Weeks 3-8 move one week later (recursion, trees, BST → Wk 4; heap, BFS/DFS → Wk 5; backtracking, graphs 2 → Wk 6; 1D DP, topo, union find → Wk 7; 2D DP, tries → Wk 8; shortest paths, bit manipulation, strings → Wk 9). Mixed sets and mock 1 → Wk 10; mock 2 and remediation join Wk 11. Week 12 and the 15 Feb gate are unchanged; one week of mixed-set time is given up.",
