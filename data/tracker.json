@@ -1456,7 +1456,7 @@
       "date": "2026-11-28",
       "independence": "independent",
       "hint": "None (self-reported, 28 Nov)",
-      "note": "W1-5 new problem. You said you solved it with the solution, so it is not independent and does not count toward W1-5. Time, code and Accepted result not submitted. Cold retests at 48 h, 7 d and 21 d (R-61, R-62, R-63). 28 Nov (R-61, LeetCode): self-reported solved cold with no solution and no hints; time and code not submitted. First independent cold pass; R-62 (3 Dec) and R-63 (17 Dec) stay."
+      "note": "W1-5 new problem. You said you solved it with the solution, so it is not independent and does not count toward W1-5. Time, code and Accepted result not submitted. Cold retests at 48 h, 7 d and 21 d (R-61, R-62, R-63). 28 Nov (R-61, LeetCode): self-reported solved cold with no solution and no hints; time and code not submitted. First independent cold pass; R-62 (3 Dec) and R-63 (17 Dec) stay. | 11 Dec (R-62 redo): done with the solution (self-reported). Not passed. Next: R-115 (13 Dec), R-63 (17 Dec)."
     },
     {
       "lc": 881,
@@ -2259,8 +2259,8 @@
       "weakness": null,
       "task": "Re-solve LC 15 (3Sum) cold on LeetCode, no hints, 35-minute cap; state how duplicates are skipped and the time complexity",
       "due": "2026-12-03",
-      "state": "pending",
-      "note": "7-day retest after the solution was used on 26 Nov (two pointers, W1-5)."
+      "state": "failed",
+      "note": "7-day retest after the solution was used on 26 Nov (two pointers, W1-5). 11 Dec: done with the solution (self-reported), so not passed. New 48-hour redo R-115 on 13 Dec; R-63 (17 Dec) stays."
     },
     {
       "id": "R-63",
@@ -2677,6 +2677,14 @@
       "due": "2026-12-13",
       "state": "pending",
       "note": "48-hour redo after the solution was seen again on 11 Dec (R-89 failed)."
+    },
+    {
+      "id": "R-115",
+      "weakness": null,
+      "task": "Re-solve LC 15 (3Sum) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-13",
+      "state": "pending",
+      "note": "48-hour redo after the solution was seen on 11 Dec (R-62 failed)."
     }
   ],
   "nextActions": [
@@ -5127,7 +5135,7 @@
           "type": "REDO",
           "ref": "R-62",
           "since": "2026-12-03",
-          "result": null
+          "result": "solution"
         }
       ]
     },

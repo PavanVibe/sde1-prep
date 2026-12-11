@@ -10,6 +10,15 @@
   "entries": [
     {
       "date": "2026-12-11",
+      "kind": "evidence",
+      "summary": "REDO: LC 15 3Sum done with the solution; new redo on 13 Dec",
+      "details": [
+        "11 Dec: LC 15 (R-62, 7-day redo) done with the solution (self-reported). Not passed; the 28 Nov cold pass (R-61) still stands as one independent pass. New 48-hour redo R-115 on 13 Dec; R-63 (17 Dec) stays."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-11",
       "kind": "plan",
       "summary": "LC 853 Car Fleet dropped at your request; LC 881 redo takes its place today",
       "details": [
