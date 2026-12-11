@@ -1566,7 +1566,7 @@
       "date": "2026-11-30",
       "independence": "solution",
       "hint": "Solution seen (self-reported, 30 Nov)",
-      "note": "W1-6 stack and monotonic stack new problem, done 30 Nov with the solution, so it is not independent and does not count. Time, code and Accepted result not submitted. Cold retests R-92 (2 Dec), R-93 (7 Dec), R-94 (21 Dec)."
+      "note": "W1-6 stack and monotonic stack new problem, done 30 Nov with the solution, so it is not independent and does not count. Time, code and Accepted result not submitted. Cold retests R-92 (2 Dec), R-93 (7 Dec), R-94 (21 Dec). | 11 Dec: redos R-92, R-93, R-94 dropped at your request."
     },
     {
       "lc": 1248,
@@ -2499,24 +2499,24 @@
       "weakness": null,
       "task": "Re-solve LC 853 (Car Fleet) cold on LeetCode, no hints, 35-minute cap",
       "due": "2026-12-02",
-      "state": "pending",
-      "note": "48-hour retest after the solution-seen solve on 30 Nov (W1-6 stack and monotonic stack)."
+      "state": "dropped",
+      "note": "48-hour retest after the solution-seen solve on 30 Nov (W1-6 stack and monotonic stack). 11 Dec: dropped at your request (you will not do Car Fleet)."
     },
     {
       "id": "R-93",
       "weakness": null,
       "task": "Re-solve LC 853 (Car Fleet) cold on LeetCode, no hints, 35-minute cap",
       "due": "2026-12-07",
-      "state": "pending",
-      "note": "7-day retest after the solution-seen solve on 30 Nov (W1-6 stack and monotonic stack)."
+      "state": "dropped",
+      "note": "7-day retest after the solution-seen solve on 30 Nov (W1-6 stack and monotonic stack). 11 Dec: dropped at your request (you will not do Car Fleet)."
     },
     {
       "id": "R-94",
       "weakness": null,
       "task": "Re-solve LC 853 (Car Fleet) cold on LeetCode, no hints, 35-minute cap",
       "due": "2026-12-21",
-      "state": "pending",
-      "note": "21-day retest after the solution-seen solve on 30 Nov (W1-6 stack and monotonic stack)."
+      "state": "dropped",
+      "note": "21-day retest after the solution-seen solve on 30 Nov (W1-6 stack and monotonic stack). 11 Dec: dropped at your request (you will not do Car Fleet)."
     },
     {
       "id": "R-95",
@@ -5103,12 +5103,12 @@
           "result": null
         },
         {
-          "lc": 853,
-          "title": "Car Fleet",
-          "topic": "Monotonic stack / sorting",
+          "lc": 881,
+          "title": "Boats to Save People",
+          "topic": "Two pointers / greedy",
           "type": "REDO",
-          "ref": "R-92",
-          "since": "2026-12-02",
+          "ref": "R-67",
+          "since": "2026-12-04",
           "result": null
         },
         {

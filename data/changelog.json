@@ -11,6 +11,15 @@
     {
       "date": "2026-12-11",
       "kind": "plan",
+      "summary": "LC 853 Car Fleet dropped at your request; LC 881 redo takes its place today",
+      "details": [
+        "Redos R-92, R-93 and R-94 (LC 853) marked dropped. Today's slot goes to the next due redo, R-67 (LC 881). LC 853 stays in dsaLog as a solution-seen problem; it never counted toward a goal."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "plan",
       "summary": "Friday 11 Dec checklist locked: 2 NEW (LC 1019, LC 907) plus 4 redos",
       "details": [
         "NEW from the front of the line: LC 1019, LC 907. Redos oldest due first: R-83 (LC 49), R-92 (LC 853), R-59 (LC 162), R-62 (LC 15). 21 NEW and 15 more due redos wait in line."
