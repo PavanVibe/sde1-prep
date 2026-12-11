@@ -10,6 +10,15 @@
   "entries": [
     {
       "date": "2026-12-11",
+      "kind": "plan",
+      "summary": "Friday 11 Dec checklist locked: 2 NEW (LC 1019, LC 907) plus 4 redos",
+      "details": [
+        "NEW from the front of the line: LC 1019, LC 907. Redos oldest due first: R-83 (LC 49), R-92 (LC 853), R-59 (LC 162), R-62 (LC 15). 21 NEW and 15 more due redos wait in line."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-11",
       "kind": "evidence",
       "summary": "REDO: LC 901 done with the solution again; new redo on 13 Dec",
       "details": [

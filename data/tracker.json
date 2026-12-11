@@ -5073,43 +5073,25 @@
     },
     "report": "After each problem, say: solved alone, needed a hint, or saw the solution.",
     "today": {
-      "date": "2026-12-08",
+      "date": "2026-12-11",
       "items": [
         {
-          "lc": 143,
-          "title": "Reorder List",
-          "topic": "Linked lists",
+          "lc": 1019,
+          "title": "Next Greater Node In Linked List",
+          "topic": "Monotonic stack",
           "type": "NEW",
-          "ref": "W2-5",
-          "since": "2026-12-03",
-          "result": "solution"
+          "ref": "W1-6",
+          "since": "2026-11-28",
+          "result": null
         },
         {
-          "lc": 347,
-          "title": "Top K Frequent Elements",
-          "topic": "Arrays and hashing",
+          "lc": 907,
+          "title": "Sum of Subarray Minimums",
+          "topic": "Monotonic stack",
           "type": "NEW",
-          "ref": "W2-4",
-          "since": "2026-12-01",
-          "result": "solution"
-        },
-        {
-          "lc": 56,
-          "title": "Merge Intervals",
-          "topic": "Intervals",
-          "type": "NEW",
-          "ref": "W2-6",
-          "since": "2026-12-05",
-          "result": "solution"
-        },
-        {
-          "lc": 55,
-          "title": "Jump Game",
-          "topic": "Greedy",
-          "type": "NEW",
-          "ref": "W2-6",
-          "since": "2026-12-05",
-          "result": "alone"
+          "ref": "W1-6",
+          "since": "2026-11-28",
+          "result": null
         },
         {
           "lc": 49,
@@ -5121,42 +5103,35 @@
           "result": null
         },
         {
-          "lc": 901,
-          "title": "Online Stock Span",
-          "topic": "Monotonic stack",
+          "lc": 853,
+          "title": "Car Fleet",
+          "topic": "Monotonic stack / sorting",
           "type": "REDO",
-          "ref": "R-89",
+          "ref": "R-92",
           "since": "2026-12-02",
-          "result": "solution"
+          "result": null
         },
         {
-          "lc": 33,
-          "title": "Search in Rotated Sorted Array",
+          "lc": 162,
+          "title": "Find Peak Element",
           "topic": "Binary search",
           "type": "REDO",
-          "ref": "R-56",
+          "ref": "R-59",
           "since": "2026-12-03",
-          "result": "hint"
+          "result": null
+        },
+        {
+          "lc": 15,
+          "title": "3Sum",
+          "topic": "Two pointers",
+          "type": "REDO",
+          "ref": "R-62",
+          "since": "2026-12-03",
+          "result": null
         }
       ]
     },
     "newLine": [
-      {
-        "lc": 1019,
-        "title": "Next Greater Node In Linked List",
-        "topic": "Monotonic stack",
-        "type": "NEW",
-        "ref": "W1-6",
-        "since": "2026-11-28"
-      },
-      {
-        "lc": 907,
-        "title": "Sum of Subarray Minimums",
-        "topic": "Monotonic stack",
-        "type": "NEW",
-        "ref": "W1-6",
-        "since": "2026-11-28"
-      },
       {
         "lc": 456,
         "title": "132 Pattern",
