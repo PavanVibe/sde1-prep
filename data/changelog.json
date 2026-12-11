@@ -10,6 +10,15 @@
   "entries": [
     {
       "date": "2026-12-11",
+      "kind": "plan",
+      "summary": "LC 316 swapped out of today for LC 456 at your request; LC 316 back at the front of the line",
+      "details": [
+        "You asked for a different problem. LC 316 Remove Duplicate Letters returns to the front of the NEW line (since 28 Nov, unchanged). LC 456 132 Pattern (W1-6, unseen) takes its slot today. Daily limit unchanged."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-11",
       "kind": "evidence",
       "summary": "REDO: LC 503 solved alone; two independent cold passes, closed",
       "details": [
