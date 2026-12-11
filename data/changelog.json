@@ -11,6 +11,16 @@
     {
       "date": "2026-12-11",
       "kind": "evidence",
+      "summary": "REDO: LC 881 and LC 162 solved alone; two independent cold passes each, both closed",
+      "details": [
+        "11 Dec: LC 881 (R-67) and LC 162 (R-59) re-solved cold on LeetCode, no hints (self-reported); time not submitted. With the earlier passes (R-66 on 29 Nov, R-58 on 28 Nov) both problems are closed. R-68 (18 Dec) and R-60 (17 Dec) are unchanged, as with LC 34 on 6 Dec.",
+        "W-009 is not resolved by LC 162 alone: LC 33 (two hinted redos) and LC 81 are still open."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "evidence",
       "summary": "REDO: LC 15 3Sum done with the solution; new redo on 13 Dec",
       "details": [
         "11 Dec: LC 15 (R-62, 7-day redo) done with the solution (self-reported). Not passed; the 28 Nov cold pass (R-61) still stands as one independent pass. New 48-hour redo R-115 on 13 Dec; R-63 (17 Dec) stays."
