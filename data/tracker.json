@@ -5,7 +5,7 @@
     "target": "Amazon SDE-1",
     "sprintStart": "2026-10-20",
     "gateDate": "2027-02-15",
-    "lastUpdated": "2026-12-11",
+    "lastUpdated": "2026-12-15",
     "schemaVersion": 1,
     "evidenceRule": "A status moves only on dated, unaided evidence: explaining it, applying it, handling edge cases, unseen problems and follow-ups without AI. Reading, watching or getting an AI explanation is not evidence. A timed solve done with AI is void.",
     "sources": "Seeded on 2026-10-20 from PROGRESS & READINESS (through 2026-08-18), MISTAKES & WEAKNESSES, AMAZON INTERVIEW STORIES, STUDY LOG (from 2026-10-15) and MASTER ROADMAP v2.2. Where they conflict, the STUDY LOG wins. From 2 Dec 2026 only work from Week 0 (20 Oct) counts; earlier work is in preWeek0Archive."
@@ -5116,65 +5116,73 @@
     },
     "report": "After each problem, say: solved alone, needed a hint, or saw the solution.",
     "today": {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "items": [
         {
-          "lc": 1019,
-          "title": "Next Greater Node In Linked List",
-          "topic": "Monotonic stack",
+          "lc": 236,
+          "title": "Lowest Common Ancestor of a Binary Tree",
+          "topic": "Trees",
           "type": "NEW",
-          "ref": "W1-6",
-          "since": "2026-11-28",
-          "result": "solution"
+          "ref": "W3-3",
+          "since": "2026-12-14",
+          "result": null
         },
         {
-          "lc": 881,
-          "title": "Boats to Save People",
-          "topic": "Two pointers / greedy",
-          "type": "REDO",
-          "ref": "R-67",
-          "since": "2026-12-04",
-          "result": "alone"
+          "lc": 200,
+          "title": "Number of Islands",
+          "topic": "Graph BFS and DFS",
+          "type": "NEW",
+          "ref": "W4-4",
+          "since": "2026-12-21",
+          "result": null
         },
         {
-          "lc": 162,
-          "title": "Find Peak Element",
-          "topic": "Binary search",
-          "type": "REDO",
-          "ref": "R-59",
-          "since": "2026-12-03",
-          "result": "alone"
-        },
-        {
-          "lc": 15,
-          "title": "3Sum",
+          "lc": 75,
+          "title": "Sort Colors",
           "topic": "Two pointers",
           "type": "REDO",
-          "ref": "R-62",
-          "since": "2026-12-03",
-          "result": "solution"
-        },
-        {
-          "lc": 503,
-          "title": "Next Greater Element II",
-          "topic": "Monotonic stack",
-          "type": "REDO",
-          "ref": "R-70",
+          "ref": "R-73",
           "since": "2026-12-04",
-          "result": "alone"
+          "result": null
         },
         {
-          "lc": 456,
-          "title": "132 Pattern",
-          "topic": "Monotonic stack",
-          "type": "NEW",
-          "ref": "W1-6",
-          "since": "2026-11-28",
+          "lc": 1248,
+          "title": "Count Number of Nice Subarrays",
+          "topic": "Prefix sums",
+          "type": "REDO",
+          "ref": "R-95",
+          "since": "2026-12-04",
+          "result": null
+        },
+        {
+          "lc": 16,
+          "title": "3Sum Closest",
+          "topic": "Two pointers",
+          "type": "REDO",
+          "ref": "R-76",
+          "since": "2026-12-05",
+          "result": null
+        },
+        {
+          "lc": 128,
+          "title": "Longest Consecutive Sequence",
+          "topic": "Hashing",
+          "type": "REDO",
+          "ref": "R-99",
+          "since": "2026-12-05",
           "result": null
         }
       ]
     },
     "newLine": [
+      {
+        "lc": 456,
+        "title": "132 Pattern",
+        "topic": "Monotonic stack",
+        "type": "NEW",
+        "ref": "W1-6",
+        "since": "2026-11-28"
+      },
       {
         "lc": 316,
         "title": "Remove Duplicate Letters",
@@ -5342,6 +5350,134 @@
         "type": "NEW",
         "ref": "W2-6",
         "since": "2026-12-05"
+      },
+      {
+        "lc": 102,
+        "title": "Binary Tree Level Order Traversal",
+        "topic": "Trees",
+        "type": "NEW",
+        "ref": "W3-3",
+        "since": "2026-12-14"
+      },
+      {
+        "lc": 199,
+        "title": "Binary Tree Right Side View",
+        "topic": "Trees",
+        "type": "NEW",
+        "ref": "W3-3",
+        "since": "2026-12-14"
+      },
+      {
+        "lc": 103,
+        "title": "Binary Tree Zigzag Level Order Traversal",
+        "topic": "Trees",
+        "type": "NEW",
+        "ref": "W3-3",
+        "since": "2026-12-15"
+      },
+      {
+        "lc": 105,
+        "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+        "topic": "Trees",
+        "type": "NEW",
+        "ref": "W3-3",
+        "since": "2026-12-15"
+      },
+      {
+        "lc": 114,
+        "title": "Flatten Binary Tree to Linked List",
+        "topic": "Trees",
+        "type": "NEW",
+        "ref": "W3-3",
+        "since": "2026-12-16"
+      },
+      {
+        "lc": 98,
+        "title": "Validate Binary Search Tree",
+        "topic": "BST",
+        "type": "NEW",
+        "ref": "W3-4",
+        "since": "2026-12-16"
+      },
+      {
+        "lc": 230,
+        "title": "Kth Smallest Element in a BST",
+        "topic": "BST",
+        "type": "NEW",
+        "ref": "W3-4",
+        "since": "2026-12-17"
+      },
+      {
+        "lc": 450,
+        "title": "Delete Node in a BST",
+        "topic": "BST",
+        "type": "NEW",
+        "ref": "W3-4",
+        "since": "2026-12-17"
+      },
+      {
+        "lc": 173,
+        "title": "Binary Search Tree Iterator",
+        "topic": "BST",
+        "type": "NEW",
+        "ref": "W3-4",
+        "since": "2026-12-18"
+      },
+      {
+        "lc": 235,
+        "title": "Lowest Common Ancestor of a Binary Search Tree",
+        "topic": "BST",
+        "type": "NEW",
+        "ref": "W3-4",
+        "since": "2026-12-18"
+      },
+      {
+        "lc": 994,
+        "title": "Rotting Oranges",
+        "topic": "Graph BFS and DFS",
+        "type": "NEW",
+        "ref": "W4-4",
+        "since": "2026-12-21"
+      },
+      {
+        "lc": 133,
+        "title": "Clone Graph",
+        "topic": "Graph BFS and DFS",
+        "type": "NEW",
+        "ref": "W4-4",
+        "since": "2026-12-21"
+      },
+      {
+        "lc": 695,
+        "title": "Max Area of Island",
+        "topic": "Graph BFS and DFS",
+        "type": "NEW",
+        "ref": "W4-4",
+        "since": "2026-12-22"
+      },
+      {
+        "lc": 130,
+        "title": "Surrounded Regions",
+        "topic": "Graph BFS and DFS",
+        "type": "NEW",
+        "ref": "W4-4",
+        "since": "2026-12-22"
+      },
+      {
+        "lc": 417,
+        "title": "Pacific Atlantic Water Flow",
+        "topic": "Graph BFS and DFS",
+        "type": "NEW",
+        "ref": "W4-4",
+        "since": "2026-12-23"
+      },
+      {
+        "lc": 1091,
+        "title": "Shortest Path in Binary Matrix",
+        "topic": "Graph BFS and DFS",
+        "type": "NEW",
+        "ref": "W4-4",
+        "since": "2026-12-23"
       }
     ],
     "redoLineRule": "REDO line = pending, not paused retests due on or before today, oldest due date first (ties by retest number). The site works it out from retests.",

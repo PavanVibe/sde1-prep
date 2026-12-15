@@ -9,6 +9,17 @@
   },
   "entries": [
     {
+      "date": "2026-12-15",
+      "kind": "plan",
+      "summary": "Today's checklist set to trees and graphs at your request (Microsoft-style mediums); Week 4 tree/BST and Week 5 graph problems added to the line",
+      "details": [
+        "You asked for Microsoft-level tree and graph problems today. NEW today: LC 236 (trees, W3-3) and LC 200 (graphs, W4-4, pulled ahead of its 21 Dec start at your request). Weekday limit unchanged: 2 NEW + 4 REDO (the 4 oldest due redos).",
+        "LC 456 (unfinished on 11 Dec) went back into the line by its since date (28 Nov).",
+        "Added to the NEW line: W3-3 trees LC 102, 199, 103, 105, 114; W3-4 BST LC 98, 230, 450, 173, 235; W4-4 graphs LC 994, 133, 695, 130, 417, 1091. Other unseen tree/heap/graph problems are kept back for Checkpoint 2 (20 Dec). No due date moved."
+      ],
+      "changes": []
+    },
+    {
       "date": "2026-12-11",
       "kind": "plan",
       "summary": "LC 316 swapped out of today for LC 456 at your request; LC 316 back at the front of the line",
