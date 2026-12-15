@@ -10,6 +10,17 @@
   "entries": [
     {
       "date": "2026-12-15",
+      "kind": "evidence",
+      "summary": "REDO: LC 75 and LC 16 solved alone (both closed); LC 1248 done with the solution",
+      "details": [
+        "LC 75 (R-73) and LC 16 (R-76): re-solved cold on LeetCode, no solution or hints (self-reported); time not submitted. Each is a second independent cold pass, so both problems are closed. R-74 (18 Dec) and R-77 (19 Dec) unchanged, as with LC 881.",
+        "LC 1248 (R-95): done with the solution (self-reported), so not passed. New 48-hour redo R-119 on 17 Dec; R-96 and R-97 stay.",
+        "No status moves (redos of seen problems). Still open today: LC 236 and LC 200 (NEW), LC 128 (REDO)."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-15",
       "kind": "plan",
       "summary": "Today's checklist set to trees and graphs at your request (Microsoft-style mediums); Week 4 tree/BST and Week 5 graph problems added to the line",
       "details": [

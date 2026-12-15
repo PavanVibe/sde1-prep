@@ -85,8 +85,8 @@
         {
           "name": "Two pointers",
           "status": "PRACTICING",
-          "evidence": "Independent: LC 167, LC 1679 (28 Nov, unseen, self-reported, time not submitted). Cold re-solves: LC 11 (29 Oct, 26 Nov), LC 15 (28 Nov, R-61, 2 days after the solution was seen). Hint: LC 16 (28 Nov). Solution used: LC 15 (26 Nov), LC 881, LC 75 (27 Nov). PRACTICING threshold met: two independent solves plus a cold re-solve after at least 2 days.",
-          "lastTested": "2026-11-28",
+          "evidence": "Independent: LC 167, LC 1679 (28 Nov, unseen, self-reported, time not submitted). Cold re-solves: LC 11 (29 Oct, 26 Nov), LC 15 (28 Nov, R-61, 2 days after the solution was seen). Hint: LC 16 (28 Nov). Solution used: LC 15 (26 Nov), LC 881, LC 75 (27 Nov). PRACTICING threshold met: two independent solves plus a cold re-solve after at least 2 days. 15 Dec: LC 75 and LC 16 re-solved cold alone (second independent passes; seen problems, so no status move).",
+          "lastTested": "2026-12-15",
           "next": "UNDERSTOOD: one more unseen medium solved alone within 35 min, one of the three with the pattern unnamed",
           "gateTarget": "INTERVIEW READY"
         },
@@ -101,8 +101,8 @@
         {
           "name": "Prefix sums",
           "status": "PRACTICING",
-          "evidence": "Independent solves: LC 560 (28 Oct), LC 930 unseen (2 Dec). Cold re-solves after at least 2 days passed: LC 974 and LC 525 (27 Nov, after failed attempts on 31 Oct). LC 1248 done with the solution (2 Dec). PRACTICING threshold met 2 Dec. 3 Dec: LC 525 and LC 974 second cold passes, alone (both closed).",
-          "lastTested": "2026-12-03",
+          "evidence": "Independent solves: LC 560 (28 Oct), LC 930 unseen (2 Dec). Cold re-solves after at least 2 days passed: LC 974 and LC 525 (27 Nov, after failed attempts on 31 Oct). LC 1248 done with the solution (2 Dec). PRACTICING threshold met 2 Dec. 3 Dec: LC 525 and LC 974 second cold passes, alone (both closed). 15 Dec: LC 1248 redo done with the solution (not passed).",
+          "lastTested": "2026-12-15",
           "next": "Three unseen mediums solved alone within 35 min, one with the pattern unnamed (UNDERSTOOD).",
           "gateTarget": "INTERVIEW READY"
         },
@@ -1486,7 +1486,7 @@
       "date": "2026-11-27",
       "independence": "solution",
       "hint": "Solution seen (self-reported, 27 Nov)",
-      "note": "W1-5 new problem. Done with the solution, so it is not independent and does not count toward W1-5. Time, code and Accepted result not submitted. Cold retests R-72 (29 Nov), R-73 (4 Dec), R-74 (18 Dec)."
+      "note": "W1-5 new problem. Done with the solution, so it is not independent and does not count toward W1-5. Time, code and Accepted result not submitted. Cold retests R-72 (29 Nov), R-73 (4 Dec), R-74 (18 Dec). | 15 Dec (R-73 redo): solved alone, no hints (self-reported). Second independent cold pass; closed. R-74 (18 Dec) unchanged."
     },
     {
       "lc": 167,
@@ -1516,7 +1516,7 @@
       "date": "2026-11-28",
       "independence": "hinted",
       "hint": "Hint taken (self-reported, 28 Nov; details not submitted)",
-      "note": "W1-5 new problem. Solved with a hint, so it is not independent and does not count toward W1-5. Time, code and Accepted result not submitted. Cold retests R-75 (30 Nov), R-76 (5 Dec), R-77 (19 Dec)."
+      "note": "W1-5 new problem. Solved with a hint, so it is not independent and does not count toward W1-5. Time, code and Accepted result not submitted. Cold retests R-75 (30 Nov), R-76 (5 Dec), R-77 (19 Dec). | 15 Dec (R-76 redo): solved alone, no hints (self-reported). Second independent cold pass; closed. R-77 (19 Dec) unchanged."
     },
     {
       "lc": 402,
@@ -1576,7 +1576,7 @@
       "date": "2026-12-02",
       "independence": "solution",
       "hint": "Solution seen (self-reported)",
-      "note": "NEW (W0-6). 2 Dec (before 00:30): done with the solution (self-reported). Not independent, does not count toward the goal. Redos R-95 (4 Dec), R-96 (9 Dec), R-97 (23 Dec)."
+      "note": "NEW (W0-6). 2 Dec (before 00:30): done with the solution (self-reported). Not independent, does not count toward the goal. Redos R-95 (4 Dec), R-96 (9 Dec), R-97 (23 Dec). | 15 Dec (R-95 redo): done with the solution (self-reported). Not passed. Next: R-119 (17 Dec)."
     },
     {
       "lc": 930,
@@ -2358,8 +2358,8 @@
       "weakness": null,
       "task": "Re-solve LC 75 (Sort Colors) cold on LeetCode, no hints, 35-minute cap, one pass",
       "due": "2026-12-04",
-      "state": "pending",
-      "note": "7-day retest after the solution was used on 27 Nov (two pointers, W1-5)."
+      "state": "passed",
+      "note": "7-day retest after the solution was used on 27 Nov (two pointers, W1-5). 15 Dec: re-solved cold on LeetCode, no solution or hints (self-reported); time not submitted. Second independent cold pass (with R-72), problem closed. R-74 (18 Dec) unchanged."
     },
     {
       "id": "R-74",
@@ -2382,8 +2382,8 @@
       "weakness": null,
       "task": "Re-solve LC 16 (3Sum Closest) cold on LeetCode, no hints, 35-minute cap",
       "due": "2026-12-05",
-      "state": "pending",
-      "note": "7-day retest after the hinted solve on 28 Nov (two pointers, W1-5)."
+      "state": "passed",
+      "note": "7-day retest after the hinted solve on 28 Nov (two pointers, W1-5). 15 Dec: re-solved cold on LeetCode, no solution or hints (self-reported); time not submitted. Second independent cold pass (with R-75), problem closed. R-77 (19 Dec) unchanged."
     },
     {
       "id": "R-77",
@@ -2534,8 +2534,8 @@
       "weakness": null,
       "task": "Re-solve LC 1248 cold on LeetCode, no hints, 35-minute cap",
       "due": "2026-12-04",
-      "state": "pending",
-      "note": "48-hour retest after the solution was seen on 2 Dec (before 00:30)."
+      "state": "failed",
+      "note": "48-hour retest after the solution was seen on 2 Dec (before 00:30). 15 Dec: done with the solution (self-reported), so not passed. New 48-hour redo R-119 on 17 Dec; R-96 (9 Dec) and R-97 (23 Dec) stay."
     },
     {
       "id": "R-96",
@@ -2720,6 +2720,14 @@
       "due": "2027-01-01",
       "state": "pending",
       "note": "21-day retest after the solution-seen solve reported 11 Dec (W1-6 monotonic stack)."
+    },
+    {
+      "id": "R-119",
+      "weakness": null,
+      "task": "Re-solve LC 1248 cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-17",
+      "state": "pending",
+      "note": "48-hour redo after the solution was seen again on 15 Dec (R-95 failed)."
     }
   ],
   "nextActions": [
@@ -5143,7 +5151,7 @@
           "type": "REDO",
           "ref": "R-73",
           "since": "2026-12-04",
-          "result": null
+          "result": "alone"
         },
         {
           "lc": 1248,
@@ -5152,7 +5160,7 @@
           "type": "REDO",
           "ref": "R-95",
           "since": "2026-12-04",
-          "result": null
+          "result": "solution"
         },
         {
           "lc": 16,
@@ -5161,7 +5169,7 @@
           "type": "REDO",
           "ref": "R-76",
           "since": "2026-12-05",
-          "result": null
+          "result": "alone"
         },
         {
           "lc": 128,
