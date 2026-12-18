@@ -10,6 +10,17 @@
   "entries": [
     {
       "date": "2026-12-18",
+      "kind": "plan",
+      "summary": "Waiting line reordered at your request: untouched topics first (recursion and trees, BST, graphs, heap, DP)",
+      "details": [
+        "Your decision (18 Dec): start the untouched topics now. New NEW order: recursion (LC 50, 779, 394, added to W3-3), trees (102, 199, 236, 103, 105, 114), BST (98, 230, 450, 173, 235), graphs (200, 994, 133, 695, 130, 417, 1091), heap (LC 215, 973, 621, added to W4-3), 1D DP (LC 198, 213, 322, 300, 139, 91, added to W6-2).",
+        "The 24 older owed NEW problems (monotonic stack, mixed set, two pointers, binary search, arrays, linked lists, intervals, greedy) moved behind them. Nothing deleted, no since or due date changed. Redos keep running at 4 a day.",
+        "Today's NEW swapped: LC 456 and LC 316 back into the line; LC 50 and LC 779 in. Site: unfinished NEW items now go on top of the line without re-sorting it, so the new order holds."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-18",
       "kind": "evidence",
       "summary": "REDO: LC 402 solved alone (closed); LC 128 solved with a hint",
       "details": [
