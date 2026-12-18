@@ -1526,7 +1526,7 @@
       "date": "2026-11-30",
       "independence": "solution",
       "hint": "Solution seen (self-reported, 30 Nov)",
-      "note": "W1-6 leftover new problem (assigned 28 Nov, done 30 Nov). Done with the solution, so it is not independent and does not count toward W1-6. Time, code and Accepted result not submitted. Cold retests R-80 (2 Dec), R-81 (7 Dec), R-82 (21 Dec). | 3 Dec (R-80, cold redo): solved alone, no hints (self-reported). First independent cold pass; R-81 (7 Dec) and R-82 (21 Dec) stay."
+      "note": "W1-6 leftover new problem (assigned 28 Nov, done 30 Nov). Done with the solution, so it is not independent and does not count toward W1-6. Time, code and Accepted result not submitted. Cold retests R-80 (2 Dec), R-81 (7 Dec), R-82 (21 Dec). | 3 Dec (R-80, cold redo): solved alone, no hints (self-reported). First independent cold pass; R-81 (7 Dec) and R-82 (21 Dec) stay. | 18 Dec (R-81, cold redo): solved alone, no hints (self-reported). Second independent cold pass, problem closed."
     },
     {
       "lc": 49,
@@ -1546,7 +1546,7 @@
       "date": "2026-11-30",
       "independence": "solution",
       "hint": "Solution seen (self-reported, 30 Nov)",
-      "note": "W0-6 / W2-4 arrays and hashing new problem, done 30 Nov with the solution, so it is not independent and does not count. Time, code and Accepted result not submitted. Cold retests R-86 (2 Dec), R-87 (7 Dec), R-88 (21 Dec). | 3 Dec (R-86 redo): done with the solution again (self-reported). Not passed. Next: R-99 (5 Dec), R-87 (7 Dec), R-88 (21 Dec)."
+      "note": "W0-6 / W2-4 arrays and hashing new problem, done 30 Nov with the solution, so it is not independent and does not count. Time, code and Accepted result not submitted. Cold retests R-86 (2 Dec), R-87 (7 Dec), R-88 (21 Dec). | 3 Dec (R-86 redo): done with the solution again (self-reported). Not passed. Next: R-99 (5 Dec), R-87 (7 Dec), R-88 (21 Dec). | 18 Dec (R-99/R-87 redo): solved with a hint (self-reported). Not passed. Next: R-120 (20 Dec), R-88 (21 Dec)."
     },
     {
       "lc": 901,
@@ -2422,8 +2422,8 @@
       "weakness": null,
       "task": "Re-solve LC 402 (Remove K Digits) cold on LeetCode, no hints, 35-minute cap",
       "due": "2026-12-07",
-      "state": "pending",
-      "note": "7-day retest after the solution-seen solve on 30 Nov (monotonic stack, W1-6)."
+      "state": "passed",
+      "note": "7-day retest after the solution-seen solve on 30 Nov (monotonic stack, W1-6). 18 Dec: re-solved cold on LeetCode, no hints (self-reported); time not submitted. Second independent cold pass (with R-80), problem closed. R-82 (21 Dec) unchanged."
     },
     {
       "id": "R-82",
@@ -2470,8 +2470,8 @@
       "weakness": null,
       "task": "Re-solve LC 128 (Longest Consecutive Sequence) cold on LeetCode, no hints, 35-minute cap",
       "due": "2026-12-07",
-      "state": "pending",
-      "note": "7-day retest after the solution-seen solve on 30 Nov (W0-6 / W2-4 arrays and hashing)."
+      "state": "failed",
+      "note": "7-day retest after the solution-seen solve on 30 Nov (W0-6 / W2-4 arrays and hashing). 18 Dec: solved with a hint (self-reported), so not passed. New 48-hour redo R-120 on 20 Dec; R-88 (21 Dec) stays."
     },
     {
       "id": "R-88",
@@ -2566,8 +2566,8 @@
       "weakness": null,
       "task": "Re-solve LC 128 (Longest Consecutive Sequence) cold on LeetCode, no hints, 35-minute cap",
       "due": "2026-12-05",
-      "state": "pending",
-      "note": "48-hour redo after the solution was seen again on 3 Dec (R-86 failed)."
+      "state": "failed",
+      "note": "48-hour redo after the solution was seen again on 3 Dec (R-86 failed). 18 Dec: solved with a hint (self-reported), so not passed. New 48-hour redo R-120 on 20 Dec; R-88 (21 Dec) stays."
     },
     {
       "id": "R-100",
@@ -2728,6 +2728,14 @@
       "due": "2026-12-17",
       "state": "pending",
       "note": "48-hour redo after the solution was seen again on 15 Dec (R-95 failed)."
+    },
+    {
+      "id": "R-120",
+      "weakness": null,
+      "task": "Re-solve LC 128 (Longest Consecutive Sequence) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2026-12-20",
+      "state": "pending",
+      "note": "48-hour redo after the hinted cold solve on 18 Dec (R-99 and R-87 failed)."
     }
   ],
   "nextActions": [
@@ -5151,7 +5159,7 @@
           "type": "REDO",
           "ref": "R-99",
           "since": "2026-12-05",
-          "result": null
+          "result": "hint"
         },
         {
           "lc": 402,
@@ -5160,7 +5168,7 @@
           "type": "REDO",
           "ref": "R-81",
           "since": "2026-12-07",
-          "result": null
+          "result": "alone"
         },
         {
           "lc": 901,
