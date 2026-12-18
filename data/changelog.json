@@ -10,6 +10,17 @@
   "entries": [
     {
       "date": "2026-12-18",
+      "kind": "evidence",
+      "summary": "REDO: LC 402 solved alone (closed); LC 128 solved with a hint",
+      "details": [
+        "LC 402 (R-81): re-solved cold on LeetCode, no hints (self-reported); time not submitted. Second independent cold pass (with R-80), so the problem is closed. R-82 (21 Dec) unchanged.",
+        "LC 128 (R-99, also covering R-87, same problem): solved with a hint (self-reported), so not passed. New 48-hour redo R-120 on 20 Dec; R-88 (21 Dec) stays.",
+        "No status moves (redos of seen problems). Still open today: LC 456 and LC 316 (NEW), LC 901 and LC 2024 (REDO)."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-18",
       "kind": "plan",
       "summary": "Today's checklist (Fri): LC 456, LC 316 NEW; redos LC 128, 402, 901, 2024",
       "details": [
