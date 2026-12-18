@@ -9,6 +9,16 @@
   },
   "entries": [
     {
+      "date": "2026-12-18",
+      "kind": "plan",
+      "summary": "Today's checklist (Fri): LC 456, LC 316 NEW; redos LC 128, 402, 901, 2024",
+      "details": [
+        "Unfinished from 15 Dec: LC 236 and LC 200 (NEW) went back into the line by their since dates; LC 128 redo (R-99) carried into today.",
+        "R-87 is the same problem as R-99 (LC 128); one cold solve today will be logged against both. Next due redo R-48 (LC 2024) took the fourth slot. No due date moved."
+      ],
+      "changes": []
+    },
+    {
       "date": "2026-12-15",
       "kind": "evidence",
       "summary": "REDO: LC 75 and LC 16 solved alone (both closed); LC 1248 done with the solution",

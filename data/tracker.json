@@ -5,7 +5,7 @@
     "target": "Amazon SDE-1",
     "sprintStart": "2026-10-20",
     "gateDate": "2027-02-15",
-    "lastUpdated": "2026-12-15",
+    "lastUpdated": "2026-12-18",
     "schemaVersion": 1,
     "evidenceRule": "A status moves only on dated, unaided evidence: explaining it, applying it, handling edge cases, unseen problems and follow-ups without AI. Reading, watching or getting an AI explanation is not evidence. A timed solve done with AI is void.",
     "sources": "Seeded on 2026-10-20 from PROGRESS & READINESS (through 2026-08-18), MISTAKES & WEAKNESSES, AMAZON INTERVIEW STORIES, STUDY LOG (from 2026-10-15) and MASTER ROADMAP v2.2. Where they conflict, the STUDY LOG wins. From 2 Dec 2026 only work from Week 0 (20 Oct) counts; earlier work is in preWeek0Archive."
@@ -5124,52 +5124,25 @@
     },
     "report": "After each problem, say: solved alone, needed a hint, or saw the solution.",
     "today": {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "items": [
         {
-          "lc": 236,
-          "title": "Lowest Common Ancestor of a Binary Tree",
-          "topic": "Trees",
+          "lc": 456,
+          "title": "132 Pattern",
+          "topic": "Monotonic stack",
           "type": "NEW",
-          "ref": "W3-3",
-          "since": "2026-12-14",
+          "ref": "W1-6",
+          "since": "2026-11-28",
           "result": null
         },
         {
-          "lc": 200,
-          "title": "Number of Islands",
-          "topic": "Graph BFS and DFS",
+          "lc": 316,
+          "title": "Remove Duplicate Letters",
+          "topic": "Monotonic stack",
           "type": "NEW",
-          "ref": "W4-4",
-          "since": "2026-12-21",
+          "ref": "W1-6",
+          "since": "2026-11-28",
           "result": null
-        },
-        {
-          "lc": 75,
-          "title": "Sort Colors",
-          "topic": "Two pointers",
-          "type": "REDO",
-          "ref": "R-73",
-          "since": "2026-12-04",
-          "result": "alone"
-        },
-        {
-          "lc": 1248,
-          "title": "Count Number of Nice Subarrays",
-          "topic": "Prefix sums",
-          "type": "REDO",
-          "ref": "R-95",
-          "since": "2026-12-04",
-          "result": "solution"
-        },
-        {
-          "lc": 16,
-          "title": "3Sum Closest",
-          "topic": "Two pointers",
-          "type": "REDO",
-          "ref": "R-76",
-          "since": "2026-12-05",
-          "result": "alone"
         },
         {
           "lc": 128,
@@ -5179,26 +5152,37 @@
           "ref": "R-99",
           "since": "2026-12-05",
           "result": null
+        },
+        {
+          "lc": 402,
+          "title": "Remove K Digits",
+          "topic": "Monotonic stack",
+          "type": "REDO",
+          "ref": "R-81",
+          "since": "2026-12-07",
+          "result": null
+        },
+        {
+          "lc": 901,
+          "title": "Online Stock Span",
+          "topic": "Monotonic stack",
+          "type": "REDO",
+          "ref": "R-90",
+          "since": "2026-12-07",
+          "result": null
+        },
+        {
+          "lc": 2024,
+          "title": "Maximize the Confusion of an Exam",
+          "topic": "Hidden (mixed set)",
+          "type": "REDO",
+          "ref": "R-48",
+          "since": "2026-12-09",
+          "result": null
         }
       ]
     },
     "newLine": [
-      {
-        "lc": 456,
-        "title": "132 Pattern",
-        "topic": "Monotonic stack",
-        "type": "NEW",
-        "ref": "W1-6",
-        "since": "2026-11-28"
-      },
-      {
-        "lc": 316,
-        "title": "Remove Duplicate Letters",
-        "topic": "Monotonic stack",
-        "type": "NEW",
-        "ref": "W1-6",
-        "since": "2026-11-28"
-      },
       {
         "lc": 1838,
         "title": "Frequency of the Most Frequent Element",
@@ -5376,6 +5360,14 @@
         "since": "2026-12-14"
       },
       {
+        "lc": 236,
+        "title": "Lowest Common Ancestor of a Binary Tree",
+        "topic": "Trees",
+        "type": "NEW",
+        "ref": "W3-3",
+        "since": "2026-12-14"
+      },
+      {
         "lc": 103,
         "title": "Binary Tree Zigzag Level Order Traversal",
         "topic": "Trees",
@@ -5450,6 +5442,14 @@
       {
         "lc": 133,
         "title": "Clone Graph",
+        "topic": "Graph BFS and DFS",
+        "type": "NEW",
+        "ref": "W4-4",
+        "since": "2026-12-21"
+      },
+      {
+        "lc": 200,
+        "title": "Number of Islands",
         "topic": "Graph BFS and DFS",
         "type": "NEW",
         "ref": "W4-4",
