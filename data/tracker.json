@@ -5113,7 +5113,7 @@
     "rules": [
       "One checklist a day, sized to fit your time: weekday 2 NEW + 4 REDO, Saturday 6 + 6, Sunday 4 + 4 (Sunday NEW is the mixed set or the checkpoint).",
       "Two labels only. NEW: never solved before; only these count toward your goals. REDO: an old problem coming back so it sticks.",
-      "Anything not finished goes back to the top of the waiting line. Nothing is deleted and no date moves. Since 18 Dec (your decision) the line runs untouched topics first: recursion and trees, BST, graphs, heap, DP; older owed problems come after.",
+      "Anything not finished goes back to the top of the waiting line. Nothing is deleted and no date moves. The oldest item always comes first.",
       "Redos are scheduled automatically. Solved alone: done, and it comes back once in a mixed set about 2 weeks later. Needed a hint or saw the solution: it comes back after 2, 7 and 21 days."
     ],
     "limits": {
@@ -5191,230 +5191,6 @@
       ]
     },
     "newLine": [
-      {
-        "lc": 394,
-        "title": "Decode String",
-        "topic": "Recursion",
-        "type": "NEW",
-        "ref": "W3-3",
-        "since": "2026-12-19"
-      },
-      {
-        "lc": 102,
-        "title": "Binary Tree Level Order Traversal",
-        "topic": "Trees",
-        "type": "NEW",
-        "ref": "W3-3",
-        "since": "2026-12-14"
-      },
-      {
-        "lc": 199,
-        "title": "Binary Tree Right Side View",
-        "topic": "Trees",
-        "type": "NEW",
-        "ref": "W3-3",
-        "since": "2026-12-14"
-      },
-      {
-        "lc": 236,
-        "title": "Lowest Common Ancestor of a Binary Tree",
-        "topic": "Trees",
-        "type": "NEW",
-        "ref": "W3-3",
-        "since": "2026-12-14"
-      },
-      {
-        "lc": 103,
-        "title": "Binary Tree Zigzag Level Order Traversal",
-        "topic": "Trees",
-        "type": "NEW",
-        "ref": "W3-3",
-        "since": "2026-12-15"
-      },
-      {
-        "lc": 105,
-        "title": "Construct Binary Tree from Preorder and Inorder Traversal",
-        "topic": "Trees",
-        "type": "NEW",
-        "ref": "W3-3",
-        "since": "2026-12-15"
-      },
-      {
-        "lc": 114,
-        "title": "Flatten Binary Tree to Linked List",
-        "topic": "Trees",
-        "type": "NEW",
-        "ref": "W3-3",
-        "since": "2026-12-16"
-      },
-      {
-        "lc": 98,
-        "title": "Validate Binary Search Tree",
-        "topic": "BST",
-        "type": "NEW",
-        "ref": "W3-4",
-        "since": "2026-12-16"
-      },
-      {
-        "lc": 230,
-        "title": "Kth Smallest Element in a BST",
-        "topic": "BST",
-        "type": "NEW",
-        "ref": "W3-4",
-        "since": "2026-12-17"
-      },
-      {
-        "lc": 450,
-        "title": "Delete Node in a BST",
-        "topic": "BST",
-        "type": "NEW",
-        "ref": "W3-4",
-        "since": "2026-12-17"
-      },
-      {
-        "lc": 173,
-        "title": "Binary Search Tree Iterator",
-        "topic": "BST",
-        "type": "NEW",
-        "ref": "W3-4",
-        "since": "2026-12-18"
-      },
-      {
-        "lc": 235,
-        "title": "Lowest Common Ancestor of a Binary Search Tree",
-        "topic": "BST",
-        "type": "NEW",
-        "ref": "W3-4",
-        "since": "2026-12-18"
-      },
-      {
-        "lc": 200,
-        "title": "Number of Islands",
-        "topic": "Graph BFS and DFS",
-        "type": "NEW",
-        "ref": "W4-4",
-        "since": "2026-12-21"
-      },
-      {
-        "lc": 994,
-        "title": "Rotting Oranges",
-        "topic": "Graph BFS and DFS",
-        "type": "NEW",
-        "ref": "W4-4",
-        "since": "2026-12-21"
-      },
-      {
-        "lc": 133,
-        "title": "Clone Graph",
-        "topic": "Graph BFS and DFS",
-        "type": "NEW",
-        "ref": "W4-4",
-        "since": "2026-12-21"
-      },
-      {
-        "lc": 695,
-        "title": "Max Area of Island",
-        "topic": "Graph BFS and DFS",
-        "type": "NEW",
-        "ref": "W4-4",
-        "since": "2026-12-22"
-      },
-      {
-        "lc": 130,
-        "title": "Surrounded Regions",
-        "topic": "Graph BFS and DFS",
-        "type": "NEW",
-        "ref": "W4-4",
-        "since": "2026-12-22"
-      },
-      {
-        "lc": 417,
-        "title": "Pacific Atlantic Water Flow",
-        "topic": "Graph BFS and DFS",
-        "type": "NEW",
-        "ref": "W4-4",
-        "since": "2026-12-23"
-      },
-      {
-        "lc": 1091,
-        "title": "Shortest Path in Binary Matrix",
-        "topic": "Graph BFS and DFS",
-        "type": "NEW",
-        "ref": "W4-4",
-        "since": "2026-12-23"
-      },
-      {
-        "lc": 215,
-        "title": "Kth Largest Element in an Array",
-        "topic": "Heap and priority queue",
-        "type": "NEW",
-        "ref": "W4-3",
-        "since": "2026-12-24"
-      },
-      {
-        "lc": 973,
-        "title": "K Closest Points to Origin",
-        "topic": "Heap and priority queue",
-        "type": "NEW",
-        "ref": "W4-3",
-        "since": "2026-12-24"
-      },
-      {
-        "lc": 621,
-        "title": "Task Scheduler",
-        "topic": "Heap and priority queue",
-        "type": "NEW",
-        "ref": "W4-3",
-        "since": "2026-12-25"
-      },
-      {
-        "lc": 198,
-        "title": "House Robber",
-        "topic": "Dynamic programming",
-        "type": "NEW",
-        "ref": "W6-2",
-        "since": "2026-12-28"
-      },
-      {
-        "lc": 213,
-        "title": "House Robber II",
-        "topic": "Dynamic programming",
-        "type": "NEW",
-        "ref": "W6-2",
-        "since": "2026-12-28"
-      },
-      {
-        "lc": 322,
-        "title": "Coin Change",
-        "topic": "Dynamic programming",
-        "type": "NEW",
-        "ref": "W6-2",
-        "since": "2026-12-29"
-      },
-      {
-        "lc": 300,
-        "title": "Longest Increasing Subsequence",
-        "topic": "Dynamic programming",
-        "type": "NEW",
-        "ref": "W6-2",
-        "since": "2026-12-29"
-      },
-      {
-        "lc": 139,
-        "title": "Word Break",
-        "topic": "Dynamic programming",
-        "type": "NEW",
-        "ref": "W6-2",
-        "since": "2026-12-30"
-      },
-      {
-        "lc": 91,
-        "title": "Decode Ways",
-        "topic": "Dynamic programming",
-        "type": "NEW",
-        "ref": "W6-2",
-        "since": "2026-12-30"
-      },
       {
         "lc": 456,
         "title": "132 Pattern",
@@ -5590,6 +5366,150 @@
         "type": "NEW",
         "ref": "W2-6",
         "since": "2026-12-05"
+      },
+      {
+        "lc": 102,
+        "title": "Binary Tree Level Order Traversal",
+        "topic": "Trees",
+        "type": "NEW",
+        "ref": "W3-3",
+        "since": "2026-12-14"
+      },
+      {
+        "lc": 199,
+        "title": "Binary Tree Right Side View",
+        "topic": "Trees",
+        "type": "NEW",
+        "ref": "W3-3",
+        "since": "2026-12-14"
+      },
+      {
+        "lc": 236,
+        "title": "Lowest Common Ancestor of a Binary Tree",
+        "topic": "Trees",
+        "type": "NEW",
+        "ref": "W3-3",
+        "since": "2026-12-14"
+      },
+      {
+        "lc": 103,
+        "title": "Binary Tree Zigzag Level Order Traversal",
+        "topic": "Trees",
+        "type": "NEW",
+        "ref": "W3-3",
+        "since": "2026-12-15"
+      },
+      {
+        "lc": 105,
+        "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+        "topic": "Trees",
+        "type": "NEW",
+        "ref": "W3-3",
+        "since": "2026-12-15"
+      },
+      {
+        "lc": 114,
+        "title": "Flatten Binary Tree to Linked List",
+        "topic": "Trees",
+        "type": "NEW",
+        "ref": "W3-3",
+        "since": "2026-12-16"
+      },
+      {
+        "lc": 98,
+        "title": "Validate Binary Search Tree",
+        "topic": "BST",
+        "type": "NEW",
+        "ref": "W3-4",
+        "since": "2026-12-16"
+      },
+      {
+        "lc": 230,
+        "title": "Kth Smallest Element in a BST",
+        "topic": "BST",
+        "type": "NEW",
+        "ref": "W3-4",
+        "since": "2026-12-17"
+      },
+      {
+        "lc": 450,
+        "title": "Delete Node in a BST",
+        "topic": "BST",
+        "type": "NEW",
+        "ref": "W3-4",
+        "since": "2026-12-17"
+      },
+      {
+        "lc": 173,
+        "title": "Binary Search Tree Iterator",
+        "topic": "BST",
+        "type": "NEW",
+        "ref": "W3-4",
+        "since": "2026-12-18"
+      },
+      {
+        "lc": 235,
+        "title": "Lowest Common Ancestor of a Binary Search Tree",
+        "topic": "BST",
+        "type": "NEW",
+        "ref": "W3-4",
+        "since": "2026-12-18"
+      },
+      {
+        "lc": 994,
+        "title": "Rotting Oranges",
+        "topic": "Graph BFS and DFS",
+        "type": "NEW",
+        "ref": "W4-4",
+        "since": "2026-12-21"
+      },
+      {
+        "lc": 133,
+        "title": "Clone Graph",
+        "topic": "Graph BFS and DFS",
+        "type": "NEW",
+        "ref": "W4-4",
+        "since": "2026-12-21"
+      },
+      {
+        "lc": 200,
+        "title": "Number of Islands",
+        "topic": "Graph BFS and DFS",
+        "type": "NEW",
+        "ref": "W4-4",
+        "since": "2026-12-21"
+      },
+      {
+        "lc": 695,
+        "title": "Max Area of Island",
+        "topic": "Graph BFS and DFS",
+        "type": "NEW",
+        "ref": "W4-4",
+        "since": "2026-12-22"
+      },
+      {
+        "lc": 130,
+        "title": "Surrounded Regions",
+        "topic": "Graph BFS and DFS",
+        "type": "NEW",
+        "ref": "W4-4",
+        "since": "2026-12-22"
+      },
+      {
+        "lc": 417,
+        "title": "Pacific Atlantic Water Flow",
+        "topic": "Graph BFS and DFS",
+        "type": "NEW",
+        "ref": "W4-4",
+        "since": "2026-12-23"
+      },
+      {
+        "lc": 1091,
+        "title": "Shortest Path in Binary Matrix",
+        "topic": "Graph BFS and DFS",
+        "type": "NEW",
+        "ref": "W4-4",
+        "since": "2026-12-23"
       }
     ],
     "redoLineRule": "REDO line = pending, not paused retests due on or before today, oldest due date first (ties by retest number). The site works it out from retests.",

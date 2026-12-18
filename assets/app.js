@@ -400,7 +400,7 @@
     if (!confirmed && D.today) {
       // rule 3: unfinished NEW items from an earlier day go back to the top of the line
       var back = D.today.items.filter(function (x) { return x.type === 'NEW' && !x.result; });
-      news = back.sort(function (a, b) { return a.since < b.since ? -1 : (a.since > b.since ? 1 : 0); }).concat(news);
+      news = back.concat(news).sort(function (a, b) { return a.since < b.since ? -1 : (a.since > b.since ? 1 : 0); });
     }
     if (confirmed) items = D.today.items;
     else items = news.splice(0, lim.new).concat(redos.splice(0, lim.redo));

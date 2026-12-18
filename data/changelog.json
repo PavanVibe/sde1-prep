@@ -11,6 +11,16 @@
     {
       "date": "2026-12-18",
       "kind": "plan",
+      "summary": "Line reorder undone at your request; only today's NEW swapped to recursion (LC 50, LC 779)",
+      "details": [
+        "You asked not to reorder anything, so the previous entry's reorder is undone: the waiting line, its rule text and the site code are back as they were (no heap or DP problems added).",
+        "Today only (as on 15 Dec): NEW set to recursion, LC 50 and LC 779 (W3-3), at your request. LC 456 and LC 316 went back into the line at their since dates (front). Redos unchanged. No date moved."
+      ],
+      "changes": []
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "plan",
       "summary": "Waiting line reordered at your request: untouched topics first (recursion and trees, BST, graphs, heap, DP)",
       "details": [
         "Your decision (18 Dec): start the untouched topics now. New NEW order: recursion (LC 50, 779, 394, added to W3-3), trees (102, 199, 236, 103, 105, 114), BST (98, 230, 450, 173, 235), graphs (200, 994, 133, 695, 130, 417, 1091), heap (LC 215, 973, 621, added to W4-3), 1D DP (LC 198, 213, 322, 300, 139, 91, added to W6-2).",
