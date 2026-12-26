@@ -9,6 +9,12 @@
   },
   "entries": [
     {
+      "date": "2026-12-26",
+      "kind": "setup",
+      "summary": "Added study notes: Binary Tree Traversals (Notes 02).",
+      "details": "Preorder, inorder and postorder reference notes added under DSA > Your study notes. Reference material only; no status, goal or retest changed."
+    },
+    {
       "date": "2026-12-18",
       "kind": "plan",
       "summary": "Line reorder undone at your request; only today's NEW swapped to recursion (LC 50, LC 779)",
