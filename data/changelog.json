@@ -9,6 +9,18 @@
   },
   "entries": [
     {
+      "date": "2026-12-31",
+      "kind": "evidence",
+      "summary": "15 tree and BST problems done with the solution seen (LC 104, 100, 226, 105, 106, 117, 114, 112, 236, 199, 637, 102, 530, 230, 98)",
+      "details": [
+        "Self-reported 31 Dec: all 15 solved on LeetCode after seeing the solution, so none counts toward a goal or a status. Trees, BST and recursion stay NOT STARTED.",
+        "Cold retests at 48 h, 7 d and 21 d for each: R-121 to R-165 (due 2 Jan, 7 Jan, 21 Jan).",
+        "Seven of them were NEW items in the line (LC 102, 199, 236, 105, 114 for W3-3; LC 98, 230 for W3-4). They were swapped for unseen problems at the same since dates: LC 129, 113, 437, 863, 662 (trees) and LC 701, 538 (BST). No date moved.",
+        "LC 222 (Count Complete Tree Nodes) not logged: its result is unclear."
+      ],
+      "changes": []
+    },
+    {
       "date": "2026-12-26",
       "kind": "setup",
       "summary": "Added study notes: Binary Tree Traversals (Notes 02).",

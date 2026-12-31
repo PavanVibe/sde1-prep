@@ -5,7 +5,7 @@
     "target": "Amazon SDE-1",
     "sprintStart": "2026-10-20",
     "gateDate": "2027-02-15",
-    "lastUpdated": "2026-12-26",
+    "lastUpdated": "2026-12-31",
     "schemaVersion": 1,
     "evidenceRule": "A status moves only on dated, unaided evidence: explaining it, applying it, handling edge cases, unseen problems and follow-ups without AI. Reading, watching or getting an AI explanation is not evidence. A timed solve done with AI is void.",
     "sources": "Seeded on 2026-10-20 from PROGRESS & READINESS (through 2026-08-18), MISTAKES & WEAKNESSES, AMAZON INTERVIEW STORIES, STUDY LOG (from 2026-10-15) and MASTER ROADMAP v2.2. Where they conflict, the STUDY LOG wins. From 2 Dec 2026 only work from Week 0 (20 Oct) counts; earlier work is in preWeek0Archive."
@@ -55,7 +55,7 @@
       "id": "dsa",
       "name": "DSA in C++",
       "startsWeek": 0,
-      "lastEvidence": "2026-12-03",
+      "lastEvidence": "2026-12-31",
       "note": "Only work from Week 0 (20 Oct) counts. Sliding window, two pointers and binary search are PRACTICING. Linked lists reset to NOT STARTED on 2 Dec (its evidence was from August).",
       "topics": [
         {
@@ -1670,6 +1670,171 @@
       "independence": "solution",
       "hint": "Solution seen (self-reported)",
       "note": "W1-6 monotonic stack NEW, done with the solution, so it does not count. Cold retests R-116 (13 Dec), R-117 (18 Dec), R-118 (1 Jan)."
+    },
+    {
+      "lc": 104,
+      "title": "Maximum Depth of Binary Tree",
+      "difficulty": "Easy",
+      "pattern": "Trees (DFS recursion)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "Not in the plan; done from your own list with the solution. Cold retests R-121 (2 Jan), R-122 (7 Jan), R-123 (21 Jan)."
+    },
+    {
+      "lc": 100,
+      "title": "Same Tree",
+      "difficulty": "Easy",
+      "pattern": "Trees (DFS on two trees)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "Not in the plan; done from your own list with the solution. Cold retests R-124 (2 Jan), R-125 (7 Jan), R-126 (21 Jan)."
+    },
+    {
+      "lc": 226,
+      "title": "Invert Binary Tree",
+      "difficulty": "Easy",
+      "pattern": "Trees (DFS recursion)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "Not in the plan; done from your own list with the solution. Cold retests R-127 (2 Jan), R-128 (7 Jan), R-129 (21 Jan)."
+    },
+    {
+      "lc": 105,
+      "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+      "difficulty": "Medium",
+      "pattern": "Trees (construction, inorder index map)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "W3-3 NEW, done with the solution, so it does not count; a replacement unseen problem was added to the line. Cold retests R-130 (2 Jan), R-131 (7 Jan), R-132 (21 Jan)."
+    },
+    {
+      "lc": 106,
+      "title": "Construct Binary Tree from Inorder and Postorder Traversal",
+      "difficulty": "Medium",
+      "pattern": "Trees (construction, inorder index map)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "Not in the plan; done from your own list with the solution. Cold retests R-133 (2 Jan), R-134 (7 Jan), R-135 (21 Jan)."
+    },
+    {
+      "lc": 117,
+      "title": "Populating Next Right Pointers in Each Node II",
+      "difficulty": "Medium",
+      "pattern": "Trees (level order / next pointers)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "Not in the plan; done from your own list with the solution. Cold retests R-136 (2 Jan), R-137 (7 Jan), R-138 (21 Jan)."
+    },
+    {
+      "lc": 114,
+      "title": "Flatten Binary Tree to Linked List",
+      "difficulty": "Medium",
+      "pattern": "Trees (DFS, rewire pointers)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "W3-3 NEW, done with the solution, so it does not count; a replacement unseen problem was added to the line. Cold retests R-139 (2 Jan), R-140 (7 Jan), R-141 (21 Jan)."
+    },
+    {
+      "lc": 112,
+      "title": "Path Sum",
+      "difficulty": "Easy",
+      "pattern": "Trees (root-to-leaf DFS)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "Not in the plan; done from your own list with the solution. Cold retests R-142 (2 Jan), R-143 (7 Jan), R-144 (21 Jan)."
+    },
+    {
+      "lc": 236,
+      "title": "Lowest Common Ancestor of a Binary Tree",
+      "difficulty": "Medium",
+      "pattern": "Trees (DFS, return found node)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "W3-3 NEW, done with the solution, so it does not count; a replacement unseen problem was added to the line. Cold retests R-145 (2 Jan), R-146 (7 Jan), R-147 (21 Jan)."
+    },
+    {
+      "lc": 199,
+      "title": "Binary Tree Right Side View",
+      "difficulty": "Medium",
+      "pattern": "Trees (BFS level order)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "W3-3 NEW, done with the solution, so it does not count; a replacement unseen problem was added to the line. Cold retests R-148 (2 Jan), R-149 (7 Jan), R-150 (21 Jan)."
+    },
+    {
+      "lc": 637,
+      "title": "Average of Levels in Binary Tree",
+      "difficulty": "Easy",
+      "pattern": "Trees (BFS level order)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "Not in the plan; done from your own list with the solution. Cold retests R-151 (2 Jan), R-152 (7 Jan), R-153 (21 Jan)."
+    },
+    {
+      "lc": 102,
+      "title": "Binary Tree Level Order Traversal",
+      "difficulty": "Medium",
+      "pattern": "Trees (BFS level order)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "W3-3 NEW, done with the solution, so it does not count; a replacement unseen problem was added to the line. Cold retests R-154 (2 Jan), R-155 (7 Jan), R-156 (21 Jan)."
+    },
+    {
+      "lc": 530,
+      "title": "Minimum Absolute Difference in BST",
+      "difficulty": "Easy",
+      "pattern": "BST (inorder, previous value)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "Not in the plan; done from your own list with the solution. Cold retests R-157 (2 Jan), R-158 (7 Jan), R-159 (21 Jan)."
+    },
+    {
+      "lc": 230,
+      "title": "Kth Smallest Element in a BST",
+      "difficulty": "Medium",
+      "pattern": "BST (inorder count)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "W3-4 NEW, done with the solution, so it does not count; a replacement unseen problem was added to the line. Cold retests R-160 (2 Jan), R-161 (7 Jan), R-162 (21 Jan)."
+    },
+    {
+      "lc": 98,
+      "title": "Validate Binary Search Tree",
+      "difficulty": "Medium",
+      "pattern": "BST (min/max bounds or inorder)",
+      "date": "2026-12-31",
+      "dateNote": "reported 31 Dec",
+      "independence": "solution",
+      "hint": "Solution seen (self-reported)",
+      "note": "W3-4 NEW, done with the solution, so it does not count; a replacement unseen problem was added to the line. Cold retests R-163 (2 Jan), R-164 (7 Jan), R-165 (21 Jan)."
     }
   ],
   "weaknesses": [
@@ -2744,6 +2909,366 @@
       "due": "2026-12-20",
       "state": "pending",
       "note": "48-hour redo after the hinted cold solve on 18 Dec (R-99 and R-87 failed)."
+    },
+    {
+      "id": "R-121",
+      "weakness": null,
+      "task": "Re-solve LC 104 (Maximum Depth of Binary Tree) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-122",
+      "weakness": null,
+      "task": "Re-solve LC 104 (Maximum Depth of Binary Tree) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-123",
+      "weakness": null,
+      "task": "Re-solve LC 104 (Maximum Depth of Binary Tree) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-124",
+      "weakness": null,
+      "task": "Re-solve LC 100 (Same Tree) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-125",
+      "weakness": null,
+      "task": "Re-solve LC 100 (Same Tree) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-126",
+      "weakness": null,
+      "task": "Re-solve LC 100 (Same Tree) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-127",
+      "weakness": null,
+      "task": "Re-solve LC 226 (Invert Binary Tree) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-128",
+      "weakness": null,
+      "task": "Re-solve LC 226 (Invert Binary Tree) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-129",
+      "weakness": null,
+      "task": "Re-solve LC 226 (Invert Binary Tree) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-130",
+      "weakness": null,
+      "task": "Re-solve LC 105 (Construct Binary Tree from Preorder and Inorder Traversal) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-131",
+      "weakness": null,
+      "task": "Re-solve LC 105 (Construct Binary Tree from Preorder and Inorder Traversal) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-132",
+      "weakness": null,
+      "task": "Re-solve LC 105 (Construct Binary Tree from Preorder and Inorder Traversal) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-133",
+      "weakness": null,
+      "task": "Re-solve LC 106 (Construct Binary Tree from Inorder and Postorder Traversal) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-134",
+      "weakness": null,
+      "task": "Re-solve LC 106 (Construct Binary Tree from Inorder and Postorder Traversal) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-135",
+      "weakness": null,
+      "task": "Re-solve LC 106 (Construct Binary Tree from Inorder and Postorder Traversal) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-136",
+      "weakness": null,
+      "task": "Re-solve LC 117 (Populating Next Right Pointers in Each Node II) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-137",
+      "weakness": null,
+      "task": "Re-solve LC 117 (Populating Next Right Pointers in Each Node II) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-138",
+      "weakness": null,
+      "task": "Re-solve LC 117 (Populating Next Right Pointers in Each Node II) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-139",
+      "weakness": null,
+      "task": "Re-solve LC 114 (Flatten Binary Tree to Linked List) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-140",
+      "weakness": null,
+      "task": "Re-solve LC 114 (Flatten Binary Tree to Linked List) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-141",
+      "weakness": null,
+      "task": "Re-solve LC 114 (Flatten Binary Tree to Linked List) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-142",
+      "weakness": null,
+      "task": "Re-solve LC 112 (Path Sum) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-143",
+      "weakness": null,
+      "task": "Re-solve LC 112 (Path Sum) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-144",
+      "weakness": null,
+      "task": "Re-solve LC 112 (Path Sum) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-145",
+      "weakness": null,
+      "task": "Re-solve LC 236 (Lowest Common Ancestor of a Binary Tree) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-146",
+      "weakness": null,
+      "task": "Re-solve LC 236 (Lowest Common Ancestor of a Binary Tree) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-147",
+      "weakness": null,
+      "task": "Re-solve LC 236 (Lowest Common Ancestor of a Binary Tree) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-148",
+      "weakness": null,
+      "task": "Re-solve LC 199 (Binary Tree Right Side View) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-149",
+      "weakness": null,
+      "task": "Re-solve LC 199 (Binary Tree Right Side View) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-150",
+      "weakness": null,
+      "task": "Re-solve LC 199 (Binary Tree Right Side View) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-151",
+      "weakness": null,
+      "task": "Re-solve LC 637 (Average of Levels in Binary Tree) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-152",
+      "weakness": null,
+      "task": "Re-solve LC 637 (Average of Levels in Binary Tree) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-153",
+      "weakness": null,
+      "task": "Re-solve LC 637 (Average of Levels in Binary Tree) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-154",
+      "weakness": null,
+      "task": "Re-solve LC 102 (Binary Tree Level Order Traversal) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-155",
+      "weakness": null,
+      "task": "Re-solve LC 102 (Binary Tree Level Order Traversal) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-156",
+      "weakness": null,
+      "task": "Re-solve LC 102 (Binary Tree Level Order Traversal) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (Trees)."
+    },
+    {
+      "id": "R-157",
+      "weakness": null,
+      "task": "Re-solve LC 530 (Minimum Absolute Difference in BST) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (BST)."
+    },
+    {
+      "id": "R-158",
+      "weakness": null,
+      "task": "Re-solve LC 530 (Minimum Absolute Difference in BST) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (BST)."
+    },
+    {
+      "id": "R-159",
+      "weakness": null,
+      "task": "Re-solve LC 530 (Minimum Absolute Difference in BST) cold on LeetCode, no hints, 20-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (BST)."
+    },
+    {
+      "id": "R-160",
+      "weakness": null,
+      "task": "Re-solve LC 230 (Kth Smallest Element in a BST) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (BST)."
+    },
+    {
+      "id": "R-161",
+      "weakness": null,
+      "task": "Re-solve LC 230 (Kth Smallest Element in a BST) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (BST)."
+    },
+    {
+      "id": "R-162",
+      "weakness": null,
+      "task": "Re-solve LC 230 (Kth Smallest Element in a BST) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (BST)."
+    },
+    {
+      "id": "R-163",
+      "weakness": null,
+      "task": "Re-solve LC 98 (Validate Binary Search Tree) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-02",
+      "state": "pending",
+      "note": "48-hour retest after the solution-seen solve reported 31 Dec (BST)."
+    },
+    {
+      "id": "R-164",
+      "weakness": null,
+      "task": "Re-solve LC 98 (Validate Binary Search Tree) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-07",
+      "state": "pending",
+      "note": "7-day retest after the solution-seen solve reported 31 Dec (BST)."
+    },
+    {
+      "id": "R-165",
+      "weakness": null,
+      "task": "Re-solve LC 98 (Validate Binary Search Tree) cold on LeetCode, no hints, 35-minute cap",
+      "due": "2027-01-21",
+      "state": "pending",
+      "note": "21-day retest after the solution-seen solve reported 31 Dec (BST)."
     }
   ],
   "nextActions": [
@@ -3484,7 +4009,7 @@
           "item": "Recursion and tree traversals: 6 unseen",
           "state": "pending",
           "doneDate": null,
-          "note": "11 Dec: moved from Week 3 to Week 4 (Week 3 became a buffer week; your decision).",
+          "note": "11 Dec: moved from Week 3 to Week 4 (Week 3 became a buffer week; your decision). 31 Dec: LC 102, 199, 236, 105, 114 done with the solution (do not count); swapped in the line for unseen LC 129, 113, 437, 863, 662.",
           "quota": "6 unseen independent",
           "refs": [
             {
@@ -3505,7 +4030,7 @@
           "item": "BST: 5 unseen",
           "state": "pending",
           "doneDate": null,
-          "note": "11 Dec: moved from Week 3 to Week 4 (Week 3 became a buffer week; your decision).",
+          "note": "11 Dec: moved from Week 3 to Week 4 (Week 3 became a buffer week; your decision). 31 Dec: LC 98, 230 done with the solution (do not count); swapped in the line for unseen LC 701, 538.",
           "quota": "5 unseen independent",
           "refs": [
             {
@@ -5376,24 +5901,24 @@
         "since": "2026-12-05"
       },
       {
-        "lc": 102,
-        "title": "Binary Tree Level Order Traversal",
+        "lc": 129,
+        "title": "Sum Root to Leaf Numbers",
         "topic": "Trees",
         "type": "NEW",
         "ref": "W3-3",
         "since": "2026-12-14"
       },
       {
-        "lc": 199,
-        "title": "Binary Tree Right Side View",
+        "lc": 113,
+        "title": "Path Sum II",
         "topic": "Trees",
         "type": "NEW",
         "ref": "W3-3",
         "since": "2026-12-14"
       },
       {
-        "lc": 236,
-        "title": "Lowest Common Ancestor of a Binary Tree",
+        "lc": 437,
+        "title": "Path Sum III",
         "topic": "Trees",
         "type": "NEW",
         "ref": "W3-3",
@@ -5408,32 +5933,32 @@
         "since": "2026-12-15"
       },
       {
-        "lc": 105,
-        "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+        "lc": 863,
+        "title": "All Nodes Distance K in Binary Tree",
         "topic": "Trees",
         "type": "NEW",
         "ref": "W3-3",
         "since": "2026-12-15"
       },
       {
-        "lc": 114,
-        "title": "Flatten Binary Tree to Linked List",
+        "lc": 662,
+        "title": "Maximum Width of Binary Tree",
         "topic": "Trees",
         "type": "NEW",
         "ref": "W3-3",
         "since": "2026-12-16"
       },
       {
-        "lc": 98,
-        "title": "Validate Binary Search Tree",
+        "lc": 701,
+        "title": "Insert into a Binary Search Tree",
         "topic": "BST",
         "type": "NEW",
         "ref": "W3-4",
         "since": "2026-12-16"
       },
       {
-        "lc": 230,
-        "title": "Kth Smallest Element in a BST",
+        "lc": 538,
+        "title": "Convert BST to Greater Tree",
         "topic": "BST",
         "type": "NEW",
         "ref": "W3-4",
